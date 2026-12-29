@@ -1,0 +1,15 @@
+De la: achizitii@casarenova.example
+Către: Materiale Corvin SRL
+Data: 22.10.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. GC-12-RU | Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm | 20 buc | 46,49 lei/buc fără TVA
+2. PR-CW-50 | Profil metalic CW 50 x 3000 mm | 10 buc | 18,93 lei/buc fără TVA
+3. VL-CRM-15 | Vopsea lavabilă interior crem 15 L | 5 buc | 148,20 lei/buc fără TVA
+4. CB-3x15 | Cablu electric CYY-F 3 x 1,5 mmp | 150 ml | 5,70 lei/ml fără TVA
+
+Mulțumim,
+Casa Renova SRL

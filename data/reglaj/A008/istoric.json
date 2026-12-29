@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV3084",
+  "nr_aviz": "AV411",
+  "data": "2026-09-21",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 15,
+    "pret": "46.50"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 20,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "1321.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV5468",
+  "nr_aviz": "AV205",
+  "data": "2026-09-14",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 10,
+    "pret": "142.00"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 12,
+    "pret": "156.00"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 20,
+    "pret": "24.90"
+   }
+  ],
+  "total_fara_tva": "3790.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV6631",
+  "nr_aviz": "AV324",
+  "data": "2026-09-14",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 50,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "1945.00"
+ }
+]

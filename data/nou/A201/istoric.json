@@ -1,0 +1,124 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID772567",
+  "nr_aviz": "AE530937",
+  "data": "2026-01-25",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 25,
+    "pret": "18.90"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 24,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "582.90"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV116816",
+  "nr_aviz": "AE469323",
+  "data": "2025-12-19",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 4,
+    "pret": "4.60"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 9,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "70.60"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR148670",
+  "nr_aviz": "AE146763",
+  "data": "2025-12-27",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 35,
+    "pret": "16.40"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "151.00"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 6,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "2107.60"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP684675",
+  "nr_aviz": "AE910642",
+  "data": "2026-01-11",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 8,
+    "pret": "5.80"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 18,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "170.60"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV753065",
+  "nr_aviz": "AE998567",
+  "data": "2026-03-06",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "cant": 45,
+    "pret": "20.59",
+    "denumire": "Mortar de tencuială mecanizată 30 kg"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 24,
+    "pret": "68.78",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 22,
+    "pret": "44.46",
+    "denumire": "Covor PVC bej 3 mm"
+   }
+  ],
+  "total_fara_tva": "3555.39"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP951858",
+  "nr_aviz": "AE263320",
+  "data": "2026-02-07",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 80,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "408.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV253257",
+  "nr_aviz": "AE191831",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 45,
+    "pret": "18.90"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 16,
+    "pret": "10.60"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 28,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "2257.70"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP773741",
+  "nr_aviz": "AE652209",
+  "data": "2026-01-27",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 120,
+    "pret": "3.40"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 45,
+    "pret": "44.20"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 18,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "2479.80"
+ }
+]

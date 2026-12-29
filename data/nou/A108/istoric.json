@@ -1,0 +1,100 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID855608",
+  "nr_aviz": "AE390619",
+  "data": "2026-01-20",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 16,
+    "pret": "28.30"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 18,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "1063.00"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV767323",
+  "nr_aviz": "AE392428",
+  "data": "2026-03-08",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 18,
+    "pret": "4.60"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 24,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "841.20"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP516355",
+  "nr_aviz": "AE304112",
+  "data": "2026-03-06",
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "cant": 6,
+    "pret": "36.82",
+    "denumire": "Email alchidic gri 0,75 L"
+   }
+  ],
+  "total_fara_tva": "220.92"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV146801",
+  "nr_aviz": "AE379639",
+  "data": "2026-02-04",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 24,
+    "pret": "84.50"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 8,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "2137.60"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR294809",
+  "nr_aviz": "AE485864",
+  "data": "2026-01-14",
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "cant": 6,
+    "pret": "39.40",
+    "denumire": "Email alchidic gri 0,75 L"
+   }
+  ],
+  "total_fara_tva": "236.40"
+ }
+]

@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Constructal Vestic SRL
+Data: 02.03.2026
+Subiect: Materiale lucrare
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. TU-PV-50 | Tub scurgere PVC 50 mm x 2 m | 4 buc | 13,02 lei/buc fără TVA
+2. TD-ALB-25 | Tencuială decorativă albă 1,5 mm găleată 25 kg | 16 buc | 144,56 lei/buc fără TVA
+3. BC-10-60 | Bloc BCA 600 x 200 x 100 mm | 8 buc | 7,18 lei/buc fără TVA
+4. BE-CAL-12 | Bec LED 12 W lumină caldă | 9 buc | 11,20 lei/buc fără TVA
+
+O zi bună,
+Sorina, Casa Renova SRL

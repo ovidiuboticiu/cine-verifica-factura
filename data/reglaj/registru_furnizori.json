@@ -1,0 +1,32 @@
+[
+ {
+  "nume": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "iban": [
+   "RO11CBVR0000000000000201"
+  ]
+ },
+ {
+  "nume": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "iban": [
+   "RO11CBVR0000000000000312",
+   "RO22CBVR0000000000000312"
+  ]
+ },
+ {
+  "nume": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "iban": [
+   "RO11CBVR0000000000000423"
+  ]
+ },
+ {
+  "nume": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "iban": [
+   "RO11CBVR0000000000000534",
+   "RO22CBVR0000000000000534"
+  ]
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP199298",
+  "nr_aviz": "AE292789",
+  "data": "2025-11-22",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 14,
+    "pret": "73.86",
+    "denumire": "Mortar hidroizolant rigid 20 kg"
+   }
+  ],
+  "total_fara_tva": "1034.04"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP279042",
+  "nr_aviz": "AE593026",
+  "data": "2026-01-19",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 35,
+    "pret": "16.40"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 18,
+    "pret": "31.60"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 9,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "2393.80"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV181737",
+  "nr_aviz": "AE810836",
+  "data": "2026-01-12",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 18,
+    "pret": "80.28",
+    "denumire": "Mortar hidroizolant rigid 20 kg"
+   }
+  ],
+  "total_fara_tva": "1445.04"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP223977",
+  "nr_aviz": "AE698192",
+  "data": "2025-11-12",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 6,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "67.20"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR809865",
+  "nr_aviz": "AE628282",
+  "data": "2025-12-29",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 28,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "1237.60"
+ }
+]

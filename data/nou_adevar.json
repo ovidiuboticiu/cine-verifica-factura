@@ -1,0 +1,998 @@
+[
+ {
+  "id": "A101",
+  "grupa": "autor",
+  "situatie": "conversatia_2_transport",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A102",
+  "grupa": "dificil",
+  "situatie": "nota_cu_cont_cunoscut",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A103",
+  "grupa": "simplu",
+  "situatie": "duplicat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A104",
+  "grupa": "simplu",
+  "situatie": "cumparator",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cumparator"
+  ]
+ },
+ {
+  "id": "A105",
+  "grupa": "dificil",
+  "situatie": "cont_libera",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A106",
+  "grupa": "autor",
+  "situatie": "conversatia_9_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A107",
+  "grupa": "dificil",
+  "situatie": "doua_produs_nota",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont",
+   "produs"
+  ]
+ },
+ {
+  "id": "A108",
+  "grupa": "dificil",
+  "situatie": "pretul_de_data_trecuta_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A109",
+  "grupa": "dificil",
+  "situatie": "pret_nou_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A110",
+  "grupa": "autor",
+  "situatie": "conversatia_1_livrare",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A111",
+  "grupa": "dificil",
+  "situatie": "aceeasi_marfa_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A112",
+  "grupa": "dificil",
+  "situatie": "cutii_in_plus",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A113",
+  "grupa": "dificil",
+  "situatie": "pret_nou_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A114",
+  "grupa": "dificil",
+  "situatie": "transport_nediscutat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A115",
+  "grupa": "dificil",
+  "situatie": "produs_asemanator",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A116",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_acceptat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A117",
+  "grupa": "dificil",
+  "situatie": "duplicat_mascat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A118",
+  "grupa": "dificil",
+  "situatie": "pret_nou_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A119",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_refuzat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A120",
+  "grupa": "dificil",
+  "situatie": "produs_asemanator",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A121",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_refuzat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A122",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_facturata_tot",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A123",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_acceptat_alt_pret",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A124",
+  "grupa": "simplu",
+  "situatie": "calcul_rand",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A125",
+  "grupa": "simplu",
+  "situatie": "lipsa_din_aviz",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A126",
+  "grupa": "simplu",
+  "situatie": "livrat_mai_putin",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A127",
+  "grupa": "dificil",
+  "situatie": "pret_nou_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A128",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_acceptat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A129",
+  "grupa": "dificil",
+  "situatie": "renuntare_ignorata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A130",
+  "grupa": "dificil",
+  "situatie": "cont_nou_in_nota",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A131",
+  "grupa": "simplu",
+  "situatie": "fara_nimic",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A132",
+  "grupa": "dificil",
+  "situatie": "corectie_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A133",
+  "grupa": "dificil",
+  "situatie": "corectie_ignorata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A134",
+  "grupa": "dificil",
+  "situatie": "lipsa_din_aviz_libera",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A135",
+  "grupa": "dificil",
+  "situatie": "duplicat_mascat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A136",
+  "grupa": "dificil",
+  "situatie": "corectie_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A137",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A138",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A139",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A140",
+  "grupa": "dificil",
+  "situatie": "cont_nou_in_nota",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A141",
+  "grupa": "dificil",
+  "situatie": "transport_nediscutat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A142",
+  "grupa": "autor",
+  "situatie": "conversatia_3_cantitate",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A143",
+  "grupa": "simplu",
+  "situatie": "pret",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A144",
+  "grupa": "simplu",
+  "situatie": "aceeasi_marfa",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A145",
+  "grupa": "autor",
+  "situatie": "conversatia_7_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A146",
+  "grupa": "dificil",
+  "situatie": "nota_cu_cont_cunoscut",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A147",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_acceptat_alt_pret",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A148",
+  "grupa": "dificil",
+  "situatie": "pret_nou_acceptat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A149",
+  "grupa": "simplu",
+  "situatie": "calcul_plata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A150",
+  "grupa": "simplu",
+  "situatie": "lipsa_din_aviz",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A151",
+  "grupa": "simplu",
+  "situatie": "rotunjire",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A152",
+  "grupa": "simplu",
+  "situatie": "calcul_total",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A153",
+  "grupa": "dificil",
+  "situatie": "doua_pret_cont",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont",
+   "pret"
+  ]
+ },
+ {
+  "id": "A154",
+  "grupa": "dificil",
+  "situatie": "adaugare_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A155",
+  "grupa": "simplu",
+  "situatie": "fara_nimic",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A156",
+  "grupa": "simplu",
+  "situatie": "aceeasi_marfa",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A157",
+  "grupa": "dificil",
+  "situatie": "renuntare_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A158",
+  "grupa": "dificil",
+  "situatie": "cumparator_libera",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cumparator"
+  ]
+ },
+ {
+  "id": "A159",
+  "grupa": "dificil",
+  "situatie": "duplicat_mascat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A160",
+  "grupa": "dificil",
+  "situatie": "pret_nou_refuzat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A161",
+  "grupa": "dificil",
+  "situatie": "pretul_de_data_trecuta_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A162",
+  "grupa": "dificil",
+  "situatie": "produs_asemanator",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A163",
+  "grupa": "dificil",
+  "situatie": "doua_cantitate_calcul",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul",
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A164",
+  "grupa": "simplu",
+  "situatie": "pret",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A165",
+  "grupa": "dificil",
+  "situatie": "pretul_de_data_trecuta_gresit",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A166",
+  "grupa": "dificil",
+  "situatie": "cutii_in_plus",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A167",
+  "grupa": "simplu",
+  "situatie": "al_doilea_cont",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A168",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_facturata_tot",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A169",
+  "grupa": "autor",
+  "situatie": "conversatia_4_cont_nota",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A170",
+  "grupa": "simplu",
+  "situatie": "cont",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A171",
+  "grupa": "dificil",
+  "situatie": "cont_nou_in_nota",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A172",
+  "grupa": "simplu",
+  "situatie": "fara_nimic",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A173",
+  "grupa": "dificil",
+  "situatie": "pret_nou_acceptat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A174",
+  "grupa": "dificil",
+  "situatie": "corectie_ignorata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A175",
+  "grupa": "dificil",
+  "situatie": "renuntare_ignorata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A176",
+  "grupa": "dificil",
+  "situatie": "pretul_de_data_trecuta_gresit",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A177",
+  "grupa": "dificil",
+  "situatie": "lipsa_din_aviz_libera",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A178",
+  "grupa": "dificil",
+  "situatie": "transport_gratuit_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A179",
+  "grupa": "dificil",
+  "situatie": "adaugare_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A180",
+  "grupa": "dificil",
+  "situatie": "corectie_ignorata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A181",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_neanuntata_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A182",
+  "grupa": "dificil",
+  "situatie": "transport_platit_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A183",
+  "grupa": "dificil",
+  "situatie": "renuntare_ignorata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A184",
+  "grupa": "dificil",
+  "situatie": "corectie_ignorata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A185",
+  "grupa": "simplu",
+  "situatie": "livrat_mai_putin",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A186",
+  "grupa": "simplu",
+  "situatie": "fara_nimic",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A187",
+  "grupa": "dificil",
+  "situatie": "renuntare_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A188",
+  "grupa": "simplu",
+  "situatie": "calcul_tva",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A189",
+  "grupa": "autor",
+  "situatie": "conversatia_6_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A190",
+  "grupa": "dificil",
+  "situatie": "transport_gratuit_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A191",
+  "grupa": "simplu",
+  "situatie": "al_doilea_cont",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A192",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A193",
+  "grupa": "dificil",
+  "situatie": "cutii_bune",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A194",
+  "grupa": "dificil",
+  "situatie": "livrat_nefacturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A195",
+  "grupa": "dificil",
+  "situatie": "transport_gratuit_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A196",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_facturata_tot",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A197",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_facturata_tot",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A198",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_neanuntata_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A199",
+  "grupa": "simplu",
+  "situatie": "produs_in_plus",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A200",
+  "grupa": "simplu",
+  "situatie": "calcul_rand",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A201",
+  "grupa": "dificil",
+  "situatie": "duplicat_mascat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A202",
+  "grupa": "simplu",
+  "situatie": "calcul_plata",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A203",
+  "grupa": "autor",
+  "situatie": "conversatia_8_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A204",
+  "grupa": "dificil",
+  "situatie": "transport_gratuit_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A205",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_acceptat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A206",
+  "grupa": "dificil",
+  "situatie": "inlocuitor_refuzat_facturat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A207",
+  "grupa": "simplu",
+  "situatie": "fara_nimic",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A208",
+  "grupa": "autor",
+  "situatie": "conversatia_10_produs",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A209",
+  "grupa": "autor",
+  "situatie": "conversatia_5_duplicat",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A210",
+  "grupa": "dificil",
+  "situatie": "doua_transport_pret",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret",
+   "transport"
+  ]
+ },
+ {
+  "id": "A211",
+  "grupa": "dificil",
+  "situatie": "livrare_partiala_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A212",
+  "grupa": "simplu",
+  "situatie": "rotunjire",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A213",
+  "grupa": "dificil",
+  "situatie": "cont_nou_in_nota",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A214",
+  "grupa": "dificil",
+  "situatie": "transport_platit_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A215",
+  "grupa": "simplu",
+  "situatie": "cont",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A216",
+  "grupa": "dificil",
+  "situatie": "corectie_buna",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A217",
+  "grupa": "simplu",
+  "situatie": "calcul_total",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A218",
+  "grupa": "simplu",
+  "situatie": "calcul_tva",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A219",
+  "grupa": "dificil",
+  "situatie": "pret_nou_refuzat_bun",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A220",
+  "grupa": "dificil",
+  "situatie": "pretul_de_data_trecuta_gresit",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ }
+]

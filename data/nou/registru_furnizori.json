@@ -1,0 +1,47 @@
+[
+ {
+  "nume": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "iban": [
+   "RO11CBVR0000000000000645"
+  ]
+ },
+ {
+  "nume": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "iban": [
+   "RO11CBVR0000000000000756",
+   "RO22CBVR0000000000000756"
+  ]
+ },
+ {
+  "nume": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "iban": [
+   "RO11CBVR0000000000000867",
+   "RO22CBVR0000000000000867"
+  ]
+ },
+ {
+  "nume": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "iban": [
+   "RO11CBVR0000000000000978"
+  ]
+ },
+ {
+  "nume": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "iban": [
+   "RO11CBVR0000000000001089",
+   "RO22CBVR0000000000001089"
+  ]
+ },
+ {
+  "nume": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "iban": [
+   "RO11CBVR0000000000001190"
+  ]
+ }
+]

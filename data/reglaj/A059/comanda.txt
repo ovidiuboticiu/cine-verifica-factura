@@ -1,0 +1,15 @@
+De la: achizitii@casarenova.example
+Către: Bricomat Vest SRL
+Data: 03.11.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. GL-INC-20 | Glet de încărcare pe bază de ipsos 20 kg | 15 sac | 27,40 lei/sac fără TVA
+2. SP-PU-750 | Spumă poliuretanică pentru pistol 750 ml | 12 buc | 29,90 lei/buc fără TVA
+3. AM-QZ-10 | Amorsă cu nisip de cuarț 10 L | 5 buc | 113,53 lei/buc fără TVA
+4. CB-3x25 | Cablu electric CYY-F 3 x 2,5 mmp | 150 ml | 8,46 lei/ml fără TVA
+
+Mulțumim,
+Casa Renova SRL

@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Depo Ardelean Plus SRL
+Data: 12.02.2026
+Subiect: Comandă fermă
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. SA-USC-30 | Șapă uscată de ciment 30 kg | 14 sac | 17,96 lei/sac fără TVA
+2. PV-GRI-3 | Covor PVC gri 3 mm | 22 mp | 45,97 lei/mp fără TVA
+3. HI-FLX-20 | Mortar hidroizolant flexibil 20 kg | 24 sac | 128,00 lei/sac fără TVA
+4. BE-REC-12 | Bec LED 12 W lumină rece | 6 buc | 10,60 lei/buc fără TVA
+
+O zi bună,
+Ioana, Casa Renova SRL

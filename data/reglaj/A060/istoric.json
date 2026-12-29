@@ -1,0 +1,152 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9473",
+  "nr_aviz": "AV424",
+  "data": "2026-08-31",
+  "randuri": [
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 10,
+    "pret": "44.70"
+   },
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "665.40"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV7559",
+  "nr_aviz": "AV497",
+  "data": "2026-09-19",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 20,
+    "pret": "68.30"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 200,
+    "pret": "8.90"
+   }
+  ],
+  "total_fara_tva": "3146.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV4316",
+  "nr_aviz": "AV532",
+  "data": "2026-08-25",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 10,
+    "pret": "142.00"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 100,
+    "pret": "8.90"
+   }
+  ],
+  "total_fara_tva": "2310.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV92720",
+  "nr_aviz": "AV7671",
+  "data": "2026-10-26",
+  "randuri": [
+   {
+    "cod": "GC-12-RU",
+    "cant": 20,
+    "pret": "46.49",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm"
+   },
+   {
+    "cod": "PR-CW-50",
+    "cant": 10,
+    "pret": "18.93",
+    "denumire": "Profil metalic CW 50 x 3000 mm"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "cant": 5,
+    "pret": "148.20",
+    "denumire": "Vopsea lavabilă interior crem 15 L"
+   },
+   {
+    "cod": "CB-3x15",
+    "cant": 150,
+    "pret": "5.70",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp"
+   }
+  ],
+  "total_fara_tva": "2715.10"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV6735",
+  "nr_aviz": "AV319",
+  "data": "2026-08-04",
+  "randuri": [
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 10,
+    "pret": "31.20"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 12,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "670.80"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV6588",
+  "nr_aviz": "AV181",
+  "data": "2026-09-13",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 10,
+    "pret": "142.00"
+   },
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 20,
+    "pret": "68.30"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 5,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "3009.50"
+ }
+]

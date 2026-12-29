@@ -1,0 +1,56 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID219138",
+  "nr_aviz": "AE439475",
+  "data": "2025-11-27",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 14,
+    "pret": "19.80"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 6,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "312.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV158893",
+  "nr_aviz": "AE170839",
+  "data": "2025-10-30",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 24,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "268.80"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID171407",
+  "nr_aviz": "AE163637",
+  "data": "2025-12-30",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 9,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "123.30"
+ }
+]

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:ID>DAP924796</cbc:ID>
+  <cbc:IssueDate>2026-02-08</cbc:IssueDate>
+  <cbc:DocumentCurrencyCode>RON</cbc:DocumentCurrencyCode>
+  <cac:DespatchDocumentReference><cbc:ID>AE502840</cbc:ID></cac:DespatchDocumentReference>
+  <cac:AccountingSupplierParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000645</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Prundu Materiale SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000011</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Casa Renova SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingCustomerParty>
+  <cac:PaymentMeans><cbc:PaymentMeansCode>30</cbc:PaymentMeansCode><cac:PayeeFinancialAccount><cbc:ID>RO11CBVR0000000000000645</cbc:ID></cac:PayeeFinancialAccount></cac:PaymentMeans>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="RON">595.01</cbc:TaxAmount></cac:TaxTotal>
+  <cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount currencyID="RON">2833.40</cbc:TaxExclusiveAmount><cbc:PayableAmount currencyID="RON">3428.41</cbc:PayableAmount></cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XSA">4</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">120.08</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Ciment Portland 42,5R sac 40 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>CI-42-40</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">30.02</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XSA">24</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">1201.68</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Șapă autonivelantă 3-15 mm 25 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>SA-AUT-25</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">50.07</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>3</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTK">36</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">1511.64</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Covor PVC gri 3 mm</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>PV-GRI-3</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">41.99</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

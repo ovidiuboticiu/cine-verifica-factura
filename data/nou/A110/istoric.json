@@ -1,0 +1,72 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR959216",
+  "nr_aviz": "AE851922",
+  "data": "2026-01-11",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 80,
+    "pret": "3.40"
+   }
+  ],
+  "total_fara_tva": "272.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID977715",
+  "nr_aviz": "AE196196",
+  "data": "2025-12-09",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 45,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "1224.00"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP456088",
+  "nr_aviz": "AE646822",
+  "data": "2026-01-04",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 9,
+    "pret": "10.60"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 9,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "1036.80"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV677988",
+  "nr_aviz": "AE802053",
+  "data": "2025-12-20",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 18,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "509.40"
+ }
+]

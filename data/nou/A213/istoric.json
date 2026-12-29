@@ -1,0 +1,84 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP630434",
+  "nr_aviz": "AE219071",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 9,
+    "pret": "72.40"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 60,
+    "pret": "5.10"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 35,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "1619.10"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP603374",
+  "nr_aviz": "AE965163",
+  "data": "2026-01-28",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 28,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "1237.60"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID760893",
+  "nr_aviz": "AE813898",
+  "data": "2025-12-10",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 45,
+    "pret": "27.20"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 18,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "1519.20"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV430370",
+  "nr_aviz": "AE592760",
+  "data": "2025-11-28",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 6,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "67.20"
+ }
+]

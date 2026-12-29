@@ -1,0 +1,84 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV703634",
+  "nr_aviz": "AE969896",
+  "data": "2026-02-18",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 22,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "1029.60"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR168196",
+  "nr_aviz": "AE375119",
+  "data": "2025-12-28",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 35,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "1844.50"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "MTR554800",
+  "nr_aviz": "AE442687",
+  "data": "2026-02-02",
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 9,
+    "pret": "15.30"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 16,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "230.50"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP363409",
+  "nr_aviz": "AE718467",
+  "data": "2026-02-06",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 35,
+    "pret": "128.00"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 25,
+    "pret": "5.10"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 14,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "4821.70"
+ }
+]

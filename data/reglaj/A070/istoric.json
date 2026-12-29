@@ -1,0 +1,78 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV7393",
+  "nr_aviz": "AV878",
+  "data": "2026-10-04",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "182.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV4821",
+  "nr_aviz": "AV471",
+  "data": "2026-09-23",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "14.60"
+   }
+  ],
+  "total_fara_tva": "146.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV3832",
+  "nr_aviz": "AV200",
+  "data": "2026-08-01",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "182.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV7643",
+  "nr_aviz": "AV110",
+  "data": "2026-09-19",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 40,
+    "pret": "46.50"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 200,
+    "pret": "8.90"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 30,
+    "pret": "24.90"
+   }
+  ],
+  "total_fara_tva": "4387.00"
+ }
+]

@@ -1,0 +1,2692 @@
+{
+ "A101": {
+  "randuri": [
+   {
+    "cod": "LV-ALB-15",
+    "cant": 4,
+    "pret": "136.00"
+   },
+   {
+    "cod": "AM-STD-10",
+    "cant": 2,
+    "pret": "64.90"
+   }
+  ],
+  "transport": null
+ },
+ "A102": {
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "cant": 6,
+    "pret": "36.82"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "cant": 18,
+    "pret": "80.28"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 25,
+    "pret": "20.59"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 24,
+    "pret": "72.40"
+   }
+  ],
+  "transport": null
+ },
+ "A103": {
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "cant": 8,
+    "pret": "128.00"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 45,
+    "pret": "45.97"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 14,
+    "pret": "29.43"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 18,
+    "pret": "27.20"
+   }
+  ],
+  "transport": null
+ },
+ "A104": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 16,
+    "pret": "4.60"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 8,
+    "pret": "139.00"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 16,
+    "pret": "26.89"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 16,
+    "pret": "35.26"
+   }
+  ],
+  "transport": null
+ },
+ "A105": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 16,
+    "pret": "32.86"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 8,
+    "pret": "26.89"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "41.99"
+   }
+  ],
+  "transport": null
+ },
+ "A106": {
+  "randuri": [
+   {
+    "cod": "FA-ALB-36",
+    "cant": 13,
+    "pret": "74.88"
+   },
+   {
+    "cod": "GS-GRI-66",
+    "cant": 5,
+    "pret": "97.92"
+   },
+   {
+    "cod": "CH-GRI-5",
+    "cant": 2,
+    "pret": "19.00"
+   },
+   {
+    "cod": "DT-2-PG",
+    "cant": 1,
+    "pret": "8.00"
+   }
+  ],
+  "transport": "70"
+ },
+ "A107": {
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "CI-42-40",
+    "cant": 16,
+    "pret": "30.02"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 4,
+    "pret": "15.30"
+   }
+  ],
+  "transport": null
+ },
+ "A108": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 18,
+    "pret": "4.78"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 18,
+    "pret": "36.82"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 60,
+    "pret": "5.30"
+   }
+  ],
+  "transport": null
+ },
+ "A109": {
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "cant": 8,
+    "pret": "54.81"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 24,
+    "pret": "5.80"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 6,
+    "pret": "7.18"
+   }
+  ],
+  "transport": null
+ },
+ "A110": {
+  "randuri": [
+   {
+    "cod": "CM-9-25",
+    "cant": 11,
+    "pret": "31.50"
+   },
+   {
+    "cod": "CE-33-GR",
+    "cant": 6,
+    "pret": "27.90"
+   }
+  ],
+  "transport": null
+ },
+ "A111": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 16,
+    "pret": "75.30"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 8,
+    "pret": "18.90"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 9,
+    "pret": "14.54"
+   }
+  ],
+  "transport": null
+ },
+ "A112": {
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "cant": 18,
+    "pret": "35.40"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 8,
+    "pret": "139.00"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "45.97"
+   },
+   {
+    "cod": "DI-10-50",
+    "cant": 600,
+    "pret": "0.27"
+   }
+  ],
+  "transport": null
+ },
+ "A113": {
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "cant": 25,
+    "pret": "3.54"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 6,
+    "pret": "6.56"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 14,
+    "pret": "5.80"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 18,
+    "pret": "16.40"
+   }
+  ],
+  "transport": null
+ },
+ "A114": {
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "cant": 24,
+    "pret": "104.60"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 24,
+    "pret": "132.05"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 24,
+    "pret": "11.20"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 18,
+    "pret": "7.18"
+   }
+  ],
+  "transport": null
+ },
+ "A115": {
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "cant": 18,
+    "pret": "35.26"
+   },
+   {
+    "cod": "CI-42-40",
+    "cant": 35,
+    "pret": "32.86"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 80,
+    "pret": "4.85"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "cant": 18,
+    "pret": "4.37"
+   }
+  ],
+  "transport": null
+ },
+ "A116": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 6,
+    "pret": "13.02"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 18,
+    "pret": "18.90"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 36,
+    "pret": "44.46"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 35,
+    "pret": "19.80"
+   }
+  ],
+  "transport": null
+ },
+ "A117": {
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "cant": 60,
+    "pret": "4.85"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 8,
+    "pret": "68.78"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "cant": 9,
+    "pret": "151.00"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 14,
+    "pret": "28.29"
+   }
+  ],
+  "transport": null
+ },
+ "A118": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 18,
+    "pret": "4.60"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 22,
+    "pret": "41.99"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 18,
+    "pret": "10.07"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 16,
+    "pret": "28.29"
+   }
+  ],
+  "transport": null
+ },
+ "A119": {
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "cant": 24,
+    "pret": "28.29"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 6,
+    "pret": "11.20"
+   }
+  ],
+  "transport": null
+ },
+ "A120": {
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "cant": 160,
+    "pret": "5.10"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 24,
+    "pret": "72.40"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 25,
+    "pret": "28.29"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 9,
+    "pret": "6.90"
+   }
+  ],
+  "transport": null
+ },
+ "A121": {
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "cant": 14,
+    "pret": "19.80"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 18,
+    "pret": "15.91"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 4,
+    "pret": "108.78"
+   }
+  ],
+  "transport": null
+ },
+ "A122": {
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "cant": 35,
+    "pret": "27.20"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 16,
+    "pret": "17.96"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 24,
+    "pret": "5.80"
+   }
+  ],
+  "transport": null
+ },
+ "A123": {
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "cant": 18,
+    "pret": "29.43"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 18,
+    "pret": "139.00"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 14,
+    "pret": "35.26"
+   }
+  ],
+  "transport": null
+ },
+ "A124": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 8,
+    "pret": "32.86"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 8,
+    "pret": "104.60"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 14,
+    "pret": "15.30"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "44.20"
+   }
+  ],
+  "transport": null
+ },
+ "A125": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 45,
+    "pret": "30.02"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 4,
+    "pret": "11.65"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 14,
+    "pret": "20.59"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 28,
+    "pret": "48.67"
+   }
+  ],
+  "transport": null
+ },
+ "A126": {
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "cant": 14,
+    "pret": "133.12"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 24,
+    "pret": "144.56"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 9,
+    "pret": "11.02"
+   }
+  ],
+  "transport": null
+ },
+ "A127": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 18,
+    "pret": "4.37"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 45,
+    "pret": "19.80"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 16,
+    "pret": "35.26"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 28,
+    "pret": "41.99"
+   }
+  ],
+  "transport": null
+ },
+ "A128": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 24,
+    "pret": "75.30"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 25,
+    "pret": "3.23"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 24,
+    "pret": "6.90"
+   }
+  ],
+  "transport": null
+ },
+ "A129": {
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "cant": 45,
+    "pret": "18.81"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "cant": 16,
+    "pret": "143.45"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 18,
+    "pret": "50.07"
+   }
+  ],
+  "transport": null
+ },
+ "A130": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 8,
+    "pret": "75.30"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 24,
+    "pret": "33.90"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 18,
+    "pret": "6.90"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 4,
+    "pret": "132.05"
+   }
+  ],
+  "transport": null
+ },
+ "A131": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 9,
+    "pret": "13.70"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 4,
+    "pret": "5.80"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 18,
+    "pret": "35.26"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 45,
+    "pret": "19.66"
+   }
+  ],
+  "transport": null
+ },
+ "A132": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 45,
+    "pret": "32.86"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 6,
+    "pret": "35.40"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 4,
+    "pret": "19.66"
+   }
+  ],
+  "transport": null
+ },
+ "A133": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 14,
+    "pret": "68.78"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 14,
+    "pret": "44.20"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 35,
+    "pret": "28.29"
+   }
+  ],
+  "transport": null
+ },
+ "A134": {
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "cant": 18,
+    "pret": "18.81"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 80,
+    "pret": "3.23"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 4,
+    "pret": "35.40"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 6,
+    "pret": "29.43"
+   }
+  ],
+  "transport": null
+ },
+ "A135": {
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "cant": 45,
+    "pret": "20.59"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 25,
+    "pret": "52.70"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 14,
+    "pret": "15.91"
+   }
+  ],
+  "transport": null
+ },
+ "A136": {
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "cant": 9,
+    "pret": "32.21"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 7,
+    "pret": "45.97"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 80,
+    "pret": "5.30"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 9,
+    "pret": "10.60"
+   }
+  ],
+  "transport": null
+ },
+ "A137": {
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "cant": 16,
+    "pret": "10.64"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 9,
+    "pret": "29.43"
+   }
+  ],
+  "transport": null
+ },
+ "A138": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 8,
+    "pret": "13.02"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 24,
+    "pret": "50.07"
+   },
+   {
+    "cod": "CI-42-40",
+    "cant": 24,
+    "pret": "30.02"
+   }
+  ],
+  "transport": null
+ },
+ "A139": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 16,
+    "pret": "32.86"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 45,
+    "pret": "121.60"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 8,
+    "pret": "19.80"
+   }
+  ],
+  "transport": null
+ },
+ "A140": {
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "cant": 4,
+    "pret": "28.30"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "cant": 16,
+    "pret": "143.45"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 80,
+    "pret": "5.10"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 18,
+    "pret": "50.07"
+   }
+  ],
+  "transport": null
+ },
+ "A141": {
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "cant": 22,
+    "pret": "41.99"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 14,
+    "pret": "75.30"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 4,
+    "pret": "15.91"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 16,
+    "pret": "11.02"
+   }
+  ],
+  "transport": null
+ },
+ "A142": {
+  "randuri": [
+   {
+    "cod": "FO-PAR-5",
+    "cant": 5,
+    "pret": "38.00"
+   },
+   {
+    "cod": "PL-STJ-25",
+    "cant": 8,
+    "pret": "21.50"
+   },
+   {
+    "cod": "CT-INT-ST",
+    "cant": 4,
+    "pret": "3.20"
+   }
+  ],
+  "transport": null
+ },
+ "A143": {
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "cant": 8,
+    "pret": "28.30"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 24,
+    "pret": "11.65"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 14,
+    "pret": "128.00"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 18,
+    "pret": "33.90"
+   }
+  ],
+  "transport": null
+ },
+ "A144": {
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "cant": 25,
+    "pret": "15.58"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 14,
+    "pret": "33.90"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 16,
+    "pret": "28.30"
+   }
+  ],
+  "transport": null
+ },
+ "A145": {
+  "randuri": [
+   {
+    "cod": "TP-PPR-20",
+    "cant": 8,
+    "pret": "4.30"
+   },
+   {
+    "cod": "CP-20-90",
+    "cant": 12,
+    "pret": "1.10"
+   },
+   {
+    "cod": "RC-12-38",
+    "cant": 2,
+    "pret": "17.50"
+   },
+   {
+    "cod": "SF-LAV-1",
+    "cant": 1,
+    "pret": "23.00"
+   }
+  ],
+  "transport": null
+ },
+ "A146": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 8,
+    "pret": "72.40"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 45,
+    "pret": "41.99"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 35,
+    "pret": "54.81"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "cant": 24,
+    "pret": "87.88"
+   }
+  ],
+  "transport": null
+ },
+ "A147": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 16,
+    "pret": "4.37"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 120,
+    "pret": "5.10"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 14,
+    "pret": "99.37"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 18,
+    "pret": "35.40"
+   }
+  ],
+  "transport": null
+ },
+ "A148": {
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 35,
+    "pret": "15.58"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 4,
+    "pret": "10.60"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 4,
+    "pret": "6.95"
+   }
+  ],
+  "transport": null
+ },
+ "A149": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 6,
+    "pret": "14.25"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 35,
+    "pret": "50.07"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 6,
+    "pret": "5.51"
+   }
+  ],
+  "transport": null
+ },
+ "A150": {
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "cant": 14,
+    "pret": "17.96"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 22,
+    "pret": "45.97"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 24,
+    "pret": "128.00"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 6,
+    "pret": "10.60"
+   }
+  ],
+  "transport": null
+ },
+ "A151": {
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "cant": 45,
+    "pret": "18.90"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 8,
+    "pret": "68.78"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 4,
+    "pret": "29.43"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 4,
+    "pret": "7.18"
+   }
+  ],
+  "transport": null
+ },
+ "A152": {
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "cant": 18,
+    "pret": "18.90"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 14,
+    "pret": "17.06"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 60,
+    "pret": "5.30"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 16,
+    "pret": "15.91"
+   }
+  ],
+  "transport": null
+ },
+ "A153": {
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "cant": 8,
+    "pret": "16.40"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 28,
+    "pret": "46.80"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 80,
+    "pret": "4.85"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 18,
+    "pret": "11.02"
+   }
+  ],
+  "transport": null
+ },
+ "A154": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 14,
+    "pret": "14.25"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 16,
+    "pret": "11.02"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 9,
+    "pret": "6.90"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 25,
+    "pret": "3.23"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 14,
+    "pret": "128.00"
+   }
+  ],
+  "transport": null
+ },
+ "A155": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 18,
+    "pret": "68.78"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 18,
+    "pret": "27.20"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "cant": 14,
+    "pret": "151.00"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 14,
+    "pret": "17.96"
+   }
+  ],
+  "transport": null
+ },
+ "A156": {
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "cant": 18,
+    "pret": "28.30"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 45,
+    "pret": "28.29"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 16,
+    "pret": "132.05"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 80,
+    "pret": "4.85"
+   }
+  ],
+  "transport": null
+ },
+ "A157": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 6,
+    "pret": "72.40"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 45,
+    "pret": "16.40"
+   }
+  ],
+  "transport": null
+ },
+ "A158": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 8,
+    "pret": "4.60"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 25,
+    "pret": "18.90"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 24,
+    "pret": "128.00"
+   }
+  ],
+  "transport": null
+ },
+ "A159": {
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "cant": 160,
+    "pret": "3.40"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 22,
+    "pret": "41.99"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 4,
+    "pret": "72.40"
+   }
+  ],
+  "transport": null
+ },
+ "A160": {
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "cant": 6,
+    "pret": "132.05"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 6,
+    "pret": "35.40"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 16,
+    "pret": "20.59"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 120,
+    "pret": "4.85"
+   }
+  ],
+  "transport": null
+ },
+ "A161": {
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "cant": 24,
+    "pret": "16.40"
+   },
+   {
+    "cod": "CI-42-40",
+    "cant": 18,
+    "pret": "31.60"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 24,
+    "pret": "10.07"
+   }
+  ],
+  "transport": null
+ },
+ "A162": {
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "cant": 14,
+    "pret": "18.90"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 120,
+    "pret": "3.23"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "cant": 18,
+    "pret": "4.78"
+   }
+  ],
+  "transport": null
+ },
+ "A163": {
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "cant": 18,
+    "pret": "28.29"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 6,
+    "pret": "33.90"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 45,
+    "pret": "16.40"
+   }
+  ],
+  "transport": null
+ },
+ "A164": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 14,
+    "pret": "31.60"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 25,
+    "pret": "3.23"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 8,
+    "pret": "6.90"
+   }
+  ],
+  "transport": null
+ },
+ "A165": {
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 8,
+    "pret": "75.30"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 9,
+    "pret": "10.60"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "cant": 24,
+    "pret": "80.28"
+   }
+  ],
+  "transport": null
+ },
+ "A166": {
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "cant": 16,
+    "pret": "143.45"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 14,
+    "pret": "27.20"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 14,
+    "pret": "50.07"
+   },
+   {
+    "cod": "DI-10-50",
+    "cant": 300,
+    "pret": "0.27"
+   }
+  ],
+  "transport": null
+ },
+ "A167": {
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 36,
+    "pret": "48.67"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 25,
+    "pret": "18.81"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 4,
+    "pret": "72.40"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 24,
+    "pret": "132.05"
+   }
+  ],
+  "transport": null
+ },
+ "A168": {
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "cant": 35,
+    "pret": "15.58"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 160,
+    "pret": "5.30"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 25,
+    "pret": "25.84"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 4,
+    "pret": "33.90"
+   }
+  ],
+  "transport": null
+ },
+ "A169": {
+  "randuri": [
+   {
+    "cod": "GK-RU-125",
+    "cant": 9,
+    "pret": "47.50"
+   },
+   {
+    "cod": "CW-50-3M",
+    "cant": 12,
+    "pret": "17.80"
+   },
+   {
+    "cod": "UW-50-4M",
+    "cant": 5,
+    "pret": "19.60"
+   },
+   {
+    "cod": "SG-25-NG",
+    "cant": 1,
+    "pret": "36.00"
+   }
+  ],
+  "transport": "90"
+ },
+ "A170": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 45,
+    "pret": "30.02"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 4,
+    "pret": "11.02"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 60,
+    "pret": "3.54"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 8,
+    "pret": "36.82"
+   }
+  ],
+  "transport": null
+ },
+ "A171": {
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "cant": 16,
+    "pret": "132.05"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 18,
+    "pret": "72.40"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 14,
+    "pret": "29.43"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 14,
+    "pret": "35.26"
+   }
+  ],
+  "transport": null
+ },
+ "A172": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 4,
+    "pret": "13.02"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 16,
+    "pret": "144.56"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 8,
+    "pret": "7.18"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 9,
+    "pret": "11.20"
+   }
+  ],
+  "transport": null
+ },
+ "A173": {
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 14,
+    "pret": "87.88"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 9,
+    "pret": "7.18"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 4,
+    "pret": "12.23"
+   }
+  ],
+  "transport": null
+ },
+ "A174": {
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "cant": 4,
+    "pret": "99.37"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 9,
+    "pret": "11.02"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 2,
+    "pret": "15.58"
+   }
+  ],
+  "transport": null
+ },
+ "A175": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 18,
+    "pret": "32.86"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 24,
+    "pret": "10.07"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "cant": 24,
+    "pret": "4.78"
+   }
+  ],
+  "transport": null
+ },
+ "A176": {
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 14,
+    "pret": "84.50"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 25,
+    "pret": "17.96"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 24,
+    "pret": "11.20"
+   }
+  ],
+  "transport": null
+ },
+ "A177": {
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "cant": 25,
+    "pret": "4.85"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 18,
+    "pret": "6.03"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 4,
+    "pret": "15.30"
+   }
+  ],
+  "transport": null
+ },
+ "A178": {
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "cant": 60,
+    "pret": "3.23"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 22,
+    "pret": "41.99"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 18,
+    "pret": "7.18"
+   }
+  ],
+  "transport": null
+ },
+ "A179": {
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 14,
+    "pret": "80.28"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 8,
+    "pret": "54.81"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 24,
+    "pret": "32.21"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 8,
+    "pret": "15.30"
+   }
+  ],
+  "transport": null
+ },
+ "A180": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 2,
+    "pret": "13.70"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "cant": 16,
+    "pret": "87.88"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 18,
+    "pret": "11.20"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 160,
+    "pret": "3.40"
+   }
+  ],
+  "transport": null
+ },
+ "A181": {
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "cant": 25,
+    "pret": "4.85"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 9,
+    "pret": "10.64"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 18,
+    "pret": "18.90"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 16,
+    "pret": "128.00"
+   }
+  ],
+  "transport": null
+ },
+ "A182": {
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "cant": 4,
+    "pret": "11.20"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 14,
+    "pret": "108.78"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 16,
+    "pret": "18.81"
+   }
+  ],
+  "transport": "110"
+ },
+ "A183": {
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "cant": 6,
+    "pret": "5.51"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 45,
+    "pret": "16.40"
+   }
+  ],
+  "transport": null
+ },
+ "A184": {
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "cant": 24,
+    "pret": "26.89"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 16,
+    "pret": "19.66"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 4,
+    "pret": "15.30"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 18,
+    "pret": "20.59"
+   }
+  ],
+  "transport": null
+ },
+ "A185": {
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "cant": 4,
+    "pret": "32.21"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 36,
+    "pret": "44.46"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 16,
+    "pret": "121.60"
+   }
+  ],
+  "transport": null
+ },
+ "A186": {
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "cant": 24,
+    "pret": "6.03"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 16,
+    "pret": "15.58"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 16,
+    "pret": "44.20"
+   }
+  ],
+  "transport": null
+ },
+ "A187": {
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "cant": 14,
+    "pret": "54.81"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 45,
+    "pret": "133.12"
+   },
+   {
+    "cod": "TU-PV-50",
+    "cant": 6,
+    "pret": "14.25"
+   }
+  ],
+  "transport": null
+ },
+ "A188": {
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "cant": 16,
+    "pret": "11.02"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 8,
+    "pret": "144.56"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 6,
+    "pret": "15.91"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 24,
+    "pret": "75.30"
+   }
+  ],
+  "transport": null
+ },
+ "A189": {
+  "randuri": [
+   {
+    "cod": "FY-25-RO",
+    "cant": 50,
+    "pret": "2.10"
+   },
+   {
+    "cod": "FY-25-AL",
+    "cant": 50,
+    "pret": "2.10"
+   },
+   {
+    "cod": "FY-25-VG",
+    "cant": 50,
+    "pret": "2.10"
+   },
+   {
+    "cod": "DZ-ST-1",
+    "cant": 8,
+    "pret": "1.90"
+   },
+   {
+    "cod": "MC-16-1P",
+    "cant": 1,
+    "pret": "14.00"
+   }
+  ],
+  "transport": null
+ },
+ "A190": {
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "cant": 18,
+    "pret": "29.43"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 8,
+    "pret": "50.07"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "cant": 9,
+    "pret": "143.45"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 18,
+    "pret": "28.29"
+   }
+  ],
+  "transport": null
+ },
+ "A191": {
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "cant": 9,
+    "pret": "6.56"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 18,
+    "pret": "27.20"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "cant": 4,
+    "pret": "4.78"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 18,
+    "pret": "133.12"
+   }
+  ],
+  "transport": null
+ },
+ "A192": {
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "cant": 6,
+    "pret": "5.80"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 80,
+    "pret": "3.54"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 14,
+    "pret": "25.84"
+   }
+  ],
+  "transport": null
+ },
+ "A193": {
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "cant": 6,
+    "pret": "35.40"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 16,
+    "pret": "75.30"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 18,
+    "pret": "139.00"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 8,
+    "pret": "6.03"
+   },
+   {
+    "cod": "DI-10-50",
+    "cant": 600,
+    "pret": "0.27"
+   }
+  ],
+  "transport": null
+ },
+ "A194": {
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "cant": 160,
+    "pret": "3.40"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 6,
+    "pret": "5.80"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 16,
+    "pret": "35.26"
+   }
+  ],
+  "transport": null
+ },
+ "A195": {
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "cant": 24,
+    "pret": "15.91"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 28,
+    "pret": "41.99"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 16,
+    "pret": "104.60"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "cant": 45,
+    "pret": "87.88"
+   }
+  ],
+  "transport": null
+ },
+ "A196": {
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "cant": 24,
+    "pret": "151.00"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 8,
+    "pret": "20.59"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "cant": 6,
+    "pret": "4.60"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "44.20"
+   }
+  ],
+  "transport": null
+ },
+ "A197": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 35,
+    "pret": "32.86"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 8,
+    "pret": "15.58"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 24,
+    "pret": "17.96"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 9,
+    "pret": "36.82"
+   }
+  ],
+  "transport": null
+ },
+ "A198": {
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "cant": 24,
+    "pret": "13.70"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "cant": 9,
+    "pret": "144.56"
+   }
+  ],
+  "transport": null
+ },
+ "A199": {
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "cant": 6,
+    "pret": "108.78"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 8,
+    "pret": "36.82"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 18,
+    "pret": "6.56"
+   }
+  ],
+  "transport": null
+ },
+ "A200": {
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "cant": 24,
+    "pret": "132.05"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 6,
+    "pret": "10.64"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "cant": 9,
+    "pret": "6.03"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 14,
+    "pret": "7.18"
+   }
+  ],
+  "transport": null
+ },
+ "A201": {
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "cant": 45,
+    "pret": "20.59"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 22,
+    "pret": "44.46"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 24,
+    "pret": "68.78"
+   }
+  ],
+  "transport": null
+ },
+ "A202": {
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "cant": 18,
+    "pret": "128.00"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 8,
+    "pret": "16.40"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 25,
+    "pret": "54.81"
+   },
+   {
+    "cod": "CI-42-40",
+    "cant": 14,
+    "pret": "31.60"
+   }
+  ],
+  "transport": null
+ },
+ "A203": {
+  "randuri": [
+   {
+    "cod": "PS-8-STJ",
+    "cant": 10,
+    "pret": "91.20"
+   },
+   {
+    "cod": "PT-90-1",
+    "cant": 2,
+    "pret": "24.00"
+   },
+   {
+    "cod": "DS-SET-1",
+    "cant": 1,
+    "pret": "15.00"
+   }
+  ],
+  "transport": "130"
+ },
+ "A204": {
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "cant": 16,
+    "pret": "16.40"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 14,
+    "pret": "10.07"
+   },
+   {
+    "cod": "TU-PV-50",
+    "cant": 16,
+    "pret": "14.25"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 60,
+    "pret": "5.30"
+   }
+  ],
+  "transport": null
+ },
+ "A205": {
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "cant": 35,
+    "pret": "15.58"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 6,
+    "pret": "28.30"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 6,
+    "pret": "104.60"
+   }
+  ],
+  "transport": null
+ },
+ "A206": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 14,
+    "pret": "4.78"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 35,
+    "pret": "19.66"
+   }
+  ],
+  "transport": null
+ },
+ "A207": {
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "cant": 16,
+    "pret": "20.59"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "cant": 6,
+    "pret": "36.82"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 45,
+    "pret": "50.07"
+   },
+   {
+    "cod": "BE-REC-12",
+    "cant": 16,
+    "pret": "10.07"
+   }
+  ],
+  "transport": null
+ },
+ "A208": {
+  "randuri": [
+   {
+    "cod": "PE-100-10",
+    "cant": 16,
+    "pret": "58.00"
+   },
+   {
+    "cod": "AP-25-PS",
+    "cant": 8,
+    "pret": "26.00"
+   },
+   {
+    "cod": "PF-50-AR",
+    "cant": 1,
+    "pret": "145.00"
+   },
+   {
+    "cod": "DP-140-C",
+    "cant": 3,
+    "pret": "48.00"
+   }
+  ],
+  "transport": "120"
+ },
+ "A209": {
+  "randuri": [
+   {
+    "cod": "DD-125-GR",
+    "cant": 3,
+    "pret": "42.00"
+   },
+   {
+    "cod": "BS-8-160",
+    "cant": 2,
+    "pret": "9.50"
+   },
+   {
+    "cod": "MN-SET-12",
+    "cant": 1,
+    "pret": "54.00"
+   },
+   {
+    "cod": "OC-PRT-1",
+    "cant": 1,
+    "pret": "14.00"
+   }
+  ],
+  "transport": "18"
+ },
+ "A210": {
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "cant": 14,
+    "pret": "11.02"
+   },
+   {
+    "cod": "TU-PV-50",
+    "cant": 9,
+    "pret": "13.70"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 25,
+    "pret": "121.60"
+   }
+  ],
+  "transport": null
+ },
+ "A211": {
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "cant": 16,
+    "pret": "133.12"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 24,
+    "pret": "108.78"
+   },
+   {
+    "cod": "BC-10-60",
+    "cant": 6,
+    "pret": "6.56"
+   }
+  ],
+  "transport": null
+ },
+ "A212": {
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "cant": 14,
+    "pret": "4.37"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 35,
+    "pret": "133.12"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "cant": 14,
+    "pret": "151.00"
+   }
+  ],
+  "transport": null
+ },
+ "A213": {
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 16,
+    "pret": "87.88"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 4,
+    "pret": "26.89"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "cant": 14,
+    "pret": "4.60"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 80,
+    "pret": "5.10"
+   }
+  ],
+  "transport": null
+ },
+ "A214": {
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "cant": 9,
+    "pret": "36.82"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 35,
+    "pret": "20.59"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "cant": 16,
+    "pret": "84.50"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 18,
+    "pret": "68.78"
+   }
+  ],
+  "transport": "110"
+ },
+ "A215": {
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "cant": 8,
+    "pret": "52.70"
+   },
+   {
+    "cod": "OS-18-25",
+    "cant": 8,
+    "pret": "99.37"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 8,
+    "pret": "15.91"
+   }
+  ],
+  "transport": null
+ },
+ "A216": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 4,
+    "pret": "30.02"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 36,
+    "pret": "41.99"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 24,
+    "pret": "50.07"
+   }
+  ],
+  "transport": null
+ },
+ "A217": {
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "cant": 4,
+    "pret": "5.80"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "cant": 14,
+    "pret": "50.07"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "cant": 4,
+    "pret": "11.20"
+   }
+  ],
+  "transport": null
+ },
+ "A218": {
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "cant": 25,
+    "pret": "31.60"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 6,
+    "pret": "15.91"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "cant": 28,
+    "pret": "48.67"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 45,
+    "pret": "16.40"
+   }
+  ],
+  "transport": null
+ },
+ "A219": {
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "cant": 16,
+    "pret": "29.43"
+   },
+   {
+    "cod": "TE-PX-16",
+    "cant": 120,
+    "pret": "3.40"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "cant": 35,
+    "pret": "121.60"
+   }
+  ],
+  "transport": null
+ },
+ "A220": {
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "cant": 24,
+    "pret": "157.04"
+   },
+   {
+    "cod": "TU-PV-50",
+    "cant": 9,
+    "pret": "13.70"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "cant": 18,
+    "pret": "15.58"
+   }
+  ],
+  "transport": null
+ }
+}

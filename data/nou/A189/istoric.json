@@ -1,0 +1,102 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID311485",
+  "nr_aviz": "AE457560",
+  "data": "2025-12-11",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 45,
+    "pret": "52.70"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 14,
+    "pret": "31.60"
+   },
+   {
+    "cod": "CT-INT-ST",
+    "denumire": "Colț interior plintă stejar",
+    "cant": 6,
+    "pret": "3.20"
+   }
+  ],
+  "total_fara_tva": "2833.10"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP134773",
+  "nr_aviz": "AE425847",
+  "data": "2026-02-09",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 9,
+    "pret": "5.80"
+   },
+   {
+    "cod": "MN-SET-12",
+    "denumire": "Mănuși de lucru, set 12 perechi",
+    "cant": 9,
+    "pret": "54.00"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 18,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "1027.80"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR256844",
+  "nr_aviz": "AE471839",
+  "data": "2026-02-04",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 80,
+    "pret": "3.40"
+   },
+   {
+    "cod": "FY-25-RO",
+    "denumire": "Conductor FY 2,5 mmp roșu",
+    "cant": 60,
+    "pret": "2.10"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 9,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "450.20"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR314777",
+  "nr_aviz": "AE779515",
+  "data": "2026-02-06",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 6,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "203.40"
+ }
+]

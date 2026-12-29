@@ -1,0 +1,100 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP279629",
+  "nr_aviz": "AE107157",
+  "data": "2026-01-22",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 24,
+    "pret": "28.30"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 18,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "3181.20"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR173230",
+  "nr_aviz": "AE278162",
+  "data": "2026-01-25",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "cant": 14,
+    "pret": "10.07",
+    "denumire": "Bec LED 12 W lumină rece"
+   }
+  ],
+  "total_fara_tva": "140.98"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP930417",
+  "nr_aviz": "AE282530",
+  "data": "2026-01-28",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 8,
+    "pret": "151.00"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 4,
+    "pret": "15.30"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 14,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "2282.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR501848",
+  "nr_aviz": "AE331479",
+  "data": "2025-12-05",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "cant": 14,
+    "pret": "9.26",
+    "denumire": "Bec LED 12 W lumină rece"
+   }
+  ],
+  "total_fara_tva": "129.64"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR274762",
+  "nr_aviz": "AE612542",
+  "data": "2026-01-30",
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 14,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "1464.40"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID447228",
+  "nr_aviz": "AE125140",
+  "data": "2025-10-27",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 6,
+    "pret": "4.60"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 16,
+    "pret": "19.80"
+   }
+  ],
+  "total_fara_tva": "344.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP860662",
+  "nr_aviz": "AE818316",
+  "data": "2025-11-03",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 14,
+    "pret": "33.90"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 8,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "1053.80"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV574865",
+  "nr_aviz": "AE335607",
+  "data": "2026-01-01",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 14,
+    "pret": "11.20"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 24,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "809.60"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR974306",
+  "nr_aviz": "AE885536",
+  "data": "2025-12-04",
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 6,
+    "pret": "72.40"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 9,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "557.70"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP525833",
+  "nr_aviz": "AE754314",
+  "data": "2025-11-12",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 18,
+    "pret": "151.00"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 24,
+    "pret": "18.90"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 9,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "3267.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP805710",
+  "nr_aviz": "AE998344",
+  "data": "2025-11-04",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 8,
+    "pret": "18.90"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 24,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "1000.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID979218",
+  "nr_aviz": "AE695594",
+  "data": "2025-12-09",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 16,
+    "pret": "46.80"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 8,
+    "pret": "15.30"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 45,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "1721.70"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP687939",
+  "nr_aviz": "AE207490",
+  "data": "2025-11-15",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 16,
+    "pret": "52.70"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 45,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "4645.70"
+ }
+]

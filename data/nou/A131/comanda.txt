@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Depo Ardelean Plus SRL
+Data: 27.01.2026
+Subiect: Materiale lucrare
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. TU-PV-50 | Tub scurgere PVC 50 mm x 2 m | 9 buc | 13,70 lei/buc fără TVA
+2. CO-ALU-25 | Colțar aluminiu perforat 2,5 m | 4 buc | 5,80 lei/buc fără TVA
+3. EM-ALB-75 | Email alchidic alb 0,75 L | 18 buc | 35,26 lei/buc fără TVA
+4. SA-USC-30 | Șapă uscată de ciment 30 kg | 45 sac | 19,66 lei/sac fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

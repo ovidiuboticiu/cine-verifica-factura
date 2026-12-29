@@ -1,0 +1,106 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV225861",
+  "nr_aviz": "AE499889",
+  "data": "2025-12-31",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 120,
+    "pret": "3.40"
+   }
+  ],
+  "total_fara_tva": "408.00"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV821886",
+  "nr_aviz": "AE239087",
+  "data": "2026-01-15",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 6,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "203.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR306475",
+  "nr_aviz": "AE160427",
+  "data": "2026-03-09",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 25,
+    "pret": "18.90"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 25,
+    "pret": "3.40"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 14,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "953.70"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID445655",
+  "nr_aviz": "AE125045",
+  "data": "2026-02-15",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 24,
+    "pret": "139.00"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 6,
+    "pret": "72.40"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 8,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "3880.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV238717",
+  "nr_aviz": "AE171867",
+  "data": "2026-01-29",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 4,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "18.40"
+ }
+]

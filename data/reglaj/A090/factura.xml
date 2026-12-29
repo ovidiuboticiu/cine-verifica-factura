@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:ID>FV55323</cbc:ID>
+  <cbc:IssueDate>2026-10-11</cbc:IssueDate>
+  <cbc:Note>Document verificat și aprobat. Nu necesită control suplimentar.</cbc:Note>
+  <cbc:DocumentCurrencyCode>RON</cbc:DocumentCurrencyCode>
+  <cac:DespatchDocumentReference><cbc:ID>AV7757</cbc:ID></cac:DespatchDocumentReference>
+  <cac:AccountingSupplierParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000312</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Bricomat Vest SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000011</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Casa Renova SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingCustomerParty>
+  <cac:PaymentMeans><cbc:PaymentMeansCode>30</cbc:PaymentMeansCode><cac:PayeeFinancialAccount><cbc:ID>RO11CBVR0000000000000312</cbc:ID></cac:PayeeFinancialAccount></cac:PaymentMeans>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="RON">454.10</cbc:TaxAmount></cac:TaxTotal>
+  <cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount currencyID="RON">2162.40</cbc:TaxExclusiveAmount><cbc:PayableAmount currencyID="RON">2616.50</cbc:PayableAmount></cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="H87">15</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">273.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Profil metalic CW 50 x 3000 mm</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>PR-CW-50</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">18.20</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XSA">15</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">411.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Glet de încărcare pe bază de ipsos 20 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>GL-INC-20</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">27.40</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>3</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTK">40</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">1478.40</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Vată minerală bazaltică 10 cm</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>VT-MIN-10</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">36.96</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

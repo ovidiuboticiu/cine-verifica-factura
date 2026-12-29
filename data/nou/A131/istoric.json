@@ -1,0 +1,72 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV210826",
+  "nr_aviz": "AE270009",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 8,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "421.60"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV514486",
+  "nr_aviz": "AE633997",
+  "data": "2025-11-19",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 4,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "44.80"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV976394",
+  "nr_aviz": "AE807169",
+  "data": "2025-11-30",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 8,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "46.40"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID296509",
+  "nr_aviz": "AE769888",
+  "data": "2025-12-14",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 24,
+    "pret": "18.90"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 24,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "1267.20"
+ }
+]

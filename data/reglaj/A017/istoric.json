@@ -1,0 +1,88 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV2676",
+  "nr_aviz": "AV235",
+  "data": "2026-06-28",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 5,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "597.50"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV3767",
+  "nr_aviz": "AV810",
+  "data": "2026-07-29",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 30,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "1167.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV4669",
+  "nr_aviz": "AV999",
+  "data": "2026-08-07",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 15,
+    "pret": "46.50"
+   }
+  ],
+  "total_fara_tva": "697.50"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV9957",
+  "nr_aviz": "AV320",
+  "data": "2026-08-30",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 10,
+    "pret": "68.30"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 50,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "1748.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV8845",
+  "nr_aviz": "AV876",
+  "data": "2026-07-07",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 15,
+    "pret": "14.60"
+   }
+  ],
+  "total_fara_tva": "219.00"
+ }
+]

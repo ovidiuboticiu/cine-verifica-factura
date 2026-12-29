@@ -1,0 +1,102 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP715443",
+  "nr_aviz": "AE105890",
+  "data": "2026-01-12",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 9,
+    "pret": "4.60"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 8,
+    "pret": "139.00"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 4,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "1443.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR274678",
+  "nr_aviz": "AE283005",
+  "data": "2025-12-22",
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 18,
+    "pret": "15.30"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 4,
+    "pret": "13.70"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 8,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "376.60"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP528805",
+  "nr_aviz": "AE418756",
+  "data": "2026-02-01",
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 14,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "1464.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV981858",
+  "nr_aviz": "AE819470",
+  "data": "2025-11-29",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 4,
+    "pret": "11.20"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 24,
+    "pret": "72.40"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 9,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "3141.40"
+ }
+]

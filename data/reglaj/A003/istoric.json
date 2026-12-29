@@ -1,0 +1,136 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8394",
+  "nr_aviz": "AV565",
+  "data": "2026-07-24",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 40,
+    "pret": "21.30"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 40,
+    "pret": "46.50"
+   }
+  ],
+  "total_fara_tva": "2712.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV2843",
+  "nr_aviz": "AV511",
+  "data": "2026-06-09",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 30,
+    "pret": "21.30"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 12,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "1195.40"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV6304",
+  "nr_aviz": "AV676",
+  "data": "2026-07-05",
+  "randuri": [
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 5,
+    "pret": "31.20"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 150,
+    "pret": "8.90"
+   },
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "1709.40"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV8812",
+  "nr_aviz": "AV263",
+  "data": "2026-08-03",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 10,
+    "pret": "17.80"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 20,
+    "pret": "29.90"
+   },
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 15,
+    "pret": "33.80"
+   }
+  ],
+  "total_fara_tva": "1283.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV8541",
+  "nr_aviz": "AV393",
+  "data": "2026-06-09",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 60,
+    "pret": "21.30"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 30,
+    "pret": "38.90"
+   },
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 50,
+    "pret": "5.70"
+   }
+  ],
+  "total_fara_tva": "2730.00"
+ }
+]

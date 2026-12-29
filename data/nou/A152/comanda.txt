@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Constructal Vestic SRL
+Data: 04.03.2026
+Subiect: Materiale lucrare
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. SA-USC-30 | Șapă uscată de ciment 30 kg | 18 sac | 18,90 lei/sac fără TVA
+2. MO-ZID-30 | Mortar de zidărie M5 30 kg | 14 sac | 17,06 lei/sac fără TVA
+3. TE-PX-20 | Țeavă PEX cu barieră de oxigen 20 mm | 60 ml | 5,30 lei/ml fără TVA
+4. BC-24-60 | Bloc BCA 600 x 200 x 240 mm | 16 buc | 15,91 lei/buc fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

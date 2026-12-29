@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV697148",
+  "nr_aviz": "AE140719",
+  "data": "2025-12-25",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 8,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "1112.00"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP694786",
+  "nr_aviz": "AE353480",
+  "data": "2025-12-24",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 14,
+    "pret": "5.80"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 14,
+    "pret": "16.40"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 9,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "565.50"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR654901",
+  "nr_aviz": "AE893874",
+  "data": "2025-12-21",
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 4,
+    "pret": "104.60"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 22,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "1448.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID153594",
+  "nr_aviz": "AE808626",
+  "data": "2025-11-03",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 28,
+    "pret": "46.80"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 8,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "1365.60"
+ }
+]

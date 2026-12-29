@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID940655",
+  "nr_aviz": "AE450895",
+  "data": "2026-01-25",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 24,
+    "pret": "84.50"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 4,
+    "pret": "104.60"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 60,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "2752.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV349743",
+  "nr_aviz": "AE138684",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "604.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV569202",
+  "nr_aviz": "AE948612",
+  "data": "2026-01-26",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 14,
+    "pret": "27.20"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 14,
+    "pret": "84.50"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 4,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "1587.00"
+ }
+]

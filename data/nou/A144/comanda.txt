@@ -1,0 +1,13 @@
+De la: aprovizionare@casarenova.example
+Către: Prundu Materiale SRL
+Data: 19.03.2026
+Subiect: Comandă fermă
+
+Bună ziua, confirmăm comanda, conform ofertei dumneavoastră:
+
+1. MO-ZID-30 | Mortar de zidărie M5 30 kg | 25 sac | 15,58 lei/sac fără TVA
+2. EM-ALB-75 | Email alchidic alb 0,75 L | 14 buc | 33,90 lei/buc fără TVA
+3. TU-PV-110 | Tub scurgere PVC 110 mm x 2 m | 16 buc | 28,30 lei/buc fără TVA
+
+O zi bună,
+Vlad, Casa Renova SRL

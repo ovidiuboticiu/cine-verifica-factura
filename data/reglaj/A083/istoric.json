@@ -1,0 +1,106 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV7706",
+  "nr_aviz": "AV920",
+  "data": "2026-09-09",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 15,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "1792.50"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV1031",
+  "nr_aviz": "AV219",
+  "data": "2026-07-14",
+  "randuri": [
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 30,
+    "pret": "24.90"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 10,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "1194.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV5756",
+  "nr_aviz": "AV870",
+  "data": "2026-08-18",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 15,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "448.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9187",
+  "nr_aviz": "AV943",
+  "data": "2026-08-17",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 10,
+    "pret": "68.30"
+   },
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 10,
+    "pret": "142.00"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 40,
+    "pret": "46.50"
+   }
+  ],
+  "total_fara_tva": "3963.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV1483",
+  "nr_aviz": "AV544",
+  "data": "2026-09-22",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   },
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 5,
+    "pret": "68.30"
+   }
+  ],
+  "total_fara_tva": "523.50"
+ }
+]

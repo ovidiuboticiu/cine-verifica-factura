@@ -1,0 +1,56 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV6964",
+  "nr_aviz": "AV734",
+  "data": "2026-09-16",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 10,
+    "pret": "17.80"
+   }
+  ],
+  "total_fara_tva": "178.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8405",
+  "nr_aviz": "AV482",
+  "data": "2026-08-18",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 30,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "639.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7417",
+  "nr_aviz": "AV963",
+  "data": "2026-09-24",
+  "randuri": [
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 40,
+    "pret": "24.90"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 10,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "2556.00"
+ }
+]

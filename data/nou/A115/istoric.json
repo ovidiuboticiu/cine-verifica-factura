@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP240688",
+  "nr_aviz": "AE616619",
+  "data": "2026-01-07",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 24,
+    "pret": "84.50"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 24,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "2282.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID641918",
+  "nr_aviz": "AE965413",
+  "data": "2026-01-23",
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 4,
+    "pret": "15.30"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 14,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "2007.20"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID170674",
+  "nr_aviz": "AE486658",
+  "data": "2026-01-06",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 35,
+    "pret": "31.60"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 16,
+    "pret": "6.90"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "2807.60"
+ }
+]

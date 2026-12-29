@@ -1,0 +1,100 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP629404",
+  "nr_aviz": "AE615197",
+  "data": "2025-12-16",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 18,
+    "pret": "10.60"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "794.80"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP482118",
+  "nr_aviz": "AE563076",
+  "data": "2025-11-30",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 14,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "229.60"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID877673",
+  "nr_aviz": "AE239734",
+  "data": "2026-01-20",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 18,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "2718.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV379907",
+  "nr_aviz": "AE185426",
+  "data": "2025-12-31",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 25,
+    "pret": "31.60"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 4,
+    "pret": "11.20"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 8,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "966.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP405572",
+  "nr_aviz": "AE753172",
+  "data": "2025-11-23",
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 8,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "283.20"
+ }
+]

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:ID>CTV293139</cbc:ID>
+  <cbc:IssueDate>2026-02-08</cbc:IssueDate>
+  <cbc:DocumentCurrencyCode>RON</cbc:DocumentCurrencyCode>
+  <cac:DespatchDocumentReference><cbc:ID>AE710326</cbc:ID></cac:DespatchDocumentReference>
+  <cac:AccountingSupplierParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000867</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Zidarul Isteț SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000011</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Casa Renova SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingCustomerParty>
+  <cac:PaymentMeans><cbc:PaymentMeansCode>30</cbc:PaymentMeansCode><cac:PayeeFinancialAccount><cbc:ID>RO11CBVR0000000000000867</cbc:ID></cac:PayeeFinancialAccount></cac:PaymentMeans>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="RON">582.87</cbc:TaxAmount></cac:TaxTotal>
+  <cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount currencyID="RON">2775.57</cbc:TaxExclusiveAmount><cbc:PayableAmount currencyID="RON">3358.44</cbc:PayableAmount></cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XSA">18</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">509.22</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Ciment 32,5R sac 40 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>CI-32-40</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">28.29</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="H87">9</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">1291.05</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Tencuială decorativă gri 1,5 mm găleată 25 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>TD-GRI-25</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">143.45</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>3</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XSA">8</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">400.56</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Șapă autonivelantă 3-15 mm 25 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>SA-AUT-25</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">50.07</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>4</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="H87">18</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">529.74</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Tub scurgere PVC 110 mm x 2 m</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>TU-PV-110</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">29.43</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>5</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="H87">1</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">45.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Transport marfă</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>TRANSP</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">45.00</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

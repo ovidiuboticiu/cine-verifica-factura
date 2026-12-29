@@ -1,0 +1,112 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR486339",
+  "nr_aviz": "AE516994",
+  "data": "2026-03-04",
+  "randuri": [
+   {
+    "cod": "DD-125-GR",
+    "cant": 3,
+    "pret": "42.00",
+    "denumire": "Disc diamantat gresie 125 mm"
+   },
+   {
+    "cod": "BS-8-160",
+    "cant": 2,
+    "pret": "9.50",
+    "denumire": "Burghiu SDS 8 mm"
+   },
+   {
+    "cod": "MN-SET-12",
+    "cant": 1,
+    "pret": "54.00",
+    "denumire": "Mănuși de lucru, set 12 perechi"
+   },
+   {
+    "cod": "OC-PRT-1",
+    "cant": 1,
+    "pret": "14.00",
+    "denumire": "Ochelari de protecție"
+   }
+  ],
+  "total_fara_tva": "213.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV153623",
+  "nr_aviz": "AE147033",
+  "data": "2026-02-02",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 14,
+    "pret": "4.60"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 24,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "333.20"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV180779",
+  "nr_aviz": "AE430742",
+  "data": "2025-12-08",
+  "randuri": [
+   {
+    "cod": "CT-INT-ST",
+    "denumire": "Colț interior plintă stejar",
+    "cant": 24,
+    "pret": "3.20"
+   }
+  ],
+  "total_fara_tva": "76.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR617259",
+  "nr_aviz": "AE957214",
+  "data": "2026-01-11",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 24,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "1264.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP789288",
+  "nr_aviz": "AE975823",
+  "data": "2026-02-15",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 25,
+    "pret": "19.80"
+   },
+   {
+    "cod": "MN-SET-12",
+    "denumire": "Mănuși de lucru, set 12 perechi",
+    "cant": 24,
+    "pret": "54.00"
+   }
+  ],
+  "total_fara_tva": "1791.00"
+ }
+]

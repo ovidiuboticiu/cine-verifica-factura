@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV944462",
+  "nr_aviz": "AE990879",
+  "data": "2026-02-02",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 120,
+    "pret": "5.10"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 8,
+    "pret": "19.80"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 25,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "3970.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV412129",
+  "nr_aviz": "AE975281",
+  "data": "2026-01-10",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 18,
+    "pret": "19.80"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 18,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "925.20"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP792414",
+  "nr_aviz": "AE788846",
+  "data": "2026-01-31",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 9,
+    "pret": "11.20"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 18,
+    "pret": "128.00"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 14,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "2879.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP222415",
+  "nr_aviz": "AE204295",
+  "data": "2026-02-06",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 22,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "1029.60"
+ }
+]

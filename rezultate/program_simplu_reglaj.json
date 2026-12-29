@@ -1,0 +1,884 @@
+[
+ {
+  "id": "A001",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A002",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A003",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "GC-12-RU: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A004",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "PR-CW-50: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A005",
+  "nepotriviri": [
+   "cont",
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A006",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A007",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A008",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A009",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A010",
+  "nepotriviri": [
+   "duplicat"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A011",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "PR-CW-50: cantitate neclar",
+   "AD-C2-25: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A012",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [
+   "GC-12-ST: cantitate neclar",
+   "AD-C2-25: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A013",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A014",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A015",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A016",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A017",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A018",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A019",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A020",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A021",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [
+   "VL-ALB-15: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A022",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A023",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "SU-GC-35: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A024",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "SU-GC-35: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A025",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A026",
+  "nepotriviri": [],
+  "produs": [
+   "GL-FIN-20: clientul a cerut GL-INC-20"
+  ],
+  "valori": [
+   "GC-12-ST: cantitate neclar",
+   "GL-FIN-20: cantitate neclar",
+   "GL-FIN-20: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A027",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A028",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A029",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "nesigur",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A030",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A031",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "AM-QZ-10: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A032",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A033",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "nesigur",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A034",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "SU-GC-35: cantitate neclar",
+   "GC-12-ST: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A035",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A036",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A037",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "GC-12-ST: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A038",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A039",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A040",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A041",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "SI-SAN-280: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A042",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "GL-FIN-20: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A043",
+  "nepotriviri": [
+   "produs"
+  ],
+  "produs": [
+   "VT-MIN-10: nu e în comandă"
+  ],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A044",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A045",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "SU-GC-35: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A046",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A047",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A048",
+  "nepotriviri": [
+   "duplicat"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A049",
+  "nepotriviri": [],
+  "produs": [
+   "GC-12-RU: clientul a cerut GC-12-ST"
+  ],
+  "valori": [
+   "GC-12-RU: cantitate neclar",
+   "VL-CRM-15: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A050",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A051",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "VT-MIN-05: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A052",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A053",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A054",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A055",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A056",
+  "nepotriviri": [
+   "cont",
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A057",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A058",
+  "nepotriviri": [
+   "cumparator"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A059",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A060",
+  "nepotriviri": [
+   "duplicat"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A061",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "SU-GC-25: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A062",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A063",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "PR-CW-50: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A064",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [
+   "VT-MIN-10: oferit în loc, dar neacceptat clar"
+  ],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A065",
+  "nepotriviri": [
+   "transport"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A066",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A067",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "GL-INC-20: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A068",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A069",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "nesigur",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A070",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A071",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [
+   "GC-12-ST: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A072",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A073",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A074",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "GC-12-ST: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A075",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A076",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "PR-CW-50: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A077",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A078",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A079",
+  "nepotriviri": [
+   "cantitate",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A080",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A081",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A082",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A083",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "PR-CW-50: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A084",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "nesigur",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A085",
+  "nepotriviri": [
+   "cantitate",
+   "pret"
+  ],
+  "produs": [
+   "PR-CW-50: oferit în loc, dar neacceptat clar"
+  ],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A086",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "GC-12-RU: cantitate neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A087",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A088",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A089",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A090",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ }
+]

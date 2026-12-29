@@ -1,0 +1,102 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID165534",
+  "nr_aviz": "AE567699",
+  "data": "2025-12-25",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 16,
+    "pret": "6.90"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 25,
+    "pret": "31.60"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "1504.40"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV882604",
+  "nr_aviz": "AE293221",
+  "data": "2025-11-04",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 24,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "1958.40"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID567820",
+  "nr_aviz": "AE565974",
+  "data": "2025-12-16",
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 8,
+    "pret": "15.30"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 18,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "2624.40"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR248758",
+  "nr_aviz": "AE606712",
+  "data": "2025-11-19",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 16,
+    "pret": "46.80"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 8,
+    "pret": "104.60"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 16,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "2091.20"
+ }
+]

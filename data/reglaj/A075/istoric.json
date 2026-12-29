@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV4013",
+  "nr_aviz": "AV909",
+  "data": "2026-09-17",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 20,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3302.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV4508",
+  "nr_aviz": "AV894",
+  "data": "2026-09-06",
+  "randuri": [
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 12,
+    "pret": "44.70"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 40,
+    "pret": "27.40"
+   }
+  ],
+  "total_fara_tva": "1632.40"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV5060",
+  "nr_aviz": "AV779",
+  "data": "2026-08-31",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 30,
+    "pret": "46.50"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 12,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3267.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV9524",
+  "nr_aviz": "AV676",
+  "data": "2026-09-06",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 15,
+    "pret": "142.00"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 20,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "3024.00"
+ }
+]

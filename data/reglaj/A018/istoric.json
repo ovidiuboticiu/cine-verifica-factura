@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV1368",
+  "nr_aviz": "AV892",
+  "data": "2026-09-04",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 50,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "1065.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV1339",
+  "nr_aviz": "AV424",
+  "data": "2026-08-02",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 40,
+    "pret": "38.90"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 10,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3116.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV4273",
+  "nr_aviz": "AV125",
+  "data": "2026-09-13",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 12,
+    "pret": "68.30"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 40,
+    "pret": "24.90"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 40,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "3371.60"
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV6050",
+  "nr_aviz": "AV540",
+  "data": "2026-09-02",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 10,
+    "pret": "142.00"
+   }
+  ],
+  "total_fara_tva": "1420.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV6124",
+  "nr_aviz": "AV324",
+  "data": "2026-10-04",
+  "randuri": [
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 15,
+    "pret": "27.40"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 15,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "2751.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8163",
+  "nr_aviz": "AV224",
+  "data": "2026-08-07",
+  "randuri": [
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 50,
+    "pret": "5.70"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 10,
+    "pret": "27.40"
+   }
+  ],
+  "total_fara_tva": "559.00"
+ }
+]

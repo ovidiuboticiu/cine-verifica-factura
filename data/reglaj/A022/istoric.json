@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV6400",
+  "nr_aviz": "AV846",
+  "data": "2026-08-15",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 20,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3120.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV3117",
+  "nr_aviz": "AV805",
+  "data": "2026-10-01",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 15,
+    "pret": "29.90"
+   },
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "630.50"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV5932",
+  "nr_aviz": "AV336",
+  "data": "2026-09-12",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 10,
+    "pret": "46.50"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 50,
+    "pret": "8.90"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 5,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "1066.00"
+ }
+]

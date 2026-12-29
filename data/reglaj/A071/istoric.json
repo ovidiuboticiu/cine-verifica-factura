@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV3977",
+  "nr_aviz": "AV631",
+  "data": "2026-09-05",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 10,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "1560.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9913",
+  "nr_aviz": "AV943",
+  "data": "2026-08-11",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 5,
+    "pret": "14.60"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 20,
+    "pret": "119.50"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 150,
+    "pret": "8.90"
+   }
+  ],
+  "total_fara_tva": "3798.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV1169",
+  "nr_aviz": "AV923",
+  "data": "2026-10-20",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 50,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "1945.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV8279",
+  "nr_aviz": "AV762",
+  "data": "2026-10-14",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   },
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 100,
+    "pret": "5.70"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 15,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3092.00"
+ }
+]

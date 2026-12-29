@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV4437",
+  "nr_aviz": "AV285",
+  "data": "2026-08-17",
+  "randuri": [
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 30,
+    "pret": "27.40"
+   },
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 20,
+    "pret": "33.80"
+   },
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 5,
+    "pret": "68.30"
+   }
+  ],
+  "total_fara_tva": "1839.50"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV2514",
+  "nr_aviz": "AV739",
+  "data": "2026-07-22",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 10,
+    "pret": "142.00"
+   },
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 100,
+    "pret": "5.70"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 10,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "2437.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV6589",
+  "nr_aviz": "AV896",
+  "data": "2026-06-14",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "14.60"
+   }
+  ],
+  "total_fara_tva": "175.20"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV7514",
+  "nr_aviz": "AV639",
+  "data": "2026-08-18",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 12,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "358.80"
+ }
+]

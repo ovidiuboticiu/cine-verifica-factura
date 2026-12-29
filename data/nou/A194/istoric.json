@@ -1,0 +1,56 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR740975",
+  "nr_aviz": "AE486146",
+  "data": "2025-10-30",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "139.00"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 14,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "1739.00"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP872502",
+  "nr_aviz": "AE376742",
+  "data": "2025-12-21",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 9,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "123.30"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV997107",
+  "nr_aviz": "AE473630",
+  "data": "2025-11-16",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 8,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "1024.00"
+ }
+]

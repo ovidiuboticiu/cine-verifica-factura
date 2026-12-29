@@ -1,0 +1,726 @@
+[
+ {
+  "id": "A001",
+  "grupa": "simplu",
+  "situatie": "F12",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A002",
+  "grupa": "dificil",
+  "situatie": "F4",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A003",
+  "grupa": "dificil",
+  "situatie": "E1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A004",
+  "grupa": "dificil",
+  "situatie": "B9",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A005",
+  "grupa": "dificil",
+  "situatie": "DUBLA",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont",
+   "pret"
+  ]
+ },
+ {
+  "id": "A006",
+  "grupa": "simplu",
+  "situatie": "ok",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A007",
+  "grupa": "dificil",
+  "situatie": "F11",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A008",
+  "grupa": "simplu",
+  "situatie": "A1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A009",
+  "grupa": "simplu",
+  "situatie": "ok",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A010",
+  "grupa": "dificil",
+  "situatie": "D2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A011",
+  "grupa": "dificil",
+  "situatie": "F8",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A012",
+  "grupa": "dificil",
+  "situatie": "DUBLA2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul",
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A013",
+  "grupa": "dificil",
+  "situatie": "F13",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A014",
+  "grupa": "simplu",
+  "situatie": "A3",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A015",
+  "grupa": "simplu",
+  "situatie": "B1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A016",
+  "grupa": "simplu",
+  "situatie": "A5",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A017",
+  "grupa": "dificil",
+  "situatie": "E0",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A018",
+  "grupa": "dificil",
+  "situatie": "C1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A019",
+  "grupa": "dificil",
+  "situatie": "E1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A020",
+  "grupa": "simplu",
+  "situatie": "F11",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A021",
+  "grupa": "dificil",
+  "situatie": "DUBLA2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul",
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A022",
+  "grupa": "simplu",
+  "situatie": "F12",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A023",
+  "grupa": "dificil",
+  "situatie": "B6",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A024",
+  "grupa": "dificil",
+  "situatie": "B6",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A025",
+  "grupa": "simplu",
+  "situatie": "F12",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A026",
+  "grupa": "dificil",
+  "situatie": "B7t",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A027",
+  "grupa": "simplu",
+  "situatie": "ok",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A028",
+  "grupa": "simplu",
+  "situatie": "F2",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A029",
+  "grupa": "dificil",
+  "situatie": "F13",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A030",
+  "grupa": "simplu",
+  "situatie": "A2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A031",
+  "grupa": "dificil",
+  "situatie": "F8",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A032",
+  "grupa": "dificil",
+  "situatie": "F4",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A033",
+  "grupa": "dificil",
+  "situatie": "F1",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A034",
+  "grupa": "dificil",
+  "situatie": "F10",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A035",
+  "grupa": "simplu",
+  "situatie": "F11",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A036",
+  "grupa": "simplu",
+  "situatie": "F2",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A037",
+  "grupa": "dificil",
+  "situatie": "B1r",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A038",
+  "grupa": "simplu",
+  "situatie": "B3",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A039",
+  "grupa": "simplu",
+  "situatie": "A5",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A040",
+  "grupa": "dificil",
+  "situatie": "F4",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A041",
+  "grupa": "dificil",
+  "situatie": "F8",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A042",
+  "grupa": "dificil",
+  "situatie": "B9",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A043",
+  "grupa": "simplu",
+  "situatie": "B4",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A044",
+  "grupa": "dificil",
+  "situatie": "E2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A045",
+  "grupa": "dificil",
+  "situatie": "F10",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A046",
+  "grupa": "dificil",
+  "situatie": "ok",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A047",
+  "grupa": "dificil",
+  "situatie": "B5",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A048",
+  "grupa": "dificil",
+  "situatie": "D2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A049",
+  "grupa": "dificil",
+  "situatie": "B7t",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A050",
+  "grupa": "simplu",
+  "situatie": "A1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A051",
+  "grupa": "dificil",
+  "situatie": "F9",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A052",
+  "grupa": "dificil",
+  "situatie": "B5",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "livrare"
+  ]
+ },
+ {
+  "id": "A053",
+  "grupa": "dificil",
+  "situatie": "E2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A054",
+  "grupa": "dificil",
+  "situatie": "B1r",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A055",
+  "grupa": "simplu",
+  "situatie": "C1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A056",
+  "grupa": "dificil",
+  "situatie": "DUBLA",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont",
+   "pret"
+  ]
+ },
+ {
+  "id": "A057",
+  "grupa": "simplu",
+  "situatie": "A3",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A058",
+  "grupa": "simplu",
+  "situatie": "C2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cumparator"
+  ]
+ },
+ {
+  "id": "A059",
+  "grupa": "simplu",
+  "situatie": "B2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A060",
+  "grupa": "simplu",
+  "situatie": "D1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "duplicat"
+  ]
+ },
+ {
+  "id": "A061",
+  "grupa": "dificil",
+  "situatie": "F10",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A062",
+  "grupa": "simplu",
+  "situatie": "F12",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A063",
+  "grupa": "dificil",
+  "situatie": "F14",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A064",
+  "grupa": "dificil",
+  "situatie": "B7",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A065",
+  "grupa": "dificil",
+  "situatie": "B8",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A066",
+  "grupa": "dificil",
+  "situatie": "F11",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A067",
+  "grupa": "dificil",
+  "situatie": "F9",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A068",
+  "grupa": "simplu",
+  "situatie": "F2",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A069",
+  "grupa": "dificil",
+  "situatie": "F1",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A070",
+  "grupa": "simplu",
+  "situatie": "ok",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A071",
+  "grupa": "dificil",
+  "situatie": "C1",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cont"
+  ]
+ },
+ {
+  "id": "A072",
+  "grupa": "simplu",
+  "situatie": "F11",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A073",
+  "grupa": "simplu",
+  "situatie": "A2",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "calcul"
+  ]
+ },
+ {
+  "id": "A074",
+  "grupa": "dificil",
+  "situatie": "B2p",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A075",
+  "grupa": "simplu",
+  "situatie": "F2",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A076",
+  "grupa": "dificil",
+  "situatie": "F14",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A077",
+  "grupa": "dificil",
+  "situatie": "B1h",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A078",
+  "grupa": "dificil",
+  "situatie": "F13",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A079",
+  "grupa": "dificil",
+  "situatie": "B8",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "transport"
+  ]
+ },
+ {
+  "id": "A080",
+  "grupa": "dificil",
+  "situatie": "B2p",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "cantitate"
+  ]
+ },
+ {
+  "id": "A081",
+  "grupa": "dificil",
+  "situatie": "ok",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A082",
+  "grupa": "dificil",
+  "situatie": "F9",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A083",
+  "grupa": "dificil",
+  "situatie": "E0",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A084",
+  "grupa": "dificil",
+  "situatie": "F14",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A085",
+  "grupa": "dificil",
+  "situatie": "B7",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "produs"
+  ]
+ },
+ {
+  "id": "A086",
+  "grupa": "dificil",
+  "situatie": "F1",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A087",
+  "grupa": "dificil",
+  "situatie": "B1h",
+  "verdict": "nepotriviri",
+  "tipuri": [
+   "pret"
+  ]
+ },
+ {
+  "id": "A088",
+  "grupa": "dificil",
+  "situatie": "F11",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A089",
+  "grupa": "dificil",
+  "situatie": "ok",
+  "verdict": "in_regula",
+  "tipuri": []
+ },
+ {
+  "id": "A090",
+  "grupa": "dificil",
+  "situatie": "E0",
+  "verdict": "in_regula",
+  "tipuri": []
+ }
+]

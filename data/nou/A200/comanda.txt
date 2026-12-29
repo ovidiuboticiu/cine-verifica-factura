@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Constructal Vestic SRL
+Data: 04.02.2026
+Subiect: Necesar materiale
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. TD-ALB-25 | Tencuială decorativă albă 1,5 mm găleată 25 kg | 24 buc | 132,05 lei/buc fără TVA
+2. BE-CAL-12 | Bec LED 12 W lumină caldă | 6 buc | 10,64 lei/buc fără TVA
+3. CO-ALU-25 | Colțar aluminiu perforat 2,5 m | 9 buc | 6,03 lei/buc fără TVA
+4. BC-10-60 | Bloc BCA 600 x 200 x 100 mm | 14 buc | 7,18 lei/buc fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

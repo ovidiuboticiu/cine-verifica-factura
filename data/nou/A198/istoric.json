@@ -1,0 +1,78 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP481700",
+  "nr_aviz": "AE325960",
+  "data": "2026-02-11",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 22,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "1029.60"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP737238",
+  "nr_aviz": "AE483984",
+  "data": "2025-12-16",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 16,
+    "pret": "44.20"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 25,
+    "pret": "31.60"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 36,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "3182.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR923164",
+  "nr_aviz": "AE692210",
+  "data": "2025-12-24",
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 6,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "212.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID257314",
+  "nr_aviz": "AE645364",
+  "data": "2026-01-03",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 25,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "410.00"
+ }
+]

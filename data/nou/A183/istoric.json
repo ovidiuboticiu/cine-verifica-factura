@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR997211",
+  "nr_aviz": "AE802416",
+  "data": "2025-11-02",
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 6,
+    "pret": "35.40"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 45,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "5972.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP883973",
+  "nr_aviz": "AE691927",
+  "data": "2025-12-31",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 35,
+    "pret": "16.40"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 6,
+    "pret": "10.60"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 24,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "3709.60"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR747713",
+  "nr_aviz": "AE365463",
+  "data": "2025-12-26",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 45,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "3802.50"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP151697",
+  "nr_aviz": "AE976272",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 16,
+    "pret": "6.90"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 16,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "2158.40"
+ }
+]

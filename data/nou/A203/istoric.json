@@ -1,0 +1,84 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID128811",
+  "nr_aviz": "AE945117",
+  "data": "2026-03-01",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 160,
+    "pret": "3.40"
+   },
+   {
+    "cod": "TP-PPR-20",
+    "denumire": "Țeavă PPR 20 mm",
+    "cant": 80,
+    "pret": "4.30"
+   },
+   {
+    "cod": "PL-STJ-25",
+    "denumire": "Plintă stejar, bară 2,5 m",
+    "cant": 8,
+    "pret": "21.50"
+   }
+  ],
+  "total_fara_tva": "1060.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV586573",
+  "nr_aviz": "AE451996",
+  "data": "2025-12-26",
+  "randuri": [
+   {
+    "cod": "CT-INT-ST",
+    "denumire": "Colț interior plintă stejar",
+    "cant": 9,
+    "pret": "3.20"
+   }
+  ],
+  "total_fara_tva": "28.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV524706",
+  "nr_aviz": "AE597195",
+  "data": "2026-01-22",
+  "randuri": [
+   {
+    "cod": "FY-25-RO",
+    "denumire": "Conductor FY 2,5 mmp roșu",
+    "cant": 60,
+    "pret": "2.10"
+   }
+  ],
+  "total_fara_tva": "126.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV996478",
+  "nr_aviz": "AE998245",
+  "data": "2026-02-04",
+  "randuri": [
+   {
+    "cod": "FO-PAR-5",
+    "denumire": "Folie parchet 5 mm, pachet 5 mp",
+    "cant": 24,
+    "pret": "38.00"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 8,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "996.80"
+ }
+]

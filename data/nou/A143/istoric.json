@@ -1,0 +1,86 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR632341",
+  "nr_aviz": "AE757226",
+  "data": "2026-02-10",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 4,
+    "pret": "6.90"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 25,
+    "pret": "16.40"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "1343.60"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID351997",
+  "nr_aviz": "AE386449",
+  "data": "2026-01-06",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 35,
+    "pret": "52.70"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 8,
+    "pret": "128.00"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "3424.50"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID778911",
+  "nr_aviz": "AE494791",
+  "data": "2026-02-17",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 8,
+    "pret": "16.40"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 36,
+    "pret": "46.80"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 24,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "3553.60"
+ }
+]

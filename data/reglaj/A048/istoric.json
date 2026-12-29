@@ -1,0 +1,116 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV75311",
+  "nr_aviz": "AV9314",
+  "data": "2026-11-14",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "cant": 5,
+    "pret": "148.20",
+    "denumire": "Vopsea lavabilă interior crem 15 L"
+   },
+   {
+    "cod": "PR-UW-50",
+    "cant": 15,
+    "pret": "14.60",
+    "denumire": "Profil metalic UW 50 x 3000 mm"
+   }
+  ],
+  "total_fara_tva": "960.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV3297",
+  "nr_aviz": "AV512",
+  "data": "2026-09-02",
+  "randuri": [
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 40,
+    "pret": "27.40"
+   }
+  ],
+  "total_fara_tva": "1096.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV3456",
+  "nr_aviz": "AV111",
+  "data": "2026-09-16",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 5,
+    "pret": "17.80"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 20,
+    "pret": "46.50"
+   }
+  ],
+  "total_fara_tva": "1019.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8449",
+  "nr_aviz": "AV628",
+  "data": "2026-08-13",
+  "randuri": [
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 40,
+    "pret": "33.80"
+   }
+  ],
+  "total_fara_tva": "1352.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV7115",
+  "nr_aviz": "AV951",
+  "data": "2026-09-24",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 15,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "448.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV6906",
+  "nr_aviz": "AV587",
+  "data": "2026-08-19",
+  "randuri": [
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 200,
+    "pret": "8.90"
+   },
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 15,
+    "pret": "17.80"
+   }
+  ],
+  "total_fara_tva": "2047.00"
+ }
+]

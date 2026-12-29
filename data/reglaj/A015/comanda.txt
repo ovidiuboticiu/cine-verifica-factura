@@ -1,0 +1,14 @@
+De la: achizitii@casarenova.example
+Către: Bricomat Vest SRL
+Data: 12.09.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. GC-12-ST | Placă gips-carton standard 12,5 x 1200 x 2600 mm | 20 buc | 29,64 lei/buc fără TVA
+2. SI-SAN-280 | Silicon sanitar alb 280 ml | 12 buc | 16,91 lei/buc fără TVA
+3. VL-ALB-15 | Vopsea lavabilă interior albă 15 L | 12 buc | 142,00 lei/buc fără TVA
+
+Mulțumim,
+Casa Renova SRL

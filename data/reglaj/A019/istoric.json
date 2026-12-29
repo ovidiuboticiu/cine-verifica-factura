@@ -1,0 +1,118 @@
+[
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV1830",
+  "nr_aviz": "AV503",
+  "data": "2026-06-29",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 10,
+    "pret": "46.50"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 40,
+    "pret": "21.30"
+   },
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 20,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "1681.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV2296",
+  "nr_aviz": "AV405",
+  "data": "2026-07-10",
+  "randuri": [
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 15,
+    "pret": "33.80"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 20,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3627.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV5753",
+  "nr_aviz": "AV745",
+  "data": "2026-06-28",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 20,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "598.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8296",
+  "nr_aviz": "AV691",
+  "data": "2026-08-20",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 40,
+    "pret": "21.30"
+   },
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 50,
+    "pret": "5.70"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "1807.50"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV5690",
+  "nr_aviz": "AV990",
+  "data": "2026-08-22",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "14.60"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 5,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "295.50"
+ }
+]

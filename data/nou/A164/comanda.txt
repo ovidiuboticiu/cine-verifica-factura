@@ -1,0 +1,13 @@
+De la: aprovizionare@casarenova.example
+Către: Zidarul Isteț SRL
+Data: 19.01.2026
+Subiect: Comandă fermă
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. CI-42-40 | Ciment Portland 42,5R sac 40 kg | 14 sac | 31,60 lei/sac fără TVA
+2. TE-PX-16 | Țeavă PEX cu barieră de oxigen 16 mm | 25 ml | 3,23 lei/ml fără TVA
+3. BC-10-60 | Bloc BCA 600 x 200 x 100 mm | 8 buc | 6,90 lei/buc fără TVA
+
+O zi bună,
+Sorina, Casa Renova SRL

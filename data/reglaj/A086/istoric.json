@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7337",
+  "nr_aviz": "AV157",
+  "data": "2026-09-22",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 50,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "1065.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV9777",
+  "nr_aviz": "AV385",
+  "data": "2026-09-07",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 5,
+    "pret": "18.20"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 5,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "247.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV4476",
+  "nr_aviz": "AV213",
+  "data": "2026-08-13",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 5,
+    "pret": "18.20"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 30,
+    "pret": "27.40"
+   }
+  ],
+  "total_fara_tva": "913.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV7153",
+  "nr_aviz": "AV649",
+  "data": "2026-10-08",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 12,
+    "pret": "29.90"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 20,
+    "pret": "46.50"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 5,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "2068.80"
+ }
+]

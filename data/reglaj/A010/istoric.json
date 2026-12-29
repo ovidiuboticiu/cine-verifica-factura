@@ -1,0 +1,146 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV7192",
+  "nr_aviz": "AV243",
+  "data": "2026-06-17",
+  "randuri": [
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 40,
+    "pret": "24.90"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 15,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "2788.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV80773",
+  "nr_aviz": "AV4198",
+  "data": "2026-09-06",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "cant": 5,
+    "pret": "18.20",
+    "denumire": "Profil metalic CW 50 x 3000 mm"
+   },
+   {
+    "cod": "CB-3x15",
+    "cant": 200,
+    "pret": "5.93",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp"
+   },
+   {
+    "cod": "GC-12-RU",
+    "cant": 12,
+    "pret": "42.47",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm"
+   }
+  ],
+  "total_fara_tva": "1786.64"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV3088",
+  "nr_aviz": "AV938",
+  "data": "2026-08-05",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 5,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "91.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV5262",
+  "nr_aviz": "AV413",
+  "data": "2026-06-09",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 20,
+    "pret": "156.00"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 50,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "5065.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV2012",
+  "nr_aviz": "AV209",
+  "data": "2026-07-23",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 5,
+    "pret": "29.90"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 40,
+    "pret": "38.90"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 10,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3265.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV1127",
+  "nr_aviz": "AV451",
+  "data": "2026-07-12",
+  "randuri": [
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 5,
+    "pret": "44.70"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 15,
+    "pret": "24.90"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 20,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "3717.00"
+ }
+]

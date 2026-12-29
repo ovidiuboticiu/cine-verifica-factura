@@ -1,0 +1,128 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV66890",
+  "nr_aviz": "AV4455",
+  "data": "2026-09-19",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "cant": 12,
+    "pret": "14.60",
+    "denumire": "Profil metalic UW 50 x 3000 mm"
+   },
+   {
+    "cod": "SP-PU-750",
+    "cant": 12,
+    "pret": "29.90",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml"
+   }
+  ],
+  "total_fara_tva": "534.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV9469",
+  "nr_aviz": "AV380",
+  "data": "2026-06-30",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 15,
+    "pret": "17.80"
+   },
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "14.60"
+   }
+  ],
+  "total_fara_tva": "413.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV4061",
+  "nr_aviz": "AV436",
+  "data": "2026-08-19",
+  "randuri": [
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 30,
+    "pret": "33.80"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 5,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "1163.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9287",
+  "nr_aviz": "AV180",
+  "data": "2026-09-08",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 5,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "149.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV4751",
+  "nr_aviz": "AV736",
+  "data": "2026-07-26",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 10,
+    "pret": "68.30"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 20,
+    "pret": "27.40"
+   }
+  ],
+  "total_fara_tva": "1231.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9359",
+  "nr_aviz": "AV539",
+  "data": "2026-07-21",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 12,
+    "pret": "142.00"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 10,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "2003.00"
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV3608",
+  "nr_aviz": "AV501",
+  "data": "2026-08-08",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 60,
+    "pret": "21.30"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 30,
+    "pret": "24.90"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 5,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "2174.50"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV2458",
+  "nr_aviz": "AV596",
+  "data": "2026-08-03",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 20,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "2390.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV4360",
+  "nr_aviz": "AV690",
+  "data": "2026-07-30",
+  "randuri": [
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 30,
+    "pret": "33.80"
+   },
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 50,
+    "pret": "5.70"
+   }
+  ],
+  "total_fara_tva": "1299.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV3837",
+  "nr_aviz": "AV216",
+  "data": "2026-07-23",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 40,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "1556.00"
+ }
+]

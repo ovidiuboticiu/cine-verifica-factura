@@ -1,0 +1,78 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP757288",
+  "nr_aviz": "AE632965",
+  "data": "2026-01-05",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 16,
+    "pret": "44.20"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 16,
+    "pret": "104.60"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 4,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "2516.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID308379",
+  "nr_aviz": "AE462412",
+  "data": "2026-02-06",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "cant": 4,
+    "pret": "157.04",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg"
+   }
+  ],
+  "total_fara_tva": "628.16"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID919487",
+  "nr_aviz": "AE390160",
+  "data": "2026-02-10",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 18,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "82.80"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV590402",
+  "nr_aviz": "AE214984",
+  "data": "2025-12-17",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "cant": 14,
+    "pret": "168.03",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg"
+   }
+  ],
+  "total_fara_tva": "2352.42"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID198921",
+  "nr_aviz": "AE388326",
+  "data": "2026-01-22",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 4,
+    "pret": "28.30"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 4,
+    "pret": "72.40"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 8,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "492.40"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV650497",
+  "nr_aviz": "AE454392",
+  "data": "2026-01-14",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 8,
+    "pret": "84.50"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 16,
+    "pret": "44.20"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 8,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "1962.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP698064",
+  "nr_aviz": "AE870241",
+  "data": "2025-12-31",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "604.00"
+ }
+]

@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Constructal Vestic SRL
+Data: 16.03.2026
+Subiect: Comandă fermă
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. HI-FLX-20 | Mortar hidroizolant flexibil 20 kg | 8 sac | 128,00 lei/sac fără TVA
+2. PV-GRI-3 | Covor PVC gri 3 mm | 45 mp | 45,97 lei/mp fără TVA
+3. TU-PV-110 | Tub scurgere PVC 110 mm x 2 m | 14 buc | 29,43 lei/buc fără TVA
+4. CI-32-40 | Ciment 32,5R sac 40 kg | 18 sac | 27,20 lei/sac fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

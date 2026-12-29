@@ -1,0 +1,122 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV453815",
+  "nr_aviz": "AE276743",
+  "data": "2026-01-01",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 16,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "505.60"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP508421",
+  "nr_aviz": "AE891350",
+  "data": "2026-01-02",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 28,
+    "pret": "44.20"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 25,
+    "pret": "3.40"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 14,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "1514.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID366022",
+  "nr_aviz": "AE226725",
+  "data": "2025-12-02",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 16,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "110.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV718121",
+  "nr_aviz": "AE425376",
+  "data": "2026-01-31",
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "cant": 16,
+    "pret": "75.30",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm"
+   },
+   {
+    "cod": "SA-USC-30",
+    "cant": 8,
+    "pret": "18.90",
+    "denumire": "Șapă uscată de ciment 30 kg"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 9,
+    "pret": "14.54",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm"
+   }
+  ],
+  "total_fara_tva": "1486.86"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID528887",
+  "nr_aviz": "AE192935",
+  "data": "2025-11-11",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 14,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "1792.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID383055",
+  "nr_aviz": "AE764996",
+  "data": "2025-12-23",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 16,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "73.60"
+ }
+]

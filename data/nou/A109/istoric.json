@@ -1,0 +1,50 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID927791",
+  "nr_aviz": "AE444924",
+  "data": "2025-11-11",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 18,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "340.20"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR413605",
+  "nr_aviz": "AE197326",
+  "data": "2025-11-24",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 9,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "254.70"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID357069",
+  "nr_aviz": "AE995597",
+  "data": "2025-10-31",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 45,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "738.00"
+ }
+]

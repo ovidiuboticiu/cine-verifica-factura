@@ -1,0 +1,134 @@
+[
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7352",
+  "nr_aviz": "AV962",
+  "data": "2026-07-25",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 20,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "598.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV4843",
+  "nr_aviz": "AV566",
+  "data": "2026-07-26",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "18.20"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "31.20"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 5,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "1466.40"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV2827",
+  "nr_aviz": "AV831",
+  "data": "2026-07-12",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 20,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "598.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV3110",
+  "nr_aviz": "AV203",
+  "data": "2026-07-04",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "18.20"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 50,
+    "pret": "8.90"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "1333.90"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV6734",
+  "nr_aviz": "AV271",
+  "data": "2026-08-26",
+  "randuri": [
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 40,
+    "pret": "33.80"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 60,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "3686.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV61498",
+  "nr_aviz": "AV3374",
+  "data": "2026-09-22",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "cant": 20,
+    "pret": "14.60",
+    "denumire": "Profil metalic UW 50 x 3000 mm"
+   },
+   {
+    "cod": "SI-SAN-280",
+    "cant": 5,
+    "pret": "16.91",
+    "denumire": "Silicon sanitar alb 280 ml"
+   }
+  ],
+  "total_fara_tva": "376.55"
+ }
+]

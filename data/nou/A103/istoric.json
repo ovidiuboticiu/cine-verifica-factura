@@ -1,0 +1,140 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "MTR286901",
+  "nr_aviz": "AE752158",
+  "data": "2026-03-22",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "cant": 8,
+    "pret": "128.00",
+    "denumire": "Mortar hidroizolant flexibil 20 kg"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 45,
+    "pret": "45.97",
+    "denumire": "Covor PVC gri 3 mm"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 14,
+    "pret": "29.43",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m"
+   },
+   {
+    "cod": "CI-32-40",
+    "cant": 18,
+    "pret": "27.20",
+    "denumire": "Ciment 32,5R sac 40 kg"
+   }
+  ],
+  "total_fara_tva": "3994.27"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP595609",
+  "nr_aviz": "AE849766",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 16,
+    "pret": "33.90"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 24,
+    "pret": "139.00"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 18,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "3982.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV627322",
+  "nr_aviz": "AE944320",
+  "data": "2026-02-15",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 16,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "542.40"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID265071",
+  "nr_aviz": "AE127574",
+  "data": "2026-01-16",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 18,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "2304.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR418368",
+  "nr_aviz": "AE303276",
+  "data": "2026-01-11",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 36,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "1684.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR226670",
+  "nr_aviz": "AE746140",
+  "data": "2026-02-11",
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 6,
+    "pret": "15.30"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 25,
+    "pret": "3.40"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 4,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "200.00"
+ }
+]

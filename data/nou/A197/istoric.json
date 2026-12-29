@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID762656",
+  "nr_aviz": "AE188997",
+  "data": "2026-02-24",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 14,
+    "pret": "19.80"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 16,
+    "pret": "84.50"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 18,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "1924.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR812865",
+  "nr_aviz": "AE770995",
+  "data": "2025-12-27",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 24,
+    "pret": "5.80"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 45,
+    "pret": "44.20"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 16,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "2877.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR652255",
+  "nr_aviz": "AE115587",
+  "data": "2026-01-03",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 16,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "843.20"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR729268",
+  "nr_aviz": "AE122224",
+  "data": "2026-03-04",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 8,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "89.60"
+ }
+]

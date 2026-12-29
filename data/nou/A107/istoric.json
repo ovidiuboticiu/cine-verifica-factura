@@ -1,0 +1,124 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR956588",
+  "nr_aviz": "AE917392",
+  "data": "2026-01-12",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 4,
+    "pret": "11.20"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 4,
+    "pret": "6.90"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 22,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "1044.80"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV666556",
+  "nr_aviz": "AE869004",
+  "data": "2026-01-02",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 8,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "36.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID603584",
+  "nr_aviz": "AE760900",
+  "data": "2026-02-02",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "139.00"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 45,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "4358.50"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID927395",
+  "nr_aviz": "AE448435",
+  "data": "2025-12-26",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 24,
+    "pret": "11.20"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 24,
+    "pret": "18.90"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 6,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "757.20"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID155661",
+  "nr_aviz": "AE274363",
+  "data": "2026-01-13",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 14,
+    "pret": "10.60"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 25,
+    "pret": "5.10"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 24,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "928.70"
+ }
+]

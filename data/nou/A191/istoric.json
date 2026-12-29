@@ -1,0 +1,56 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV177678",
+  "nr_aviz": "AE390627",
+  "data": "2025-12-21",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 18,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "295.20"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP350622",
+  "nr_aviz": "AE225282",
+  "data": "2025-11-23",
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 9,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "137.70"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV386732",
+  "nr_aviz": "AE157396",
+  "data": "2025-11-30",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 24,
+    "pret": "52.70"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 24,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "3775.20"
+ }
+]

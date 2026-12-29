@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV1233",
+  "nr_aviz": "AV256",
+  "data": "2026-09-10",
+  "randuri": [
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 20,
+    "pret": "44.70"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 60,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "3228.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV4340",
+  "nr_aviz": "AV888",
+  "data": "2026-10-05",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 12,
+    "pret": "142.00"
+   }
+  ],
+  "total_fara_tva": "1704.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8999",
+  "nr_aviz": "AV447",
+  "data": "2026-09-12",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 15,
+    "pret": "142.00"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 40,
+    "pret": "27.40"
+   },
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 20,
+    "pret": "33.80"
+   }
+  ],
+  "total_fara_tva": "3902.00"
+ }
+]

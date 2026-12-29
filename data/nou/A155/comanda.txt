@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Prundu Materiale SRL
+Data: 27.03.2026
+Subiect: Materiale lucrare
+
+Bună ziua, confirmăm comanda, conform ofertei dumneavoastră:
+
+1. OS-12-25 | Placă OSB3 12 x 1250 x 2500 mm | 18 buc | 68,78 lei/buc fără TVA
+2. CI-32-40 | Ciment 32,5R sac 40 kg | 18 sac | 27,20 lei/sac fără TVA
+3. TD-GRI-25 | Tencuială decorativă gri 1,5 mm găleată 25 kg | 14 buc | 151,00 lei/buc fără TVA
+4. SA-USC-30 | Șapă uscată de ciment 30 kg | 14 sac | 17,96 lei/sac fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

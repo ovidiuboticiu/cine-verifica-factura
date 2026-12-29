@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID159682",
+  "nr_aviz": "AE450405",
+  "data": "2026-01-20",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 4,
+    "pret": "28.30"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 6,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "176.80"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID320673",
+  "nr_aviz": "AE494819",
+  "data": "2026-02-10",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 4,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "18.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR385201",
+  "nr_aviz": "AE956014",
+  "data": "2025-12-08",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 14,
+    "pret": "18.90"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 14,
+    "pret": "31.60"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 24,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "3779.00"
+ }
+]

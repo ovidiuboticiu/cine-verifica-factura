@@ -1,0 +1,112 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV6837",
+  "nr_aviz": "AV377",
+  "data": "2026-10-14",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 10,
+    "pret": "17.80"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 12,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "714.40"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV6475",
+  "nr_aviz": "AV271",
+  "data": "2026-10-08",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 15,
+    "pret": "14.60"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 30,
+    "pret": "38.90"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 30,
+    "pret": "24.90"
+   }
+  ],
+  "total_fara_tva": "2133.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV1199",
+  "nr_aviz": "AV672",
+  "data": "2026-09-23",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "18.20"
+   },
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 10,
+    "pret": "33.80"
+   },
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 5,
+    "pret": "68.30"
+   }
+  ],
+  "total_fara_tva": "861.50"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV6068",
+  "nr_aviz": "AV655",
+  "data": "2026-08-15",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 30,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "1167.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV2168",
+  "nr_aviz": "AV209",
+  "data": "2026-08-20",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 12,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "1434.00"
+ }
+]

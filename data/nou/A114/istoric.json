@@ -1,0 +1,124 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV685208",
+  "nr_aviz": "AE488763",
+  "data": "2025-12-20",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 8,
+    "pret": "33.90"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 45,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "2642.70"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID867667",
+  "nr_aviz": "AE204505",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 8,
+    "pret": "13.70"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 4,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "128.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID802843",
+  "nr_aviz": "AE588982",
+  "data": "2025-12-26",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "139.00"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 24,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "999.60"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP809298",
+  "nr_aviz": "AE582742",
+  "data": "2026-01-27",
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 8,
+    "pret": "72.40"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 6,
+    "pret": "35.40"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 9,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "1733.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID519010",
+  "nr_aviz": "AE685579",
+  "data": "2026-01-02",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 45,
+    "pret": "84.50"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 4,
+    "pret": "4.60"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 24,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "5085.70"
+ }
+]

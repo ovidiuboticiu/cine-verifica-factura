@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR737654",
+  "nr_aviz": "AE881430",
+  "data": "2025-12-01",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 18,
+    "pret": "5.80"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 14,
+    "pret": "31.60"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 28,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "1857.20"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP434696",
+  "nr_aviz": "AE666613",
+  "data": "2025-11-16",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 9,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "52.20"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV469797",
+  "nr_aviz": "AE365611",
+  "data": "2025-12-06",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 16,
+    "pret": "19.80"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 8,
+    "pret": "10.60"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 25,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "1719.10"
+ }
+]

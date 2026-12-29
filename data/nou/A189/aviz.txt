@@ -1,0 +1,11 @@
+FEROMETAL CERNIȚA SRL   CUI RO90001089
+AVIZ nr. AE936804 din 11.03.2026
+Cumpărător: Casa Renova SRL, RO90000011
+
+1  FY-25-RO    FY 2,5 rosu              ml   50
+2  FY-25-AL    FY 2,5 albastru          ml   50
+3  FY-25-VG    FY 2,5 verde-galben      ml   50
+4  DZ-ST-1     Doza aparat ST           buc  8
+5  MC-16-1P    MCB 16A                  buc  1
+
+Primit: Vlad

@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV1491",
+  "nr_aviz": "AV808",
+  "data": "2026-08-24",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 10,
+    "pret": "156.00"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 40,
+    "pret": "46.50"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 20,
+    "pret": "27.40"
+   }
+  ],
+  "total_fara_tva": "3968.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV9686",
+  "nr_aviz": "AV337",
+  "data": "2026-08-03",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 12,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "358.80"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV3980",
+  "nr_aviz": "AV680",
+  "data": "2026-08-11",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 5,
+    "pret": "14.60"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 40,
+    "pret": "46.50"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 20,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "2557.00"
+ }
+]

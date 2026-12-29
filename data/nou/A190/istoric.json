@@ -1,0 +1,118 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR921241",
+  "nr_aviz": "AE629332",
+  "data": "2025-11-09",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 45,
+    "pret": "19.80"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 6,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "1094.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP191465",
+  "nr_aviz": "AE582633",
+  "data": "2026-01-06",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 80,
+    "pret": "5.10"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 120,
+    "pret": "3.40"
+   }
+  ],
+  "total_fara_tva": "816.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR388620",
+  "nr_aviz": "AE131211",
+  "data": "2025-12-04",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 24,
+    "pret": "84.50"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 8,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "2311.20"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR660029",
+  "nr_aviz": "AE452354",
+  "data": "2025-12-02",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 8,
+    "pret": "28.30"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 4,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "644.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP583885",
+  "nr_aviz": "AE982305",
+  "data": "2025-11-05",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 24,
+    "pret": "6.90"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 18,
+    "pret": "151.00"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 24,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "3733.20"
+ }
+]

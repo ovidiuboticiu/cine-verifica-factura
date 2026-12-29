@@ -1,0 +1,78 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR343482",
+  "nr_aviz": "AE330581",
+  "data": "2025-12-02",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 25,
+    "pret": "52.70"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 25,
+    "pret": "19.80"
+   }
+  ],
+  "total_fara_tva": "1812.50"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR764220",
+  "nr_aviz": "AE168182",
+  "data": "2025-11-26",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 4,
+    "pret": "151.00"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 16,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "2277.60"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV583732",
+  "nr_aviz": "AE775176",
+  "data": "2025-11-15",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 8,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "1208.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV309627",
+  "nr_aviz": "AE852108",
+  "data": "2025-11-06",
+  "randuri": [
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 14,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "495.60"
+ }
+]

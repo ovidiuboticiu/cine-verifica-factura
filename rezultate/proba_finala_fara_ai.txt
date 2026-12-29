@@ -1,0 +1,7 @@
+120 de achiziții: 76 cu nepotriviri, 44 în regulă
+
+                                      aprobat bine  aprobat greșit           oprit    alarmă falsă      la om, bun   la om, greșit
+Program prevăzător, fără AI                     11               0              59              13              20              17
+Program îndrăzneț, fără AI                      31              11              59              13               0               6
+
+Regulile fără AI lasă să treacă cel mult 31 facturi bune din 44, oricât de bun ar fi modelul. Cel mai bun program fără AI care respectă limita aprobă 11; pragul cere 20. Se poate atinge: rularea are rost.

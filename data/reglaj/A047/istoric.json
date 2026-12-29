@@ -1,0 +1,108 @@
+[
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV8444",
+  "nr_aviz": "AV381",
+  "data": "2026-10-07",
+  "randuri": [
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 20,
+    "pret": "31.20"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 50,
+    "pret": "21.30"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 60,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "4023.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8346",
+  "nr_aviz": "AV488",
+  "data": "2026-10-14",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 12,
+    "pret": "29.90"
+   },
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 15,
+    "pret": "14.60"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 30,
+    "pret": "24.90"
+   }
+  ],
+  "total_fara_tva": "1324.80"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7134",
+  "nr_aviz": "AV543",
+  "data": "2026-10-20",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 10,
+    "pret": "46.50"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 40,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "1317.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV3600",
+  "nr_aviz": "AV766",
+  "data": "2026-10-03",
+  "randuri": [
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 15,
+    "pret": "27.40"
+   },
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 20,
+    "pret": "18.20"
+   },
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 20,
+    "pret": "17.80"
+   }
+  ],
+  "total_fara_tva": "1131.00"
+ }
+]

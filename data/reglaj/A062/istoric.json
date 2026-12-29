@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7333",
+  "nr_aviz": "AV526",
+  "data": "2026-07-31",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 15,
+    "pret": "46.50"
+   }
+  ],
+  "total_fara_tva": "697.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV2736",
+  "nr_aviz": "AV852",
+  "data": "2026-08-28",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 40,
+    "pret": "38.90"
+   },
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 12,
+    "pret": "68.30"
+   }
+  ],
+  "total_fara_tva": "2375.60"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV6168",
+  "nr_aviz": "AV493",
+  "data": "2026-08-22",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 20,
+    "pret": "156.00"
+   },
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 50,
+    "pret": "5.70"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 40,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "4257.00"
+ }
+]

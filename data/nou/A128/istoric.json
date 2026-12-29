@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP713714",
+  "nr_aviz": "AE647501",
+  "data": "2025-12-05",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 24,
+    "pret": "10.60"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 14,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "1437.40"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "MTR781609",
+  "nr_aviz": "AE918839",
+  "data": "2025-11-16",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 35,
+    "pret": "16.40"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 16,
+    "pret": "128.00"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 8,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "2706.80"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR906389",
+  "nr_aviz": "AE152253",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 16,
+    "pret": "139.00"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 14,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "2604.80"
+ }
+]

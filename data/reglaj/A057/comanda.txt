@@ -1,0 +1,14 @@
+De la: achizitii@casarenova.example
+Către: Materiale Corvin SRL
+Data: 17.09.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. GL-INC-20 | Glet de încărcare pe bază de ipsos 20 kg | 10 sac | 28,50 lei/sac fără TVA
+2. AM-PER-10 | Amorsă de perete concentrată 10 L | 20 buc | 68,30 lei/buc fără TVA
+3. CB-3x25 | Cablu electric CYY-F 3 x 2,5 mmp | 50 ml | 8,90 lei/ml fără TVA
+
+Mulțumim,
+Casa Renova SRL

@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV2426",
+  "nr_aviz": "AV206",
+  "data": "2026-09-06",
+  "randuri": [
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 150,
+    "pret": "8.90"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 12,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "2769.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV5233",
+  "nr_aviz": "AV521",
+  "data": "2026-07-15",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 15,
+    "pret": "17.80"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 60,
+    "pret": "38.90"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 20,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "3199.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV1748",
+  "nr_aviz": "AV131",
+  "data": "2026-07-31",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 10,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "1195.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV7387",
+  "nr_aviz": "AV914",
+  "data": "2026-07-19",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 60,
+    "pret": "38.90"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 5,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "2931.50"
+ }
+]

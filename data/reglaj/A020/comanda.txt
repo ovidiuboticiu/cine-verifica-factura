@@ -1,0 +1,15 @@
+De la: achizitii@casarenova.example
+Către: Depozit Meșterul SRL
+Data: 29.09.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. AD-C1-25 | Adeziv gresie și faianță C1T interior 25 kg | 15 sac | 24,90 lei/sac fără TVA
+2. SP-PU-750 | Spumă poliuretanică pentru pistol 750 ml | 10 buc | 29,90 lei/buc fără TVA
+3. CB-3x15 | Cablu electric CYY-F 3 x 1,5 mmp | 150 ml | 5,93 lei/ml fără TVA
+4. VL-CRM-15 | Vopsea lavabilă interior crem 15 L | 12 buc | 156,00 lei/buc fără TVA
+
+Mulțumim,
+Casa Renova SRL

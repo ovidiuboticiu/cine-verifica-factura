@@ -1,0 +1,118 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR216978",
+  "nr_aviz": "AE555063",
+  "data": "2026-01-03",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 16,
+    "pret": "84.50"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 35,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "2458.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV809428",
+  "nr_aviz": "AE429247",
+  "data": "2025-12-24",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 16,
+    "pret": "46.80"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 60,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "1054.80"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID621638",
+  "nr_aviz": "AE398791",
+  "data": "2025-12-09",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 24,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "328.80"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR293728",
+  "nr_aviz": "AE921797",
+  "data": "2025-11-14",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 24,
+    "pret": "11.20"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 120,
+    "pret": "5.10"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 25,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "2993.30"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR609638",
+  "nr_aviz": "AE382330",
+  "data": "2025-12-02",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 18,
+    "pret": "84.50"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 35,
+    "pret": "16.40"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 24,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "2548.60"
+ }
+]

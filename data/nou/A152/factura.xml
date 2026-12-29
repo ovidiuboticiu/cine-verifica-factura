@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2">
+  <cbc:ID>MTR735728</cbc:ID>
+  <cbc:IssueDate>2026-03-06</cbc:IssueDate>
+  <cbc:DocumentCurrencyCode>RON</cbc:DocumentCurrencyCode>
+  <cac:DespatchDocumentReference><cbc:ID>AE504240</cbc:ID></cac:DespatchDocumentReference>
+  <cac:AccountingSupplierParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000756</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Constructal Vestic SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingSupplierParty>
+  <cac:AccountingCustomerParty><cac:Party><cac:PartyTaxScheme><cbc:CompanyID>RO90000011</cbc:CompanyID></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>Casa Renova SRL</cbc:RegistrationName></cac:PartyLegalEntity></cac:Party></cac:AccountingCustomerParty>
+  <cac:PaymentMeans><cbc:PaymentMeansCode>30</cbc:PaymentMeansCode><cac:PayeeFinancialAccount><cbc:ID>RO11CBVR0000000000000756</cbc:ID></cac:PayeeFinancialAccount></cac:PaymentMeans>
+  <cac:TaxTotal><cbc:TaxAmount currencyID="RON">247.51</cbc:TaxAmount></cac:TaxTotal>
+  <cac:LegalMonetaryTotal><cbc:TaxExclusiveAmount currencyID="RON">1178.60</cbc:TaxExclusiveAmount><cbc:PayableAmount currencyID="RON">1426.11</cbc:PayableAmount></cac:LegalMonetaryTotal>
+  <cac:InvoiceLine>
+    <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XSA">18</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">340.20</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Șapă uscată de ciment 30 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>SA-USC-30</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">18.90</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="H87">16</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">254.56</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Bloc BCA 600 x 200 x 240 mm</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>BC-24-60</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">15.91</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>3</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="MTR">60</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">318.00</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Țeavă PEX cu barieră de oxigen 20 mm</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>TE-PX-20</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">5.30</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+  <cac:InvoiceLine>
+    <cbc:ID>4</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="XSA">14</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="RON">238.84</cbc:LineExtensionAmount>
+    <cac:Item>
+      <cbc:Name>Mortar de zidărie M5 30 kg</cbc:Name>
+      <cac:SellersItemIdentification><cbc:ID>MO-ZID-30</cbc:ID></cac:SellersItemIdentification>
+      <cac:ClassifiedTaxCategory><cbc:ID>S</cbc:ID><cbc:Percent>21</cbc:Percent></cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price><cbc:PriceAmount currencyID="RON">17.06</cbc:PriceAmount></cac:Price>
+  </cac:InvoiceLine>
+</Invoice>

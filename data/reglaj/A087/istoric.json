@@ -1,0 +1,84 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV5539",
+  "nr_aviz": "AV256",
+  "data": "2026-07-05",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 10,
+    "pret": "46.50"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 50,
+    "pret": "21.30"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 40,
+    "pret": "27.40"
+   }
+  ],
+  "total_fara_tva": "2626.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV2074",
+  "nr_aviz": "AV548",
+  "data": "2026-09-12",
+  "randuri": [
+   {
+    "cod": "GL-INC-20",
+    "cant": 30,
+    "pret": "28.50",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg"
+   }
+  ],
+  "total_fara_tva": "855.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV3105",
+  "nr_aviz": "AV801",
+  "data": "2026-07-27",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "14.60"
+   }
+  ],
+  "total_fara_tva": "146.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7041",
+  "nr_aviz": "AV631",
+  "data": "2026-07-07",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 15,
+    "pret": "18.20"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "943.50"
+ }
+]

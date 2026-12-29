@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Prundu Materiale SRL
+Data: 26.01.2026
+Subiect: Comandă fermă
+
+Bună ziua, confirmăm comanda, conform ofertei dumneavoastră:
+
+1. CI-42-40 | Ciment Portland 42,5R sac 40 kg | 8 sac | 32,86 lei/sac fără TVA
+2. OS-18-25 | Placă OSB3 18 x 1250 x 2500 mm | 8 buc | 104,60 lei/buc fără TVA
+3. BC-24-60 | Bloc BCA 600 x 200 x 240 mm | 14 buc | 15,30 lei/buc fără TVA
+4. PV-GRI-3 | Covor PVC gri 3 mm | 36 mp | 44,20 lei/mp fără TVA
+
+O zi bună,
+Sorina, Casa Renova SRL

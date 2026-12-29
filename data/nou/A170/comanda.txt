@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Zidarul Isteț SRL
+Data: 23.03.2026
+Subiect: Comandă fermă
+
+Bună ziua, confirmăm comanda, conform ofertei dumneavoastră:
+
+1. CI-42-40 | Ciment Portland 42,5R sac 40 kg | 45 sac | 30,02 lei/sac fără TVA
+2. BE-REC-12 | Bec LED 12 W lumină rece | 4 buc | 11,02 lei/buc fără TVA
+3. TE-PX-16 | Țeavă PEX cu barieră de oxigen 16 mm | 60 ml | 3,54 lei/ml fără TVA
+4. EM-GRI-75 | Email alchidic gri 0,75 L | 8 buc | 36,82 lei/buc fără TVA
+
+O zi bună,
+Vlad, Casa Renova SRL

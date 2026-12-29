@@ -1,0 +1,118 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV5064",
+  "nr_aviz": "AV273",
+  "data": "2026-07-03",
+  "randuri": [
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 60,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "2334.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV7306",
+  "nr_aviz": "AV954",
+  "data": "2026-06-23",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 5,
+    "pret": "156.00"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 10,
+    "pret": "119.50"
+   },
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 200,
+    "pret": "8.90"
+   }
+  ],
+  "total_fara_tva": "3755.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV5660",
+  "nr_aviz": "AV901",
+  "data": "2026-06-10",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 20,
+    "pret": "17.80"
+   },
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "18.20"
+   },
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 200,
+    "pret": "5.70"
+   }
+  ],
+  "total_fara_tva": "1714.40"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9952",
+  "nr_aviz": "AV984",
+  "data": "2026-08-02",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "14.60"
+   }
+  ],
+  "total_fara_tva": "175.20"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8410",
+  "nr_aviz": "AV845",
+  "data": "2026-06-09",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 15,
+    "pret": "29.90"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 10,
+    "pret": "46.50"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 20,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "3303.50"
+ }
+]

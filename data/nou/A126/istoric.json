@@ -1,0 +1,124 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV799383",
+  "nr_aviz": "AE445573",
+  "data": "2025-12-04",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 16,
+    "pret": "16.40"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 6,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "890.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP338874",
+  "nr_aviz": "AE406673",
+  "data": "2026-01-12",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 9,
+    "pret": "13.70"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 8,
+    "pret": "19.80"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 24,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "1131.30"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP893377",
+  "nr_aviz": "AE118941",
+  "data": "2026-01-05",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 18,
+    "pret": "19.80"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 25,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "1673.90"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV354489",
+  "nr_aviz": "AE675286",
+  "data": "2025-12-04",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 18,
+    "pret": "5.80"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 24,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "783.60"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID170473",
+  "nr_aviz": "AE793815",
+  "data": "2026-01-07",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 120,
+    "pret": "5.10"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 9,
+    "pret": "6.90"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 25,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "1991.60"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP992339",
+  "nr_aviz": "AE929291",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 14,
+    "pret": "10.60"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 45,
+    "pret": "84.50"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 8,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "4102.10"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID628469",
+  "nr_aviz": "AE779010",
+  "data": "2026-01-05",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 24,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "3619.20"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP645712",
+  "nr_aviz": "AE813759",
+  "data": "2026-01-05",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 45,
+    "pret": "18.90"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 16,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "1303.30"
+ }
+]

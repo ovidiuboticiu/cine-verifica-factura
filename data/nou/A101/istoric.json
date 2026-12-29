@@ -1,0 +1,140 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV880684",
+  "nr_aviz": "AE835494",
+  "data": "2026-01-08",
+  "randuri": [
+   {
+    "cod": "LV-ALB-15",
+    "cant": 3,
+    "pret": "136.00",
+    "denumire": "Vopsea lavabilă interior albă 15 L"
+   }
+  ],
+  "total_fara_tva": "408.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID341998",
+  "nr_aviz": "AE511595",
+  "data": "2026-01-05",
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 9,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "941.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID858814",
+  "nr_aviz": "AE103255",
+  "data": "2025-12-29",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 16,
+    "pret": "27.20"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 16,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "2851.20"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV909633",
+  "nr_aviz": "AE843788",
+  "data": "2025-12-23",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 160,
+    "pret": "3.40"
+   },
+   {
+    "cod": "DI-08-40",
+    "denumire": "Diblu nailon 8 x 40 mm",
+    "cant": 14,
+    "pret": "0.18"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 14,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "694.92"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID745092",
+  "nr_aviz": "AE333668",
+  "data": "2025-11-24",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 8,
+    "pret": "52.70"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 16,
+    "pret": "151.00"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 45,
+    "pret": "19.80"
+   }
+  ],
+  "total_fara_tva": "3728.60"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP707407",
+  "nr_aviz": "AE704604",
+  "data": "2025-11-23",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 24,
+    "pret": "27.20"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 9,
+    "pret": "13.70"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 8,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "1800.10"
+ }
+]

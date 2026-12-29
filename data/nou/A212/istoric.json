@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV151737",
+  "nr_aviz": "AE466086",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 18,
+    "pret": "128.00"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 9,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "3555.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV325087",
+  "nr_aviz": "AE867683",
+  "data": "2025-11-12",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 18,
+    "pret": "4.60"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 16,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "535.60"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP589053",
+  "nr_aviz": "AE562659",
+  "data": "2026-01-25",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 160,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "816.00"
+ }
+]

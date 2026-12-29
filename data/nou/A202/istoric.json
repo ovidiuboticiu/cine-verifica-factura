@@ -1,0 +1,84 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV906652",
+  "nr_aviz": "AE548288",
+  "data": "2025-11-23",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 25,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "127.50"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID959077",
+  "nr_aviz": "AE195860",
+  "data": "2025-12-25",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 16,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "73.60"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP560486",
+  "nr_aviz": "AE569679",
+  "data": "2025-11-23",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 25,
+    "pret": "84.50"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 14,
+    "pret": "27.20"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 18,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "2833.50"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP611546",
+  "nr_aviz": "AE853674",
+  "data": "2025-12-09",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 45,
+    "pret": "46.80"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 160,
+    "pret": "3.40"
+   }
+  ],
+  "total_fara_tva": "2650.00"
+ }
+]

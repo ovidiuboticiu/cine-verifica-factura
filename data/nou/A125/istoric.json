@@ -1,0 +1,66 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR555343",
+  "nr_aviz": "AE464195",
+  "data": "2025-12-01",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 14,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "1792.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR668275",
+  "nr_aviz": "AE157966",
+  "data": "2025-10-17",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 25,
+    "pret": "19.80"
+   }
+  ],
+  "total_fara_tva": "495.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP941508",
+  "nr_aviz": "AE128431",
+  "data": "2025-11-15",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 80,
+    "pret": "3.40"
+   }
+  ],
+  "total_fara_tva": "272.00"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID606805",
+  "nr_aviz": "AE472683",
+  "data": "2025-11-01",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 18,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "489.60"
+ }
+]

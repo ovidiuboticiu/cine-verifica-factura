@@ -1,0 +1,15 @@
+De la: achizitii@casarenova.example
+Către: Materiale Corvin SRL
+Data: 25.10.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. SP-PU-750 | Spumă poliuretanică pentru pistol 750 ml | 12 buc | 28,41 lei/buc fără TVA
+2. AD-C1-25 | Adeziv gresie și faianță C1T interior 25 kg | 20 sac | 23,66 lei/sac fără TVA
+3. CB-3x25 | Cablu electric CYY-F 3 x 2,5 mmp | 200 ml | 8,90 lei/ml fără TVA
+4. GL-INC-20 | Glet de încărcare pe bază de ipsos 20 kg | 20 sac | 28,50 lei/sac fără TVA
+
+Mulțumim,
+Casa Renova SRL

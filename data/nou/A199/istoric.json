@@ -1,0 +1,118 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID684066",
+  "nr_aviz": "AE427839",
+  "data": "2026-02-07",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 8,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "84.80"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP895839",
+  "nr_aviz": "AE166654",
+  "data": "2026-02-04",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 14,
+    "pret": "84.50"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 14,
+    "pret": "10.60"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 24,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "3069.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP554138",
+  "nr_aviz": "AE600767",
+  "data": "2026-02-27",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 25,
+    "pret": "3.40"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "991.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV992769",
+  "nr_aviz": "AE265793",
+  "data": "2026-02-26",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 16,
+    "pret": "28.30"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 6,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "665.20"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID771264",
+  "nr_aviz": "AE342053",
+  "data": "2026-02-09",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 36,
+    "pret": "46.80"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 9,
+    "pret": "72.40"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 24,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "3150.00"
+ }
+]

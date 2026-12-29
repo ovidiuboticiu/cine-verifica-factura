@@ -1,0 +1,112 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR947762",
+  "nr_aviz": "AE889573",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 24,
+    "pret": "16.40"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 9,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "698.70"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID614259",
+  "nr_aviz": "AE643703",
+  "data": "2025-12-28",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 4,
+    "pret": "13.70"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 16,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "224.40"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID822685",
+  "nr_aviz": "AE287764",
+  "data": "2026-01-19",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 8,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "84.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP530216",
+  "nr_aviz": "AE829124",
+  "data": "2026-01-14",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 45,
+    "pret": "52.70"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 16,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "4505.10"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR133909",
+  "nr_aviz": "AE348501",
+  "data": "2025-11-24",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 160,
+    "pret": "3.40"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 45,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "1282.00"
+ }
+]

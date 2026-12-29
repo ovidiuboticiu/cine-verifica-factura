@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV6370",
+  "nr_aviz": "AV541",
+  "data": "2026-07-27",
+  "randuri": [
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 30,
+    "pret": "33.80"
+   }
+  ],
+  "total_fara_tva": "1014.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9193",
+  "nr_aviz": "AV213",
+  "data": "2026-06-25",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 12,
+    "pret": "156.00"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 10,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "2319.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV4562",
+  "nr_aviz": "AV951",
+  "data": "2026-08-06",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 10,
+    "pret": "142.00"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "2090.50"
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID416993",
+  "nr_aviz": "AE155675",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 8,
+    "pret": "18.90"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 18,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "660.60"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV869366",
+  "nr_aviz": "AE508531",
+  "data": "2025-12-08",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 6,
+    "pret": "4.60"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "1618.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID338229",
+  "nr_aviz": "AE745507",
+  "data": "2026-02-16",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 8,
+    "pret": "151.00"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 160,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "2024.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR612049",
+  "nr_aviz": "AE613151",
+  "data": "2025-12-10",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 8,
+    "pret": "18.90"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 6,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "321.00"
+ }
+]

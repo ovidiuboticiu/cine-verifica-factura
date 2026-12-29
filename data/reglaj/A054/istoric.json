@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV8626",
+  "nr_aviz": "AV185",
+  "data": "2026-09-04",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 5,
+    "pret": "156.00"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 60,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "3114.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8193",
+  "nr_aviz": "AV486",
+  "data": "2026-09-21",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 10,
+    "pret": "68.30"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 15,
+    "pret": "46.50"
+   },
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 20,
+    "pret": "17.80"
+   }
+  ],
+  "total_fara_tva": "1736.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV9669",
+  "nr_aviz": "AV701",
+  "data": "2026-08-07",
+  "randuri": [
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 40,
+    "pret": "46.50"
+   }
+  ],
+  "total_fara_tva": "1860.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV7417",
+  "nr_aviz": "AV324",
+  "data": "2026-08-25",
+  "randuri": [
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 30,
+    "pret": "27.40"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 30,
+    "pret": "38.90"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 5,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "2138.50"
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV510630",
+  "nr_aviz": "AE113253",
+  "data": "2025-12-08",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 9,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "62.10"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID792027",
+  "nr_aviz": "AE939599",
+  "data": "2026-01-12",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 80,
+    "pret": "3.40"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 18,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "2154.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID461909",
+  "nr_aviz": "AE855980",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 22,
+    "pret": "46.80"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 24,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "1195.20"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR736501",
+  "nr_aviz": "AE189593",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 25,
+    "pret": "3.40"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 8,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "140.20"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP649837",
+  "nr_aviz": "AE695244",
+  "data": "2025-12-11",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 45,
+    "pret": "52.70"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 9,
+    "pret": "10.60"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 45,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "4455.90"
+ }
+]

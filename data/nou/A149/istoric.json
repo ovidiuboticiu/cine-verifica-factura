@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV580159",
+  "nr_aviz": "AE736442",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 18,
+    "pret": "18.90"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 4,
+    "pret": "13.70"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 16,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "639.80"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP380752",
+  "nr_aviz": "AE641776",
+  "data": "2026-01-08",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 6,
+    "pret": "4.60"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 18,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "517.20"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "MTR180454",
+  "nr_aviz": "AE822501",
+  "data": "2026-01-26",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 18,
+    "pret": "6.90"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 4,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "185.40"
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV102447",
+  "nr_aviz": "AE957074",
+  "data": "2025-12-17",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 25,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "127.50"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV415126",
+  "nr_aviz": "AE574768",
+  "data": "2026-01-09",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 9,
+    "pret": "4.60"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 8,
+    "pret": "31.60"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 18,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "931.40"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP982652",
+  "nr_aviz": "AE434015",
+  "data": "2026-02-08",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 24,
+    "pret": "151.00"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 28,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "4934.40"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV226836",
+  "nr_aviz": "AE863994",
+  "data": "2026-01-19",
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 8,
+    "pret": "72.40"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 25,
+    "pret": "84.50"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 14,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "2848.50"
+ }
+]

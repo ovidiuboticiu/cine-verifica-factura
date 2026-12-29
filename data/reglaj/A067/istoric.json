@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV6563",
+  "nr_aviz": "AV140",
+  "data": "2026-07-22",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 12,
+    "pret": "142.00"
+   }
+  ],
+  "total_fara_tva": "1704.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV3638",
+  "nr_aviz": "AV668",
+  "data": "2026-08-08",
+  "randuri": [
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 100,
+    "pret": "5.70"
+   }
+  ],
+  "total_fara_tva": "570.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV4801",
+  "nr_aviz": "AV769",
+  "data": "2026-09-06",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 20,
+    "pret": "17.80"
+   },
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 10,
+    "pret": "29.90"
+   },
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 15,
+    "pret": "68.30"
+   }
+  ],
+  "total_fara_tva": "1679.50"
+ }
+]

@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV6588",
+  "nr_aviz": "AV488",
+  "data": "2026-09-13",
+  "randuri": [
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 50,
+    "pret": "5.70"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 10,
+    "pret": "31.20"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 12,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "2031.00"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV8516",
+  "nr_aviz": "AV311",
+  "data": "2026-10-13",
+  "randuri": [
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 20,
+    "pret": "44.70"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 20,
+    "pret": "31.20"
+   },
+   {
+    "cod": "GL-FIN-20",
+    "denumire": "Glet de finisaj pe bază de ipsos 20 kg",
+    "cant": 15,
+    "pret": "33.80"
+   }
+  ],
+  "total_fara_tva": "2025.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV6288",
+  "nr_aviz": "AV911",
+  "data": "2026-10-09",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 15,
+    "pret": "29.90"
+   }
+  ],
+  "total_fara_tva": "448.50"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV7881",
+  "nr_aviz": "AV311",
+  "data": "2026-09-23",
+  "randuri": [
+   {
+    "cod": "SP-PU-750",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml",
+    "cant": 10,
+    "pret": "29.90"
+   },
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 15,
+    "pret": "17.80"
+   }
+  ],
+  "total_fara_tva": "566.00"
+ }
+]

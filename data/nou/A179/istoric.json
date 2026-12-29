@@ -1,0 +1,50 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP845728",
+  "nr_aviz": "AE389143",
+  "data": "2026-01-31",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 6,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "67.20"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV798172",
+  "nr_aviz": "AE345721",
+  "data": "2026-02-12",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 14,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "1183.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP477971",
+  "nr_aviz": "AE248865",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 6,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "27.60"
+ }
+]

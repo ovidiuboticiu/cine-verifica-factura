@@ -1,0 +1,142 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID353294",
+  "nr_aviz": "AE821528",
+  "data": "2026-01-14",
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 24,
+    "pret": "104.60"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 9,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "3869.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR562360",
+  "nr_aviz": "AE667276",
+  "data": "2026-02-03",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "cant": 14,
+    "pret": "28.29",
+    "denumire": "Ciment 32,5R sac 40 kg"
+   },
+   {
+    "cod": "TE-PX-20",
+    "cant": 60,
+    "pret": "4.85",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "cant": 9,
+    "pret": "151.00",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 8,
+    "pret": "68.78",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm"
+   }
+  ],
+  "total_fara_tva": "2596.30"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV188086",
+  "nr_aviz": "AE345536",
+  "data": "2025-11-29",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 18,
+    "pret": "128.00"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 16,
+    "pret": "44.20"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 14,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "3506.80"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR899534",
+  "nr_aviz": "AE216347",
+  "data": "2026-01-01",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 24,
+    "pret": "5.80"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 14,
+    "pret": "27.20"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 16,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "1025.60"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR682997",
+  "nr_aviz": "AE630244",
+  "data": "2025-11-29",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 6,
+    "pret": "11.20"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 25,
+    "pret": "16.40"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 24,
+    "pret": "19.80"
+   }
+  ],
+  "total_fara_tva": "952.40"
+ }
+]

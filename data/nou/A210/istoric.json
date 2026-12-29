@@ -1,0 +1,50 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV235006",
+  "nr_aviz": "AE554321",
+  "data": "2026-01-13",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 16,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "707.20"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID878253",
+  "nr_aviz": "AE700154",
+  "data": "2025-11-18",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 36,
+    "pret": "46.80"
+   }
+  ],
+  "total_fara_tva": "1684.80"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV836322",
+  "nr_aviz": "AE215804",
+  "data": "2025-12-06",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 25,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "472.50"
+ }
+]

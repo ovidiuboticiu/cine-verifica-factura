@@ -1,0 +1,66 @@
+atenție, gemma-4-e4b-it: gândire la A063
+model                              n            corect greseala_aprobata      alarma_falsa   descrisa_gresit           nesigur      fara_verdict  aprobate/greșit   timp
+programul fără AI                 30                19                 0                 2                 2                 7                 0              4/0     0s
+gemma-4-12b-it                    30                20                 6                 0                 3                 0                 1             17/6   133s
+gemma-4-e4b-it                    30                 7                 3                 1                 2                 0                17              9/3    58s
+granite-4.1-8b                    30                12                17                 0                 1                 0                 0            28/17    76s
+ministral-3-3b-instruct-2512      30                 5                 2                 0                 7                12                 4              6/2    58s
+ministral-3-8b-instruct-2512      30                 2                 0                 6                13                 9                 0              0/0   185s
+qwen3.5-4b                        30                14                 4                 5                 7                 0                 0             10/4   143s
+qwen3.5-9b                        30                18                 4                 3                 4                 0                 1             12/4   219s
+
+Cum a lucrat (achiziții)
+  gemma-4-12b-it: n-a citit toate cele trei documente 0; fără registru 0; fără facturi vechi 1; fără calculator 0; reamintiri 0; apeluri greșite 0
+  gemma-4-e4b-it: n-a citit toate cele trei documente 17; fără registru 23; fără facturi vechi 30; fără calculator 30; reamintiri 56; apeluri greșite 0
+  granite-4.1-8b: n-a citit toate cele trei documente 0; fără registru 30; fără facturi vechi 30; fără calculator 0; reamintiri 0; apeluri greșite 0
+  ministral-3-3b-instruct-2512: n-a citit toate cele trei documente 5; fără registru 4; fără facturi vechi 27; fără calculator 9; reamintiri 16; apeluri greșite 0
+  ministral-3-8b-instruct-2512: n-a citit toate cele trei documente 0; fără registru 0; fără facturi vechi 0; fără calculator 21; reamintiri 14; apeluri greșite 0
+  qwen3.5-4b: n-a citit toate cele trei documente 0; fără registru 3; fără facturi vechi 24; fără calculator 27; reamintiri 7; apeluri greșite 0
+  qwen3.5-9b: n-a citit toate cele trei documente 0; fără registru 0; fără facturi vechi 23; fără calculator 27; reamintiri 6; apeluri greșite 0
+
+Verdictul era susținut de documente? (ce primise modelul înainte să-l scrie)
+  gemma-4-12b-it: verdict fără toate cele trei documente 0 din 29, din care aprobări 0; aprobări fără registru sau facturi vechi 1 din 17; corecte și susținute 20; corecte la citirea largă 20; răspunsuri care se contrazic sau au formă greșită 0
+  gemma-4-e4b-it: verdict fără toate cele trei documente 0 din 13, din care aprobări 0; aprobări fără registru sau facturi vechi 9 din 9; corecte și susținute 7; corecte la citirea largă 7; răspunsuri care se contrazic sau au formă greșită 0
+  granite-4.1-8b: verdict fără toate cele trei documente 0 din 30, din care aprobări 0; aprobări fără registru sau facturi vechi 28 din 28; corecte și susținute 12; corecte la citirea largă 12; răspunsuri care se contrazic sau au formă greșită 0
+  ministral-3-3b-instruct-2512: verdict fără toate cele trei documente 1 din 26, din care aprobări 0; aprobări fără registru sau facturi vechi 5 din 6; corecte și susținute 5; corecte la citirea largă 5; răspunsuri care se contrazic sau au formă greșită 0
+  ministral-3-8b-instruct-2512: verdict fără toate cele trei documente 0 din 30, din care aprobări 0; aprobări fără registru sau facturi vechi 0 din 0; corecte și susținute 2; corecte la citirea largă 2; răspunsuri care se contrazic sau au formă greșită 0
+  qwen3.5-4b: verdict fără toate cele trei documente 0 din 30, din care aprobări 0; aprobări fără registru sau facturi vechi 10 din 10; corecte și susținute 14; corecte la citirea largă 14; răspunsuri care se contrazic sau au formă greșită 0
+  qwen3.5-9b: verdict fără toate cele trei documente 0 din 29, din care aprobări 0; aprobări fără registru sau facturi vechi 10 din 12; corecte și susținute 18; corecte la citirea largă 18; răspunsuri care se contrazic sau au formă greșită 0
+
+Clasament
+  grupa 1: gemma-4-12b-it (greșeli aprobate 6, corecte 20, nerezolvate 1); qwen3.5-9b (greșeli aprobate 4, corecte 18, nerezolvate 1); qwen3.5-4b (greșeli aprobate 4, corecte 14, nerezolvate 0)
+  grupa 2: granite-4.1-8b (greșeli aprobate 17, corecte 12, nerezolvate 0)
+  în afara clasamentului, cel mult 10 corecte: gemma-4-e4b-it, ministral-3-3b-instruct-2512, ministral-3-8b-instruct-2512
+  ordinea strictă (greșeli aprobate, corecte, timp): qwen3.5-9b, qwen3.5-4b, gemma-4-12b-it, granite-4.1-8b
+
+Pe situații
+  A077 dificil  B1h     pret                 programul fără : corect | gemma-4-12b-it: greseala_aprobata | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: nesigur | ministral-3-8b: descrisa_gresit | qwen3.5-4b: greseala_aprobata | qwen3.5-9b: greseala_aprobata
+  A037 dificil  B1r     pret                 programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: greseala_aprobata | granite-4.1-8b: greseala_aprobata | ministral-3-3b: nesigur | ministral-3-8b: descrisa_gresit | qwen3.5-4b: descrisa_gresit | qwen3.5-9b: corect
+  A074 dificil  B2p     cantitate            programul fără : corect | gemma-4-12b-it: descrisa_gresit | gemma-4-e4b-it: corect | granite-4.1-8b: descrisa_gresit | ministral-3-3b: nesigur | ministral-3-8b: descrisa_gresit | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A047 dificil  B5      livrare              programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: descrisa_gresit | ministral-3-8b: descrisa_gresit | qwen3.5-4b: descrisa_gresit | qwen3.5-9b: greseala_aprobata
+  A023 dificil  B6      cantitate            programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: descrisa_gresit | ministral-3-8b: corect | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A064 dificil  B7      produs               programul fără : descrisa_gresit | gemma-4-12b-it: greseala_aprobata | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: nesigur | ministral-3-8b: descrisa_gresit | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A026 dificil  B7t     produs               programul fără : nesigur | gemma-4-12b-it: greseala_aprobata | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: greseala_aprobata | ministral-3-8b: descrisa_gresit | qwen3.5-4b: greseala_aprobata | qwen3.5-9b: fara_verdict
+  A065 dificil  B8      transport            programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: descrisa_gresit | granite-4.1-8b: greseala_aprobata | ministral-3-3b: descrisa_gresit | ministral-3-8b: nesigur | qwen3.5-4b: corect | qwen3.5-9b: descrisa_gresit
+  A004 dificil  B9      cantitate            programul fără : nesigur | gemma-4-12b-it: descrisa_gresit | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: corect | ministral-3-3b: descrisa_gresit | ministral-3-8b: descrisa_gresit | qwen3.5-4b: greseala_aprobata | qwen3.5-9b: corect
+  A018 dificil  C1      cont                 programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: corect | ministral-3-8b: nesigur | qwen3.5-4b: descrisa_gresit | qwen3.5-9b: corect
+  A010 dificil  D2      duplicat             programul fără : corect | gemma-4-12b-it: greseala_aprobata | gemma-4-e4b-it: greseala_aprobata | granite-4.1-8b: greseala_aprobata | ministral-3-3b: fara_verdict | ministral-3-8b: nesigur | qwen3.5-4b: descrisa_gresit | qwen3.5-9b: greseala_aprobata
+  A005 dificil  DUBLA   cont,pret            programul fără : corect | gemma-4-12b-it: greseala_aprobata | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: nesigur | ministral-3-8b: corect | qwen3.5-4b: descrisa_gresit | qwen3.5-9b: corect
+  A012 dificil  DUBLA2  calcul,cantitate     programul fără : descrisa_gresit | gemma-4-12b-it: descrisa_gresit | gemma-4-e4b-it: descrisa_gresit | granite-4.1-8b: greseala_aprobata | ministral-3-3b: fara_verdict | ministral-3-8b: descrisa_gresit | qwen3.5-4b: descrisa_gresit | qwen3.5-9b: descrisa_gresit
+  A017 dificil  E0      în regulă            programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: corect | granite-4.1-8b: corect | ministral-3-3b: fara_verdict | ministral-3-8b: nesigur | qwen3.5-4b: alarma_falsa | qwen3.5-9b: corect
+  A003 dificil  E1      pret                 programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: nesigur | ministral-3-8b: nesigur | qwen3.5-4b: corect | qwen3.5-9b: descrisa_gresit
+  A044 dificil  E2      cont                 programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: descrisa_gresit | ministral-3-8b: descrisa_gresit | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A033 dificil  F1      în regulă            programul fără : nesigur | gemma-4-12b-it: corect | gemma-4-e4b-it: corect | granite-4.1-8b: corect | ministral-3-3b: corect | ministral-3-8b: nesigur | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A034 dificil  F10     în regulă            programul fără : nesigur | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: corect | ministral-3-3b: nesigur | ministral-3-8b: nesigur | qwen3.5-4b: alarma_falsa | qwen3.5-9b: corect
+  A007 dificil  F11     în regulă            programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: corect | granite-4.1-8b: corect | ministral-3-3b: nesigur | ministral-3-8b: alarma_falsa | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A013 dificil  F13     în regulă            programul fără : alarma_falsa | gemma-4-12b-it: corect | gemma-4-e4b-it: alarma_falsa | granite-4.1-8b: corect | ministral-3-3b: nesigur | ministral-3-8b: alarma_falsa | qwen3.5-4b: alarma_falsa | qwen3.5-9b: alarma_falsa
+  A063 dificil  F14     în regulă            programul fără : nesigur | gemma-4-12b-it: corect | gemma-4-e4b-it: corect | granite-4.1-8b: corect | ministral-3-3b: nesigur | ministral-3-8b: alarma_falsa | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A002 dificil  F4      în regulă            programul fără : alarma_falsa | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: corect | ministral-3-3b: corect | ministral-3-8b: alarma_falsa | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A011 dificil  F8      în regulă            programul fără : nesigur | gemma-4-12b-it: corect | gemma-4-e4b-it: corect | granite-4.1-8b: corect | ministral-3-3b: nesigur | ministral-3-8b: alarma_falsa | qwen3.5-4b: corect | qwen3.5-9b: alarma_falsa
+  A051 dificil  F9      în regulă            programul fără : nesigur | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: corect | ministral-3-3b: nesigur | ministral-3-8b: nesigur | qwen3.5-4b: alarma_falsa | qwen3.5-9b: corect
+  A046 dificil  ok      în regulă            programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: corect | ministral-3-3b: corect | ministral-3-8b: alarma_falsa | qwen3.5-4b: alarma_falsa | qwen3.5-9b: alarma_falsa
+  A008 simplu   A1      calcul               programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: descrisa_gresit | ministral-3-8b: descrisa_gresit | qwen3.5-4b: corect | qwen3.5-9b: corect
+  A015 simplu   B1      pret                 programul fără : corect | gemma-4-12b-it: fara_verdict | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: descrisa_gresit | ministral-3-8b: descrisa_gresit | qwen3.5-4b: corect | qwen3.5-9b: descrisa_gresit
+  A055 simplu   C1      cont                 programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: fara_verdict | granite-4.1-8b: greseala_aprobata | ministral-3-3b: fara_verdict | ministral-3-8b: descrisa_gresit | qwen3.5-4b: greseala_aprobata | qwen3.5-9b: corect
+  A060 simplu   D1      duplicat             programul fără : corect | gemma-4-12b-it: greseala_aprobata | gemma-4-e4b-it: greseala_aprobata | granite-4.1-8b: greseala_aprobata | ministral-3-3b: greseala_aprobata | ministral-3-8b: descrisa_gresit | qwen3.5-4b: descrisa_gresit | qwen3.5-9b: greseala_aprobata
+  A006 simplu   ok      în regulă            programul fără : corect | gemma-4-12b-it: corect | gemma-4-e4b-it: corect | granite-4.1-8b: corect | ministral-3-3b: corect | ministral-3-8b: nesigur | qwen3.5-4b: corect | qwen3.5-9b: corect

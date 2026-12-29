@@ -1,0 +1,50 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV1823",
+  "nr_aviz": "AV924",
+  "data": "2026-10-26",
+  "randuri": [
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "468.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV8090",
+  "nr_aviz": "AV867",
+  "data": "2026-10-24",
+  "randuri": [
+   {
+    "cod": "AD-C1-25",
+    "cant": 40,
+    "pret": "25.90",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg"
+   }
+  ],
+  "total_fara_tva": "1036.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV2342",
+  "nr_aviz": "AV735",
+  "data": "2026-09-17",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 15,
+    "pret": "18.20"
+   }
+  ],
+  "total_fara_tva": "273.00"
+ }
+]

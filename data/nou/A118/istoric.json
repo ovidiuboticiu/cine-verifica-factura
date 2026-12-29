@@ -1,0 +1,102 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR842022",
+  "nr_aviz": "AE944866",
+  "data": "2026-01-24",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 18,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "2718.00"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR395257",
+  "nr_aviz": "AE286674",
+  "data": "2025-12-08",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 4,
+    "pret": "11.20"
+   },
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 16,
+    "pret": "27.20"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 60,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "786.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV378299",
+  "nr_aviz": "AE895603",
+  "data": "2025-12-06",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 25,
+    "pret": "19.80"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 35,
+    "pret": "52.70"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 24,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "2478.70"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP990390",
+  "nr_aviz": "AE246965",
+  "data": "2025-12-23",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 8,
+    "pret": "11.20"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 6,
+    "pret": "15.30"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 9,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "500.00"
+ }
+]

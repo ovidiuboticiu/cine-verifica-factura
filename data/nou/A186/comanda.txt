@@ -1,0 +1,13 @@
+De la: aprovizionare@casarenova.example
+Către: Bazar de Șantier SRL
+Data: 19.01.2026
+Subiect: Materiale lucrare
+
+Bună ziua, confirmăm comanda, conform ofertei dumneavoastră:
+
+1. CO-ALU-25 | Colțar aluminiu perforat 2,5 m | 24 buc | 6,03 lei/buc fără TVA
+2. MO-ZID-30 | Mortar de zidărie M5 30 kg | 16 sac | 15,58 lei/sac fără TVA
+3. PV-GRI-3 | Covor PVC gri 3 mm | 16 mp | 44,20 lei/mp fără TVA
+
+O zi bună,
+Sorina, Casa Renova SRL

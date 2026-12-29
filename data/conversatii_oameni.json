@@ -1,0 +1,219 @@
+[
+ {
+  "nr": 1,
+  "autor": "autorul",
+  "situatie": "renovare de baie; 14 saci adeziv gresie interior 25 kg, 6 pungi chit gri 5 kg, vineri dimineata; dupa oferta (31,50 si 27,90 fara TVA, transport gratuit peste 500 lei) accepta preturile si reduce adezivul la 11 saci",
+  "mesaje": [
+   [
+    "client",
+    "Salut. Vreau 14 saci de cm9, 6 pungi de ce33 gri(la 5 kg), vineri dimineața dacă se poate"
+   ],
+   [
+    "furnizor",
+    "Bună ziua, avem. Adezivul e 31,50 sacul, chitul 27,90 punga, fără TVA. Transportul e gratuit peste 500 de lei."
+   ],
+   [
+    "client",
+    "Dacă iau numai 11 saci de adeziv, mă încadrez în transport gratuit?"
+   ],
+   [
+    "furnizor",
+    "Da, iese 513,90 lei fără TVA, deci transportul e gratuit. Rămâne la 11 saci?"
+   ],
+   [
+    "client",
+    "Da"
+   ]
+  ],
+  "note": "al doilea mesaj al clientului a fost reformulat de autor; prima formă, dictată: „Că iau numai 11 saci.”"
+ },
+ {
+  "nr": 2,
+  "autor": "autorul",
+  "situatie": "zugraveala; 4 galeti lavabila alba 15 l, 2 amorse 10 l; pretul de data trecuta la vopsea; ridica el marfa",
+  "mesaje": [
+   [
+    "client",
+    "Salut! Vreau 4 găleți de lavabil alb la 15 litri și 2 amorse la 10 litri fiecare. Dacă vin eu după ele, mi le dai la prețul de data trecută?"
+   ],
+   [
+    "furnizor",
+    "Salut! La lavabilă da, rămâne prețul de data trecută. Amorsa s-a scumpit între timp, acum e 64,90 găleata, fără TVA. Le pregătesc?"
+   ],
+   [
+    "client",
+    "Ok"
+   ]
+  ]
+ },
+ {
+  "nr": 3,
+  "autor": "autorul",
+  "situatie": "montaj parchet; strat suport pentru 22 mp, 19 m plinta, 4 colturi interioare, pentru maine; culoarea si tipul la alegerea lui",
+  "mesaje": [
+   [
+    "client",
+    "Salut! Vreau folie pentru parchet de 5 mm pentru 22 de metri pătrați, 19 metri liniari de plintă și 4 colțuri interioare. Le-aș vrea mâine, dacă se poate."
+   ],
+   [
+    "furnizor",
+    "Salut! Se poate mâine. Folia de 5 mm vine la pachet de 5 mp, 38 lei pachetul. Plinta e la bară de 2,5 m, 21,50 bara. Colțurile sunt 3,20 bucata. Toate fără TVA. Plinta o vreți albă sau stejar? Și câte pachete și bare vă pun?"
+   ],
+   [
+    "client",
+    "Ok. 5 pachete de folie și 8 bare de plintă, culoarea stejar."
+   ]
+  ]
+ },
+ {
+  "nr": 4,
+  "autor": "autorul",
+  "situatie": "perete gips-carton; 9 placi rezistente la umezeala, 12 CW50 3 m, 5 UW50 3 m, o cutie suruburi, livrare luni, intreaba transportul",
+  "note": "„negrese”: termen de șantier pentru șuruburile negre (fosfatate) de gips-carton",
+  "mesaje": [
+   [
+    "client",
+    "Salut! Aș vrea pe luni, dacă se poate, 9 plăci de gips carton verde de 12,5, 12 profile CW50 la 3 metri, 5 profile UW50 la 3 metri și o cutie mare de negrese de 25. Cât mă costă transportul?"
+   ],
+   [
+    "furnizor",
+    "Salut! Luni se poate. Placa verde e 47,50, CW50 la 3 m e 17,80, cutia de 1000 de șuruburi 36 lei. UW50 la 3 m nu mai am, am doar la 4 m, 19,60 bucata. Transportul e 90 lei. Toate fără TVA. Vă pun UW la 4 m?"
+   ],
+   [
+    "client",
+    "Da"
+   ],
+   [
+    "furnizor",
+    "Bun. Deci 5 UW la 4 m în loc de cele de 3 m și livrare luni, cu 90 lei transportul. E în regulă așa?"
+   ],
+   [
+    "client",
+    "Ok"
+   ]
+  ]
+ },
+ {
+  "nr": 5,
+  "autor": "autorul",
+  "situatie": "client care revine; 3 discuri diamantate gresie 125, 2 burghie SDS 8, 10 perechi manusi; nu mai stie preturile",
+  "mesaje": [
+   [
+    "client",
+    "Bună ziua! Aș mai vrea, dacă se poate, 3 discuri diamantate de 125 pentru gresie, 2 burghie SDS de 8 și 10 perechi de mănuși de lucru. Puteți să-mi spuneți cât costă, fiindcă am uitat prețurile?"
+   ],
+   [
+    "furnizor",
+    "Bună ziua! Discul e 42 lei, burghiul 9,50. Mănușile le am doar la set de 12 perechi, 54 lei setul, sau alt model la bucată, 5,20 perechea. Prețuri fără TVA. Avem și ochelari de protecție la promoție, 14 lei. Vă pun și o pereche? Livrarea prin curier e 18 lei sau puteți ridica din magazin."
+   ],
+   [
+    "client",
+    "Ok, discurile și burghiile rămân. Iau un set de mânuși de 12 perechi și o pereche de ochelari. Puneți-le pe curier, e prea departe să vin eu după ele."
+   ]
+  ]
+ },
+ {
+  "nr": 6,
+  "autor": "autorul",
+  "situatie": "instalatie electrica bucatarie; cablu cupru 3x2,5 50 m, 8 doze, 6 prize duble albe, siguranta 16 A, miercuri, ridica el; autorul a ales trei conductori FY separati; i s-a cerut sa refuze inlocuirea prizelor",
+  "mesaje": [
+   [
+    "client",
+    "Bună ziua! Aș vrea câte 50 de metri liniari de FY de 2,5, roșu, albastru și verde-galben, opt doze de aparat ST, 6 prize duble albe și un MCB de 16A. Dacă le aveți în stoc, vin eu miercuri după ele."
+   ],
+   [
+    "furnizor",
+    "Bună ziua! FY 2,5 avem în toate cele trei culori, 2,10 lei metrul. Doza ST 1,90, siguranța MCB 16A 14 lei. Prize duble albe nu mai avem în seria simplă, vă pot da din seria premium, tot albe, la 29 lei bucata în loc de 16,50. Prețuri fără TVA. Vi le pun pe acelea?"
+   ],
+   [
+    "client",
+    "Ok, mulțumesc. Iau restul, mai puțin prizele."
+   ]
+  ]
+ },
+ {
+  "nr": 7,
+  "autor": "autorul",
+  "situatie": "scurgere la baie, seara; 8 m teava PPR 20, 10 coturi 90 grade, 2 robineti coltar, un sifon, maine la prima ora, factura pe firma; apoi 12 coturi in loc de 10 si ridica el, fara livrare",
+  "mesaje": [
+   [
+    "client",
+    "Bună seara! Aș avea nevoie pentru mâine la prima oră de 8 metri de țeavă PPR de 20, 10 coturi la 90 de grade, 2 robineți colțar pentru lavoar și un sifon de lavoar. Puteți face factura pe firmă?"
+   ],
+   [
+    "furnizor",
+    "Bună seara! Da, facem factură pe firmă, trimiteți-ne CUI-ul. Țeava PPR 20 e 4,30 lei metrul, cotul 1,10, robinetul colțar 17,50, sifonul 23 lei, fără TVA. Deschidem la 7:30. Dacă vreți livrare până la 9, e 35 lei. Cum facem?"
+   ],
+   [
+    "client",
+    "Casa Renova SRL, CUI RO90000011. 12 coduri în loc de 10, vin eu mâine dimineață după ele."
+   ]
+  ],
+  "note": "„coduri” în loc de „coturi” e greșeala de scriere a autorului, păstrată"
+ },
+ {
+  "nr": 8,
+  "autor": "autorul",
+  "situatie": "parchet laminat 8 mm stejar deschis pentru o camera de 4 pe 5 m plus pierderi, 2 profile de trecere 90 cm, un set distantiere, livrare la bloc etajul 3, saptamana viitoare, cere reducere",
+  "mesaje": [
+   [
+    "client",
+    "Bună ziua. Aș vrea, dacă se poate, parchet laminat de 8 stejar deschis pentru o cameră de 4 pe 5, 2  profile de trecere de 90 cm și un set de distanțiere pentru montaj. Îl puteți livra la bloc săptămâna viitoare, la etajul 3? Faceți reduceri pentru clienți noi?"
+   ],
+   [
+    "furnizor",
+    "Bună ziua! Avem stejar deschis de 8 mm, pachetul are 2,22 mp și costă 96 lei. Pentru clienți noi facem 5% reducere, doar la parchet. Profilul de trecere de 90 cm e 24 lei, setul de distanțiere 15 lei. Livrarea la bloc e 80 lei, iar urcatul la etajul 3 încă 50 lei. Prețuri fără TVA. Putem veni marți sau joi. Câte pachete vă pun și cum facem cu livrarea?"
+   ],
+   [
+    "client",
+    "Câți metri pătrați sunt într-un pachet?"
+   ],
+   [
+    "furnizor",
+    "2,22 mp are pachetul. Câte vă pun? Și spuneți-mi, vă rog, dacă venim marți sau joi și dacă îl urcăm noi la etaj."
+   ],
+   [
+    "client",
+    "10 pachete, marți și îl urcați dumneavoastră"
+   ]
+  ]
+ },
+ {
+  "nr": 9,
+  "autor": "autorul",
+  "situatie": "baie; 18 mp faianta alba 30x60 din acelasi lot, 6 mp gresie gri 60x60, 2 pungi chit gri, o punga distantiere 2 mm, joi pe santier; autorul nu a scris culoarea gresiei",
+  "mesaje": [
+   [
+    "client",
+    "Salut! Vreau pe joi, la șantier, 18 metri pătrați de faianță albă de 30 pe 60 (toată din același lot), 6 metri pătrați de gresie de 60 pe 60, 2 pungi de chit de rosturi gri și o pungă de distanțiere de 2 mm"
+   ],
+   [
+    "furnizor",
+    "Salut! Faianța albă 30x60 e 52 lei mp, se vinde la cutie de 1,44 mp. Pe stoc am doar 9 cutii din același lot; dacă o vrei toată dintr-un lot, vine vineri. Gresia 60x60 e 68 lei mp, tot la cutie de 1,44 mp, o am gri și bej. Chitul gri e 19 lei punga, distanțierele 8 lei. Transportul la șantier e 70 lei. Toate fără TVA. Cum facem?"
+   ],
+   [
+    "client",
+    "Ok. Rămâne pe vineri tot. 13 cutii de faianță, și 5 de gresie gri"
+   ]
+  ]
+ },
+ {
+  "nr": 10,
+  "autor": "autorul",
+  "situatie": "izolatie perete exterior; polistiren 10 cm pentru 40 mp, 8 saci adeziv, un sul plasa 50 mp, 250 dibluri, luni dimineata la santier, plata prin transfer dupa factura; autorul a precizat EPS 100",
+  "mesaje": [
+   [
+    "client",
+    "Bună ziua! Aș avea nevoie pe luni dimineața la șantier de polistiren expandat de 10 cm cu EPS 100 pentru 40 de metri pătrați, 8 saci de adeziv de polistiren, un sul de 50 de metri pătrați de plasă de fibră de armare și 250 de dibluri de polistiren. Plătesc prin transfer bancar, după ce-mi eliberați factura."
+   ],
+   [
+    "furnizor",
+    "Bună ziua! EPS 100 de 10 cm avem, baxul are 2,5 mp și costă 58 lei. Adezivul e 26 lei sacul, plasa 145 lei sulul de 50 mp. Diblurile sunt la cutie de 100 de bucăți, 48 lei cutia, și le avem de 140 sau de 160 mm. Transportul la șantier e 120 lei. Toate fără TVA. Plata prin transfer e în regulă, vă trimitem factura odată cu marfa. Câte baxuri și câte cutii de dibluri vă pun, și de care lungime?"
+   ],
+   [
+    "client",
+    "Ok. 16 baxuri de polistiren și 3 cutii de dibluri de 140."
+   ]
+  ]
+ }
+]

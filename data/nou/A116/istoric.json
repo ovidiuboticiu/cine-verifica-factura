@@ -1,0 +1,106 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP691065",
+  "nr_aviz": "AE726373",
+  "data": "2025-11-16",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 60,
+    "pret": "3.40"
+   }
+  ],
+  "total_fara_tva": "204.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV615474",
+  "nr_aviz": "AE652306",
+  "data": "2025-12-13",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 80,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "408.00"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR658602",
+  "nr_aviz": "AE164213",
+  "data": "2025-11-22",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 24,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "453.60"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR413828",
+  "nr_aviz": "AE282173",
+  "data": "2025-12-02",
+  "randuri": [
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 24,
+    "pret": "15.30"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 24,
+    "pret": "52.70"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 9,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "1727.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV735289",
+  "nr_aviz": "AE966913",
+  "data": "2025-12-26",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 120,
+    "pret": "3.40"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 9,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "2317.80"
+ }
+]

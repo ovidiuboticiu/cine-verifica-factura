@@ -1,0 +1,1536 @@
+[
+ {
+  "id": "A101",
+  "nepotriviri": [
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "LV-ALB-15: preț neclar",
+   "AM-STD-10: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A102",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "OS-12-25: preț neclar",
+   "MO-TEN-30: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A103",
+  "nepotriviri": [
+   "duplicat"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A104",
+  "nepotriviri": [
+   "cumparator"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A105",
+  "nepotriviri": [
+   "cont",
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-110: preț neclar",
+   "PV-GRI-3: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A106",
+  "nepotriviri": [
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "FA-ALB-36: preț neclar",
+   "GS-GRI-66: cantitate neclar",
+   "GS-GRI-66: preț neclar",
+   "CH-GRI-5: preț neclar",
+   "DT-2-PG: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A107",
+  "nepotriviri": [
+   "cont",
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "BC-24-60: preț neclar",
+   "PV-GRI-3: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A108",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar",
+   "CO-PVC-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A109",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "CO-ALU-25: preț neclar",
+   "SA-AUT-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A110",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [
+   "CM-9-25: cantitate neclar",
+   "CE-33-GR: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A111",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "SA-USC-30: preț neclar",
+   "BC-24-60: preț neclar",
+   "OS-12-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A112",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "PV-GRI-3: preț neclar",
+   "DI-10-50: cantitate neclar",
+   "DI-10-50: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A113",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "MO-ZID-30: preț neclar",
+   "CO-ALU-25: preț neclar",
+   "TE-PX-16: preț neclar",
+   "BC-10-60: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A114",
+  "nepotriviri": [
+   "pret",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "BE-CAL-12: preț neclar",
+   "BC-10-60: cantitate neclar",
+   "BC-10-60: preț neclar",
+   "OS-18-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A115",
+  "nepotriviri": [],
+  "produs": [
+   "EM-GRI-75: clientul a cerut EM-ALB-75"
+  ],
+  "valori": [
+   "CO-PVC-25: preț neclar",
+   "TE-PX-20: preț neclar",
+   "CI-42-40: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A116",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "MO-TEN-30: preț neclar",
+   "SA-USC-30: preț neclar",
+   "TU-PV-50: preț neclar",
+   "PV-BEJ-3: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A117",
+  "nepotriviri": [
+   "duplicat",
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "TE-PX-20: preț neclar",
+   "OS-12-25: preț neclar",
+   "CI-32-40: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A118",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "PV-GRI-3: preț neclar",
+   "BE-REC-12: preț neclar",
+   "CO-PVC-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A119",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "BE-CAL-12: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A120",
+  "nepotriviri": [],
+  "produs": [
+   "OS-18-25: clientul a cerut OS-12-25"
+  ],
+  "valori": [
+   "TE-PX-20: preț neclar",
+   "OS-18-25: preț neclar",
+   "CI-32-40: preț neclar",
+   "BC-10-60: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A121",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "MO-TEN-30: preț neclar",
+   "OS-18-25: preț neclar",
+   "BC-24-60: cantitate neclar",
+   "BC-24-60: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A122",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "CO-ALU-25: preț neclar",
+   "SA-USC-30: preț neclar",
+   "CI-32-40: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A123",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-110: preț neclar",
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A124",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A125",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A126",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A127",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "PV-GRI-3: preț neclar",
+   "CO-PVC-25: preț neclar",
+   "MO-TEN-30: preț neclar",
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A128",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "BC-10-60: preț neclar",
+   "OS-12-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A129",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "TD-GRI-25: preț neclar",
+   "TE-PX-20: cantitate neclar",
+   "TE-PX-20: preț neclar",
+   "SA-AUT-25: preț neclar",
+   "MO-TEN-30: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A130",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar",
+   "BC-10-60: preț neclar",
+   "OS-12-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A131",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A132",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "CI-42-40: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar",
+   "SA-USC-30: cantitate neclar",
+   "SA-USC-30: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A133",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "OS-12-25: preț neclar",
+   "PV-GRI-3: cantitate neclar",
+   "PV-GRI-3: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A134",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [
+   "MO-TEN-30: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar",
+   "TU-PV-110: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A135",
+  "nepotriviri": [
+   "duplicat"
+  ],
+  "produs": [],
+  "valori": [
+   "MO-TEN-30: preț neclar",
+   "BC-24-60: preț neclar",
+   "SA-AUT-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A136",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar",
+   "BE-REC-12: preț neclar",
+   "PV-GRI-3: cantitate neclar",
+   "PV-GRI-3: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A137",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [
+   "EM-GRI-75: oferit în loc, dar neacceptat clar"
+  ],
+  "valori": [
+   "TU-PV-110: preț neclar",
+   "EM-GRI-75: cantitate neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A138",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-50: preț neclar",
+   "SA-AUT-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A139",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "MO-TEN-30: preț neclar",
+   "CI-42-40: preț neclar",
+   "HI-FLX-20: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A140",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-110: preț neclar",
+   "TE-PX-20: preț neclar",
+   "TD-GRI-25: preț neclar",
+   "SA-AUT-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A141",
+  "nepotriviri": [
+   "pret",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "OS-12-25: preț neclar",
+   "PV-GRI-3: preț neclar",
+   "BC-24-60: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A142",
+  "nepotriviri": [],
+  "produs": [
+   "CT-INT-ST: nu apare clar în cererea clientului"
+  ],
+  "valori": [
+   "FO-PAR-5: preț neclar",
+   "PL-STJ-25: cantitate neclar",
+   "CT-INT-ST: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A143",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A144",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A145",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "CP-20-90: preț neclar",
+   "SF-LAV-1: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A146",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "OS-12-25: preț neclar",
+   "PV-GRI-3: preț neclar",
+   "HI-RIG-20: preț neclar",
+   "SA-AUT-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A147",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "OS-18-25: preț neclar",
+   "CO-PVC-25: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A148",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "BE-REC-12: preț neclar",
+   "PV-GRI-3: preț neclar",
+   "MO-ZID-30: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A149",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A150",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A151",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A152",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A153",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [
+   "MO-ZID-30: preț neclar",
+   "PV-BEJ-3: preț neclar",
+   "BE-REC-12: preț neclar",
+   "TE-PX-20: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A154",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-50: preț neclar",
+   "BE-REC-12: preț neclar",
+   "HI-FLX-20: preț neclar",
+   "BC-10-60: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A155",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A156",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A157",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "MO-ZID-30: preț neclar",
+   "OS-12-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A158",
+  "nepotriviri": [
+   "cumparator"
+  ],
+  "produs": [],
+  "valori": [
+   "SA-USC-30: preț neclar",
+   "CO-PVC-25: preț neclar",
+   "HI-FLX-20: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A159",
+  "nepotriviri": [
+   "duplicat",
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "PV-GRI-3: preț neclar",
+   "OS-12-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A160",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar",
+   "TD-ALB-25: preț neclar",
+   "TE-PX-20: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A161",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "CI-42-40: preț neclar",
+   "MO-ZID-30: preț neclar",
+   "BE-REC-12: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A162",
+  "nepotriviri": [],
+  "produs": [
+   "TE-PX-20: clientul a cerut TE-PX-16"
+  ],
+  "valori": [
+   "TE-PX-20: preț neclar",
+   "CO-PVC-25: preț neclar",
+   "SA-USC-30: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A163",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar",
+   "MO-ZID-30: preț neclar",
+   "CI-32-40: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A164",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A165",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "OS-12-25: preț neclar",
+   "HI-RIG-20: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A166",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "DI-10-50: cantitate neclar",
+   "DI-10-50: preț neclar",
+   "CI-32-40: preț neclar",
+   "SA-AUT-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A167",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A168",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar",
+   "TE-PX-20: preț neclar",
+   "CI-32-40: preț neclar",
+   "MO-ZID-30: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A169",
+  "nepotriviri": [
+   "cont",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "CW-50-3M: cantitate neclar",
+   "UW-50-4M: cantitate neclar",
+   "UW-50-4M: preț neclar",
+   "SG-25-NG: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A170",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A171",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-110: preț neclar",
+   "OS-12-25: preț neclar",
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A172",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A173",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "HI-RIG-20: preț neclar",
+   "BC-10-60: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A174",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "MO-ZID-30: preț neclar",
+   "BE-REC-12: preț neclar",
+   "OS-18-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A175",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "CI-42-40: preț neclar",
+   "CO-PVC-25: preț neclar",
+   "HI-RIG-20: preț neclar",
+   "BE-REC-12: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A176",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "SA-USC-30: preț neclar",
+   "HI-RIG-20: preț neclar",
+   "BE-CAL-12: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A177",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [
+   "BC-24-60: preț neclar",
+   "CO-ALU-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A178",
+  "nepotriviri": [
+   "pret",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "PV-GRI-3: preț neclar",
+   "BC-10-60: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A179",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "SA-AUT-25: preț neclar",
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar",
+   "HI-RIG-20: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A180",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "BE-CAL-12: preț neclar",
+   "TU-PV-50: cantitate neclar",
+   "TU-PV-50: preț neclar",
+   "HI-RIG-20: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A181",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "BE-CAL-12: preț neclar",
+   "TE-PX-20: preț neclar",
+   "HI-FLX-20: preț neclar",
+   "SA-USC-30: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A182",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "BE-CAL-12: preț neclar",
+   "MO-TEN-30: preț neclar",
+   "OS-18-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A183",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "BC-10-60: cantitate neclar",
+   "BC-10-60: preț neclar",
+   "MO-ZID-30: preț neclar",
+   "CO-ALU-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A184",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "TU-PV-110: preț neclar",
+   "BC-24-60: cantitate neclar",
+   "BC-24-60: preț neclar",
+   "MO-TEN-30: preț neclar",
+   "SA-USC-30: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A185",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A186",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A187",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "HI-FLX-20: preț neclar",
+   "TU-PV-50: preț neclar",
+   "SA-AUT-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A188",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A189",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "FY-25-RO: cantitate neclar",
+   "FY-25-RO: preț neclar",
+   "FY-25-AL: cantitate neclar",
+   "FY-25-AL: preț neclar",
+   "FY-25-VG: cantitate neclar",
+   "FY-25-VG: preț neclar",
+   "DZ-ST-1: cantitate neclar",
+   "MC-16-1P: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A190",
+  "nepotriviri": [
+   "pret",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "CI-32-40: preț neclar",
+   "SA-AUT-25: preț neclar",
+   "TU-PV-110: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A191",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A192",
+  "nepotriviri": [],
+  "produs": [
+   "HI-FLX-20: clientul a cerut HI-RIG-20"
+  ],
+  "valori": [
+   "HI-FLX-20: cantitate neclar",
+   "HI-FLX-20: preț neclar",
+   "TE-PX-16: preț neclar",
+   "CO-ALU-25: preț neclar",
+   "CI-32-40: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A193",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "DI-10-50: cantitate neclar",
+   "DI-10-50: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar",
+   "CO-ALU-25: preț neclar",
+   "OS-12-25: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A194",
+  "nepotriviri": [
+   "livrare"
+  ],
+  "produs": [],
+  "valori": [
+   "CO-ALU-25: preț neclar",
+   "EM-ALB-75: cantitate neclar",
+   "EM-ALB-75: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A195",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "BC-24-60: preț neclar",
+   "PV-GRI-3: preț neclar",
+   "OS-18-25: preț neclar",
+   "HI-RIG-20: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A196",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "MO-TEN-30: preț neclar",
+   "PV-GRI-3: preț neclar",
+   "CO-PVC-25: preț neclar",
+   "TD-GRI-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A197",
+  "nepotriviri": [
+   "cantitate"
+  ],
+  "produs": [],
+  "valori": [
+   "SA-USC-30: preț neclar",
+   "CI-42-40: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar",
+   "MO-ZID-30: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A198",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-50: preț neclar",
+   "PV-GRI-3: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A199",
+  "nepotriviri": [
+   "produs"
+  ],
+  "produs": [
+   "SA-USC-30: nu e în comandă"
+  ],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A200",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A201",
+  "nepotriviri": [
+   "duplicat"
+  ],
+  "produs": [],
+  "valori": [
+   "PV-BEJ-3: preț neclar",
+   "OS-12-25: preț neclar",
+   "MO-TEN-30: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A202",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A203",
+  "nepotriviri": [
+   "pret",
+   "transport"
+  ],
+  "produs": [
+   "DS-SET-1: nu apare clar în cererea clientului"
+  ],
+  "valori": [
+   "PS-8-STJ: cantitate neclar",
+   "PT-90-1: preț neclar",
+   "DS-SET-1: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A204",
+  "nepotriviri": [
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "MO-ZID-30: preț neclar",
+   "TU-PV-50: preț neclar",
+   "BE-REC-12: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A205",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [
+   "OS-18-25: oferit în loc, dar neacceptat clar"
+  ],
+  "valori": [
+   "TU-PV-110: preț neclar",
+   "OS-18-25: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A206",
+  "nepotriviri": [],
+  "produs": [
+   "HI-RIG-20: oferit în loc, dar neacceptat clar"
+  ],
+  "valori": [
+   "CO-PVC-25: preț neclar",
+   "HI-RIG-20: preț neclar",
+   "SA-USC-30: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A207",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A208",
+  "nepotriviri": [
+   "cantitate",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "PE-80-10: preț neclar",
+   "AP-25-PS: preț neclar",
+   "PF-50-AR: preț neclar",
+   "DP-140-C: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A209",
+  "nepotriviri": [
+   "duplicat",
+   "pret",
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "DD-125-GR: preț neclar",
+   "MN-SET-12: cantitate neclar",
+   "OC-PRT-1: cantitate neclar",
+   "OC-PRT-1: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A210",
+  "nepotriviri": [
+   "transport"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-50: preț neclar",
+   "HI-FLX-20: preț neclar",
+   "BE-REC-12: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A211",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "OS-18-25: preț neclar",
+   "BC-10-60: preț neclar",
+   "HI-FLX-20: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A212",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [],
+  "prudent": "in_regula",
+  "decizie": "aprobat"
+ },
+ {
+  "id": "A213",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [
+   "HI-RIG-20: preț neclar",
+   "CO-PVC-25: preț neclar",
+   "TU-PV-110: preț neclar",
+   "TE-PX-20: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A214",
+  "nepotriviri": [],
+  "produs": [],
+  "valori": [
+   "OS-12-25: preț neclar",
+   "MO-TEN-30: preț neclar",
+   "EM-GRI-75: cantitate neclar",
+   "EM-GRI-75: preț neclar"
+  ],
+  "prudent": "nesigur",
+  "decizie": "om"
+ },
+ {
+  "id": "A215",
+  "nepotriviri": [
+   "cont"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A216",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "CI-42-40: cantitate neclar",
+   "SA-AUT-25: preț neclar",
+   "PV-GRI-3: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A217",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A218",
+  "nepotriviri": [
+   "calcul"
+  ],
+  "produs": [],
+  "valori": [],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A219",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "TU-PV-110: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ },
+ {
+  "id": "A220",
+  "nepotriviri": [
+   "pret"
+  ],
+  "produs": [],
+  "valori": [
+   "MO-ZID-30: preț neclar",
+   "TU-PV-50: preț neclar"
+  ],
+  "prudent": "nepotriviri",
+  "decizie": "oprit"
+ }
+]

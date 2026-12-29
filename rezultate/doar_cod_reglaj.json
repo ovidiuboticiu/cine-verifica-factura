@@ -1,0 +1,1188 @@
+[
+ {
+  "id": "A001",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A002",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A003",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A004",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A005",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont",
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont",
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A006",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A007",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A008",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A009",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A010",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "duplicat"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "duplicat"
+   ]
+  }
+ },
+ {
+  "id": "A011",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A012",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A013",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  }
+ },
+ {
+  "id": "A014",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A015",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A016",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A017",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A018",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  }
+ },
+ {
+  "id": "A019",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A020",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A021",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A022",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A023",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  }
+ },
+ {
+  "id": "A024",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  }
+ },
+ {
+  "id": "A025",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A026",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A027",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A028",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A029",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A030",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A031",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A032",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A033",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A034",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A035",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A036",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A037",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A038",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "livrare"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "livrare"
+   ]
+  }
+ },
+ {
+  "id": "A039",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A040",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A041",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A042",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A043",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "produs"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "produs"
+   ]
+  }
+ },
+ {
+  "id": "A044",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  }
+ },
+ {
+  "id": "A045",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A046",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A047",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "livrare"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "livrare"
+   ]
+  }
+ },
+ {
+  "id": "A048",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "duplicat"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "duplicat"
+   ]
+  }
+ },
+ {
+  "id": "A049",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A050",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A051",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A052",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "livrare"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "livrare"
+   ]
+  }
+ },
+ {
+  "id": "A053",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  }
+ },
+ {
+  "id": "A054",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A055",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  }
+ },
+ {
+  "id": "A056",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont",
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont",
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A057",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A058",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cumparator"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cumparator"
+   ]
+  }
+ },
+ {
+  "id": "A059",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  }
+ },
+ {
+  "id": "A060",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "duplicat"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "duplicat"
+   ]
+  }
+ },
+ {
+  "id": "A061",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  }
+ },
+ {
+  "id": "A062",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A063",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A064",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A065",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "transport"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "transport"
+   ]
+  }
+ },
+ {
+  "id": "A066",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A067",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A068",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A069",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A070",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A071",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cont"
+   ]
+  }
+ },
+ {
+  "id": "A072",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A073",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "calcul"
+   ]
+  }
+ },
+ {
+  "id": "A074",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  }
+ },
+ {
+  "id": "A075",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A076",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A077",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A078",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A079",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate",
+    "transport"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate",
+    "transport"
+   ]
+  }
+ },
+ {
+  "id": "A080",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate"
+   ]
+  }
+ },
+ {
+  "id": "A081",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A082",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A083",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A084",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A085",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate",
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "cantitate",
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A086",
+  "prudent": {
+   "verdict": "nesigur",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A087",
+  "prudent": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  },
+  "indraznet": {
+   "verdict": "nepotriviri",
+   "tipuri": [
+    "pret"
+   ]
+  }
+ },
+ {
+  "id": "A088",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A089",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ },
+ {
+  "id": "A090",
+  "prudent": {
+   "verdict": "in_regula",
+   "tipuri": []
+  },
+  "indraznet": {
+   "verdict": "in_regula",
+   "tipuri": []
+  }
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID933938",
+  "nr_aviz": "AE697510",
+  "data": "2025-11-07",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 6,
+    "pret": "13.70"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 24,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "2592.60"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP792020",
+  "nr_aviz": "AE772109",
+  "data": "2025-11-07",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 16,
+    "pret": "4.60"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 8,
+    "pret": "139.00"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 16,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "1355.20"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV919843",
+  "nr_aviz": "AE863221",
+  "data": "2025-10-28",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 4,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "44.80"
+ }
+]

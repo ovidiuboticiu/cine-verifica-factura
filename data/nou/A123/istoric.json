@@ -1,0 +1,100 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP478683",
+  "nr_aviz": "AE657202",
+  "data": "2025-12-27",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 14,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "264.60"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP853867",
+  "nr_aviz": "AE405301",
+  "data": "2025-12-30",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 25,
+    "pret": "3.40"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 8,
+    "pret": "31.60"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "1243.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID601197",
+  "nr_aviz": "AE463589",
+  "data": "2025-12-09",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 35,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "1106.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID225829",
+  "nr_aviz": "AE761102",
+  "data": "2026-01-07",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 24,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "254.40"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV543179",
+  "nr_aviz": "AE365064",
+  "data": "2025-11-01",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 45,
+    "pret": "52.70"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 14,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "3835.90"
+ }
+]

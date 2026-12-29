@@ -1,0 +1,13 @@
+De la: aprovizionare@casarenova.example
+Către: Ferometal Cernița SRL
+Data: 01.04.2026
+Subiect: Comandă fermă
+
+Bună ziua, confirmăm comanda, conform ofertei dumneavoastră:
+
+1. OS-18-25 | Placă OSB3 18 x 1250 x 2500 mm | 6 buc | 108,78 lei/buc fără TVA
+2. EM-GRI-75 | Email alchidic gri 0,75 L | 8 buc | 36,82 lei/buc fără TVA
+3. BC-10-60 | Bloc BCA 600 x 200 x 100 mm | 18 buc | 6,56 lei/buc fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

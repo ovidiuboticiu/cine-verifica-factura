@@ -1,0 +1,124 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR856783",
+  "nr_aviz": "AE454723",
+  "data": "2025-12-23",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 9,
+    "pret": "4.60"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 8,
+    "pret": "84.50"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 9,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "779.50"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV957461",
+  "nr_aviz": "AE269871",
+  "data": "2026-01-03",
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 16,
+    "pret": "72.40"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 22,
+    "pret": "44.20"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 8,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "2215.60"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID488951",
+  "nr_aviz": "AE248646",
+  "data": "2026-02-03",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 25,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "2112.50"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP166949",
+  "nr_aviz": "AE279371",
+  "data": "2026-01-27",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 24,
+    "pret": "4.60"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 14,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "1124.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR709310",
+  "nr_aviz": "AE801143",
+  "data": "2026-01-09",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 18,
+    "pret": "11.20"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 28,
+    "pret": "46.80"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 14,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "1726.20"
+ }
+]

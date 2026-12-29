@@ -1,0 +1,106 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP359232",
+  "nr_aviz": "AE201995",
+  "data": "2025-12-14",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 16,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "110.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV799643",
+  "nr_aviz": "AE603346",
+  "data": "2026-01-06",
+  "randuri": [
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 6,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "434.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID465584",
+  "nr_aviz": "AE111256",
+  "data": "2026-02-01",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 16,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "2224.00"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR394126",
+  "nr_aviz": "AE202863",
+  "data": "2026-01-31",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 35,
+    "pret": "19.80"
+   },
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 28,
+    "pret": "46.80"
+   },
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 6,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "2031.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR985634",
+  "nr_aviz": "AE270287",
+  "data": "2025-11-24",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 9,
+    "pret": "13.70"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 80,
+    "pret": "3.40"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 16,
+    "pret": "104.60"
+   }
+  ],
+  "total_fara_tva": "2068.90"
+ }
+]

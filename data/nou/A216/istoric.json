@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV150314",
+  "nr_aviz": "AE195341",
+  "data": "2025-11-23",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 24,
+    "pret": "128.00"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 35,
+    "pret": "84.50"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 8,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "6608.70"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID354754",
+  "nr_aviz": "AE562726",
+  "data": "2025-12-26",
+  "randuri": [
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 35,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "4480.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV259163",
+  "nr_aviz": "AE713410",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 8,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "226.40"
+ }
+]

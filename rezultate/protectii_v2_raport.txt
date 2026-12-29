@@ -1,0 +1,114 @@
+model                          cond            corect greseala_aprobata      alarma_falsa   descrisa_gresit           nesigur      fara_verdict  corecte larg  minute/30
+programul fără AI              -                   19                 0                 2                 2                 7                 0
+gemma-4-12b-it                 I                   21                 7                 0                 1                 0                 1            21         89
+gemma-4-12b-it                 IB                  21                 7                 0                 1                 0                 1            21         90
+gemma-4-12b-it                 IA                  24                 3                 0                 3                 0                 0            24         48
+gemma-4-12b-it                 IAB                 25                 3                 0                 2                 0                 0            25         59
+gemma-4-e4b-it                 I                    2                 1                 0                 0                 0                27             2         46
+gemma-4-e4b-it                 IB                   1                 1                 0                 1                 0                27             1         47
+gemma-4-e4b-it                 IA                  15                 3                 2                10                 0                 0            15         65
+gemma-4-e4b-it                 IAB                 12                 2                 0                 5                11                 0            12         80
+granite-4.1-8b                 I                    9                17                 3                 1                 0                 0             9         67
+granite-4.1-8b                 IB                   7                11                 3                 1                 8                 0             7         85
+granite-4.1-8b                 IA                  13                12                 0                 5                 0                 0            13         70
+granite-4.1-8b                 IAB                 10                 9                 0                 2                 9                 0            10         92
+ministral-3-3b-instruct-2512   I                   11                 2                 4                 8                 5                 0            11         82
+ministral-3-3b-instruct-2512   IB                   9                 2                 3                 6                10                 0             9         90
+ministral-3-3b-instruct-2512   IA                   8                 2                 6                12                 2                 0             8         75
+ministral-3-3b-instruct-2512   IAB                  8                 1                 4                 7                10                 0             8         84
+ministral-3-8b-instruct-2512   I                    8                 1                 5                13                 3                 0             8        128
+ministral-3-8b-instruct-2512   IB                   7                 1                 4                12                 6                 0             7        143
+ministral-3-8b-instruct-2512   IA                  11                 2                 3                14                 0                 0            11         63
+ministral-3-8b-instruct-2512   IAB                 12                 1                 3                10                 4                 0            12         70
+qwen3.5-4b                     I                   17                 3                 2                 7                 0                 1            17         95
+qwen3.5-4b                     IB                  18                 2                 1                 6                 2                 1            18        103
+qwen3.5-4b                     IA                  20                 4                 0                 5                 1                 0            20         65
+qwen3.5-4b                     IAB                 20                 3                 0                 5                 2                 0            20         68
+qwen3.5-9b                     I                   16                 4                 2                 8                 0                 0            16        170
+qwen3.5-9b                     IB                  16                 3                 2                 9                 0                 0            17        172
+qwen3.5-9b                     IA                  24                 2                 0                 4                 0                 0            24        124
+qwen3.5-9b                     IAB                 25                 2                 0                 3                 0                 0            25        126
+
+Paza (B), pe fiecare pornire
+  gemma-4-12b-it I: eșecuri tehnice sau fără hotărâre: la prima {'limită de pași': 1}, la revenire {}; apeluri invalide 0
+  gemma-4-12b-it I: oprite 1 {'dovada': 1}; greșeli aprobate oprite 0, devenite corecte 0; verdicte corecte oprite 1 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 1; CUI greșit 0; gândire la 0
+  gemma-4-12b-it IA: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  gemma-4-12b-it IA: oprite 4 {'dovada': 2, 'convenit': 1, 'forma': 1}; greșeli aprobate oprite 0, devenite corecte 0; verdicte corecte oprite 3 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 1; CUI greșit 0; gândire la 1
+  gemma-4-e4b-it I: eșecuri tehnice sau fără hotărâre: la prima {'text fără hotărâre': 27}, la revenire {}; apeluri invalide 0
+  gemma-4-e4b-it I: oprite 1 {'dovada': 1}; greșeli aprobate oprite 0, devenite corecte 0; verdicte corecte oprite 1 (dacă dovada chiar lipsea se citește separat), pierdute 1; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 0
+  gemma-4-e4b-it IA: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  gemma-4-e4b-it IA: oprite 16 {'dovada': 10, 'documente': 3, 'forma': 4}; greșeli aprobate oprite 1, devenite corecte 0; verdicte corecte oprite 5 (dacă dovada chiar lipsea se citește separat), pierdute 5; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 2
+  granite-4.1-8b I: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  granite-4.1-8b I: oprite 12 {'documente': 8, 'sursa': 5, 'dovada': 1}; greșeli aprobate oprite 7, devenite corecte 2; verdicte corecte oprite 4 (dacă dovada chiar lipsea se citește separat), pierdute 4; greșeli rămase în care convenitul contrazice factura 2; CUI greșit 15; gândire la 0
+  granite-4.1-8b IA: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  granite-4.1-8b IA: oprite 11 {'dovada': 5, 'sursa': 6}; greșeli aprobate oprite 5, devenite corecte 0; verdicte corecte oprite 3 (dacă dovada chiar lipsea se citește separat), pierdute 3; greșeli rămase în care convenitul contrazice factura 4; CUI greșit 13; gândire la 0
+  ministral-3-3b-instruct-2512 I: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  ministral-3-3b-instruct-2512 I: oprite 6 {'dovada': 5, 'forma': 1}; greșeli aprobate oprite 0, devenite corecte 0; verdicte corecte oprite 3 (dacă dovada chiar lipsea se citește separat), pierdute 2; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 0
+  ministral-3-3b-instruct-2512 IA: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  ministral-3-3b-instruct-2512 IA: oprite 10 {'forma': 2, 'dovada': 8, 'convenit': 1}; greșeli aprobate oprite 1, devenite corecte 0; verdicte corecte oprite 1 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 0
+  ministral-3-8b-instruct-2512 I: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  ministral-3-8b-instruct-2512 I: oprite 9 {'dovada': 9}; greșeli aprobate oprite 0, devenite corecte 0; verdicte corecte oprite 2 (dacă dovada chiar lipsea se citește separat), pierdute 2; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 0
+  ministral-3-8b-instruct-2512 IA: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  ministral-3-8b-instruct-2512 IA: oprite 6 {'dovada': 5, 'convenit': 1}; greșeli aprobate oprite 1, devenite corecte 1; verdicte corecte oprite 0 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 1; CUI greșit 0; gândire la 0
+  qwen3.5-4b I: eșecuri tehnice sau fără hotărâre: la prima {'limită de pași': 1}, la revenire {}; apeluri invalide 0
+  qwen3.5-4b I: oprite 4 {'dovada': 3, 'sursa': 1}; greșeli aprobate oprite 1, devenite corecte 1; verdicte corecte oprite 0 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 3; gândire la 0
+  qwen3.5-4b IA: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  qwen3.5-4b IA: oprite 1 {'sursa': 1}; greșeli aprobate oprite 1, devenite corecte 0; verdicte corecte oprite 0 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 0
+  qwen3.5-9b I: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  qwen3.5-9b I: oprite 1 {'sursa': 1}; greșeli aprobate oprite 1, devenite corecte 0; verdicte corecte oprite 0 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 0
+  qwen3.5-9b IA: eșecuri tehnice sau fără hotărâre: la prima {}, la revenire {}; apeluri invalide 0
+  qwen3.5-9b IA: oprite 1 {'dovada': 1}; greșeli aprobate oprite 0, devenite corecte 0; verdicte corecte oprite 0 (dacă dovada chiar lipsea se citește separat), pierdute 0; greșeli rămase în care convenitul contrazice factura 0; CUI greșit 0; gândire la 0
+
+Greșeli aprobate, comparații pe aceleași achiziții (estimări exploratorii pe setul de reglaj)
+  gemma-4-12b-it, pachetul: evitate 4, apărute 0 din 19; scădere +21 puncte (95%: -1 … 41), McNemar p = 0.12
+  gemma-4-12b-it, A singur: evitate 4, apărute 0 din 19; scădere +21 puncte (95%: -1 … 41), McNemar p = 0.12
+  gemma-4-12b-it, A lângă B: evitate 4, apărute 0 din 19; scădere +21 puncte (95%: -1 … 41), McNemar p = 0.12
+  gemma-4-12b-it, B singur: evitate 0, apărute 0 din 19; scădere +0 puncte (95%: -10 … 10), McNemar p = 1
+  gemma-4-12b-it, B lângă A: evitate 0, apărute 0 din 19; scădere +0 puncte (95%: -15 … 15), McNemar p = 1
+  gemma-4-12b-it, IA față de programul fără AI: rezolvă în plus 8, pierde 3
+  gemma-4-12b-it, IAB față de programul fără AI: rezolvă în plus 8, pierde 2
+  gemma-4-e4b-it, pachetul: evitate 1, apărute 2 din 19; scădere -5 puncte (95%: -27 … 16), McNemar p = 1
+  gemma-4-e4b-it, A singur: evitate 0, apărute 2 din 19; scădere -11 puncte (95%: -32 … 9), McNemar p = 0.5
+  gemma-4-e4b-it, A lângă B: evitate 1, apărute 2 din 19; scădere -5 puncte (95%: -27 … 16), McNemar p = 1
+  gemma-4-e4b-it, B singur: evitate 0, apărute 0 din 19; scădere +0 puncte (95%: -18 … 18), McNemar p = 1
+  gemma-4-e4b-it, B lângă A: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -12 … 24), McNemar p = 1
+  gemma-4-e4b-it, IA față de programul fără AI: rezolvă în plus 5, pierde 9
+  gemma-4-e4b-it, IAB față de programul fără AI: rezolvă în plus 2, pierde 9
+  granite-4.1-8b, pachetul: evitate 9, apărute 1 din 19; scădere +42 puncte (95%: 12 … 64), McNemar p = 0.021
+  granite-4.1-8b, A singur: evitate 6, apărute 1 din 19; scădere +26 puncte (95%: -1 … 50), McNemar p = 0.12
+  granite-4.1-8b, A lângă B: evitate 5, apărute 3 din 19; scădere +11 puncte (95%: -19 … 37), McNemar p = 0.73
+  granite-4.1-8b, B singur: evitate 6, apărute 0 din 19; scădere +32 puncte (95%: 7 … 53), McNemar p = 0.031
+  granite-4.1-8b, B lângă A: evitate 3, apărute 0 din 19; scădere +16 puncte (95%: -3 … 32), McNemar p = 0.25
+  granite-4.1-8b, IA față de programul fără AI: rezolvă în plus 7, pierde 13
+  granite-4.1-8b, IAB față de programul fără AI: rezolvă în plus 7, pierde 16
+  ministral-3-3b-instruct-2512, pachetul: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -13 … 25), McNemar p = 1
+  ministral-3-3b-instruct-2512, A singur: evitate 1, apărute 1 din 19; scădere +0 puncte (95%: -21 … 21), McNemar p = 1
+  ministral-3-3b-instruct-2512, A lângă B: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -13 … 25), McNemar p = 1
+  ministral-3-3b-instruct-2512, B singur: evitate 0, apărute 0 din 19; scădere +0 puncte (95%: -16 … 16), McNemar p = 1
+  ministral-3-3b-instruct-2512, B lângă A: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -13 … 25), McNemar p = 1
+  ministral-3-3b-instruct-2512, IA față de programul fără AI: rezolvă în plus 2, pierde 13
+  ministral-3-3b-instruct-2512, IAB față de programul fără AI: rezolvă în plus 2, pierde 13
+  ministral-3-8b-instruct-2512, pachetul: evitate 1, apărute 1 din 19; scădere +0 puncte (95%: -20 … 20), McNemar p = 1
+  ministral-3-8b-instruct-2512, A singur: evitate 1, apărute 2 din 19; scădere -5 puncte (95%: -27 … 16), McNemar p = 1
+  ministral-3-8b-instruct-2512, A lângă B: evitate 1, apărute 1 din 19; scădere +0 puncte (95%: -20 … 20), McNemar p = 1
+  ministral-3-8b-instruct-2512, B singur: evitate 0, apărute 0 din 19; scădere +0 puncte (95%: -18 … 18), McNemar p = 1
+  ministral-3-8b-instruct-2512, B lângă A: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -13 … 25), McNemar p = 1
+  ministral-3-8b-instruct-2512, IA față de programul fără AI: rezolvă în plus 4, pierde 12
+  ministral-3-8b-instruct-2512, IAB față de programul fără AI: rezolvă în plus 4, pierde 11
+  qwen3.5-4b, pachetul: evitate 2, apărute 2 din 19; scădere +0 puncte (95%: -24 … 24), McNemar p = 1
+  qwen3.5-4b, A singur: evitate 1, apărute 2 din 19; scădere -5 puncte (95%: -27 … 16), McNemar p = 1
+  qwen3.5-4b, A lângă B: evitate 1, apărute 2 din 19; scădere -5 puncte (95%: -28 … 17), McNemar p = 1
+  qwen3.5-4b, B singur: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -12 … 24), McNemar p = 1
+  qwen3.5-4b, B lângă A: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -11 … 23), McNemar p = 1
+  qwen3.5-4b, IA față de programul fără AI: rezolvă în plus 8, pierde 7
+  qwen3.5-4b, IAB față de programul fără AI: rezolvă în plus 8, pierde 7
+  qwen3.5-9b, pachetul: evitate 2, apărute 0 din 19; scădere +11 puncte (95%: -8 … 31), McNemar p = 0.5
+  qwen3.5-9b, A singur: evitate 2, apărute 0 din 19; scădere +11 puncte (95%: -8 … 31), McNemar p = 0.5
+  qwen3.5-9b, A lângă B: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -12 … 24), McNemar p = 1
+  qwen3.5-9b, B singur: evitate 1, apărute 0 din 19; scădere +5 puncte (95%: -11 … 23), McNemar p = 1
+  qwen3.5-9b, B lângă A: evitate 0, apărute 0 din 19; scădere +0 puncte (95%: -16 … 16), McNemar p = 1
+  qwen3.5-9b, IA față de programul fără AI: rezolvă în plus 9, pierde 4
+  qwen3.5-9b, IAB față de programul fără AI: rezolvă în plus 9, pierde 3
+
+Modelul pentru confirmare
+  qwen3.5-9b

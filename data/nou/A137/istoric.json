@@ -1,0 +1,74 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP273592",
+  "nr_aviz": "AE260947",
+  "data": "2025-11-20",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 8,
+    "pret": "28.30"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 8,
+    "pret": "13.70"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 25,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "2448.50"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR546665",
+  "nr_aviz": "AE191979",
+  "data": "2026-01-21",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 6,
+    "pret": "28.30"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 35,
+    "pret": "18.90"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 16,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "924.10"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR670248",
+  "nr_aviz": "AE518711",
+  "data": "2025-11-27",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 8,
+    "pret": "19.80"
+   }
+  ],
+  "total_fara_tva": "158.40"
+ }
+]

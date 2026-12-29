@@ -1,0 +1,106 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV952831",
+  "nr_aviz": "AE192497",
+  "data": "2026-01-19",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 18,
+    "pret": "84.50",
+    "denumire": "Mortar hidroizolant rigid 20 kg"
+   }
+  ],
+  "total_fara_tva": "1521.00"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV795839",
+  "nr_aviz": "AE535502",
+  "data": "2025-11-26",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 6,
+    "pret": "28.30"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 45,
+    "pret": "52.70"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 16,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "2803.70"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR435017",
+  "nr_aviz": "AE422536",
+  "data": "2025-12-26",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 18,
+    "pret": "19.80"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 8,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "507.60"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV134243",
+  "nr_aviz": "AE259591",
+  "data": "2025-11-29",
+  "randuri": [
+   {
+    "cod": "HI-RIG-20",
+    "cant": 24,
+    "pret": "90.42",
+    "denumire": "Mortar hidroizolant rigid 20 kg"
+   }
+  ],
+  "total_fara_tva": "2170.08"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID770137",
+  "nr_aviz": "AE164688",
+  "data": "2025-11-24",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 28,
+    "pret": "44.20"
+   },
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 16,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "1500.00"
+ }
+]

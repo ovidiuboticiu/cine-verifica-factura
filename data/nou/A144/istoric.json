@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR280646",
+  "nr_aviz": "AE622830",
+  "data": "2026-03-10",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "cant": 25,
+    "pret": "15.58",
+    "denumire": "Mortar de zidărie M5 30 kg"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "cant": 14,
+    "pret": "33.90",
+    "denumire": "Email alchidic alb 0,75 L"
+   },
+   {
+    "cod": "TU-PV-110",
+    "cant": 16,
+    "pret": "28.30",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m"
+   }
+  ],
+  "total_fara_tva": "1316.90"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP765723",
+  "nr_aviz": "AE351803",
+  "data": "2026-01-20",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 6,
+    "pret": "10.60"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "969.60"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP850048",
+  "nr_aviz": "AE398554",
+  "data": "2025-12-25",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 8,
+    "pret": "4.60"
+   },
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 18,
+    "pret": "52.70"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 22,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "1957.80"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID719058",
+  "nr_aviz": "AE950100",
+  "data": "2026-02-17",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 9,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "100.80"
+ }
+]

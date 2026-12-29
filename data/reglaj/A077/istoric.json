@@ -1,0 +1,56 @@
+[
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV2231",
+  "nr_aviz": "AV932",
+  "data": "2026-08-12",
+  "randuri": [
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 100,
+    "pret": "5.70"
+   },
+   {
+    "cod": "VL-CRM-15",
+    "denumire": "Vopsea lavabilă interior crem 15 L",
+    "cant": 5,
+    "pret": "156.00"
+   }
+  ],
+  "total_fara_tva": "1350.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV1627",
+  "nr_aviz": "AV622",
+  "data": "2026-08-20",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "cant": 5,
+    "pret": "113.53",
+    "denumire": "Amorsă cu nisip de cuarț 10 L"
+   }
+  ],
+  "total_fara_tva": "567.65"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV5066",
+  "nr_aviz": "AV541",
+  "data": "2026-07-05",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 20,
+    "pret": "68.30"
+   }
+  ],
+  "total_fara_tva": "1366.00"
+ }
+]

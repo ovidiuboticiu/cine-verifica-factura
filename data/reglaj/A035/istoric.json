@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV8985",
+  "nr_aviz": "AV129",
+  "data": "2026-09-04",
+  "randuri": [
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 5,
+    "pret": "142.00"
+   },
+   {
+    "cod": "GL-INC-20",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg",
+    "cant": 40,
+    "pret": "27.40"
+   },
+   {
+    "cod": "VT-MIN-10",
+    "denumire": "Vată minerală bazaltică 10 cm",
+    "cant": 50,
+    "pret": "38.90"
+   }
+  ],
+  "total_fara_tva": "3751.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV71446",
+  "nr_aviz": "AV6926",
+  "data": "2026-10-26",
+  "randuri": [
+   {
+    "cod": "VL-CRM-15",
+    "cant": 10,
+    "pret": "156.00",
+    "denumire": "Vopsea lavabilă interior crem 15 L"
+   },
+   {
+    "cod": "SP-PU-750",
+    "cant": 10,
+    "pret": "31.10",
+    "denumire": "Spumă poliuretanică pentru pistol 750 ml"
+   }
+  ],
+  "total_fara_tva": "1871.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV6041",
+  "nr_aviz": "AV603",
+  "data": "2026-09-30",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 5,
+    "pret": "68.30"
+   }
+  ],
+  "total_fara_tva": "341.50"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV5306",
+  "nr_aviz": "AV725",
+  "data": "2026-08-09",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "18.20"
+   },
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 10,
+    "pret": "119.50"
+   },
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 12,
+    "pret": "17.80"
+   }
+  ],
+  "total_fara_tva": "1627.00"
+ }
+]

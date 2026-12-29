@@ -1,0 +1,112 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR922455",
+  "nr_aviz": "AE890818",
+  "data": "2026-02-15",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 22,
+    "pret": "44.20"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 14,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "1986.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV420813",
+  "nr_aviz": "AE381303",
+  "data": "2026-02-01",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 22,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "972.40"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV639690",
+  "nr_aviz": "AE537129",
+  "data": "2026-02-05",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 18,
+    "pret": "10.60"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 4,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "235.60"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV263775",
+  "nr_aviz": "AE379149",
+  "data": "2026-01-20",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 45,
+    "pret": "31.60"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 24,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "2271.60"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID868546",
+  "nr_aviz": "AE173911",
+  "data": "2026-03-13",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "cant": 25,
+    "pret": "52.70",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "cant": 45,
+    "pret": "20.59",
+    "denumire": "Mortar de tencuială mecanizată 30 kg"
+   },
+   {
+    "cod": "BC-24-60",
+    "cant": 14,
+    "pret": "15.91",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm"
+   }
+  ],
+  "total_fara_tva": "2466.79"
+ }
+]

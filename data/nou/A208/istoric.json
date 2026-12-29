@@ -1,0 +1,78 @@
+[
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "CTV662630",
+  "nr_aviz": "AE955989",
+  "data": "2026-02-02",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 18,
+    "pret": "28.30"
+   },
+   {
+    "cod": "CT-INT-ST",
+    "denumire": "Colț interior plintă stejar",
+    "cant": 6,
+    "pret": "3.20"
+   },
+   {
+    "cod": "DP-140-C",
+    "denumire": "Dibluri polistiren 140 mm, cutie 100 buc",
+    "cant": 9,
+    "pret": "48.00"
+   }
+  ],
+  "total_fara_tva": "960.60"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR388328",
+  "nr_aviz": "AE238586",
+  "data": "2026-04-08",
+  "randuri": [
+   {
+    "cod": "BS-8-160",
+    "denumire": "Burghiu SDS 8 mm",
+    "cant": 9,
+    "pret": "9.50"
+   }
+  ],
+  "total_fara_tva": "85.50"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV639757",
+  "nr_aviz": "AE953293",
+  "data": "2026-01-26",
+  "randuri": [
+   {
+    "cod": "CP-20-90",
+    "denumire": "Cot PPR 20 mm, 90 de grade",
+    "cant": 14,
+    "pret": "1.10"
+   }
+  ],
+  "total_fara_tva": "15.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV266137",
+  "nr_aviz": "AE479041",
+  "data": "2026-01-31",
+  "randuri": [
+   {
+    "cod": "FY-25-AL",
+    "denumire": "Conductor FY 2,5 mmp albastru",
+    "cant": 25,
+    "pret": "2.10"
+   }
+  ],
+  "total_fara_tva": "52.50"
+ }
+]

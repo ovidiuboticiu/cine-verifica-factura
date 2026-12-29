@@ -1,0 +1,15 @@
+De la: achizitii@casarenova.example
+Către: Depozit Meșterul SRL
+Data: 01.10.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. VT-MIN-05 | Vată minerală bazaltică 5 cm | 30 mp | 21,30 lei/mp fără TVA
+2. AM-QZ-10 | Amorsă cu nisip de cuarț 10 L | 5 buc | 124,28 lei/buc fără TVA
+3. GL-FIN-20 | Glet de finisaj pe bază de ipsos 20 kg | 40 sac | 32,11 lei/sac fără TVA
+4. SI-SAN-280 | Silicon sanitar alb 280 ml | 12 buc | 18,51 lei/buc fără TVA
+
+Mulțumim,
+Casa Renova SRL

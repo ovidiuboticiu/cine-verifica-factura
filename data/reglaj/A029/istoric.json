@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV3172",
+  "nr_aviz": "AV388",
+  "data": "2026-06-27",
+  "randuri": [
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 30,
+    "pret": "24.90"
+   },
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 15,
+    "pret": "142.00"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "3345.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV1850",
+  "nr_aviz": "AV338",
+  "data": "2026-08-16",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "cant": 15,
+    "pret": "68.30",
+    "denumire": "Amorsă de perete concentrată 10 L"
+   }
+  ],
+  "total_fara_tva": "1024.50"
+ },
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV7598",
+  "nr_aviz": "AV218",
+  "data": "2026-07-10",
+  "randuri": [
+   {
+    "cod": "PR-CW-50",
+    "denumire": "Profil metalic CW 50 x 3000 mm",
+    "cant": 15,
+    "pret": "18.20"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 15,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "741.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV3568",
+  "nr_aviz": "AV157",
+  "data": "2026-08-06",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 5,
+    "pret": "17.80"
+   },
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 10,
+    "pret": "14.60"
+   }
+  ],
+  "total_fara_tva": "235.00"
+ }
+]

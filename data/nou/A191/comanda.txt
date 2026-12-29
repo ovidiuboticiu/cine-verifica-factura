@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Zidarul Isteț SRL
+Data: 05.02.2026
+Subiect: Materiale lucrare
+
+Bună ziua, confirmăm comanda, conform ofertei dumneavoastră:
+
+1. BC-10-60 | Bloc BCA 600 x 200 x 100 mm | 9 buc | 6,56 lei/buc fără TVA
+2. CI-32-40 | Ciment 32,5R sac 40 kg | 18 sac | 27,20 lei/sac fără TVA
+3. CO-PVC-25 | Colțar PVC cu plasă 2,5 m | 4 buc | 4,78 lei/buc fără TVA
+4. HI-FLX-20 | Mortar hidroizolant flexibil 20 kg | 18 sac | 133,12 lei/sac fără TVA
+
+O zi bună,
+Ioana, Casa Renova SRL

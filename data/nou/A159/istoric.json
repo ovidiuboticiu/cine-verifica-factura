@@ -1,0 +1,134 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV579645",
+  "nr_aviz": "AE455565",
+  "data": "2026-01-16",
+  "randuri": [
+   {
+    "cod": "TE-PX-16",
+    "cant": 160,
+    "pret": "3.40",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm"
+   },
+   {
+    "cod": "OS-12-25",
+    "cant": 4,
+    "pret": "72.40",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "cant": 22,
+    "pret": "41.99",
+    "denumire": "Covor PVC gri 3 mm"
+   }
+  ],
+  "total_fara_tva": "1757.38"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV498504",
+  "nr_aviz": "AE757959",
+  "data": "2025-11-07",
+  "randuri": [
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 8,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "89.60"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR788045",
+  "nr_aviz": "AE300573",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 14,
+    "pret": "18.90"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 4,
+    "pret": "28.30"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 60,
+    "pret": "3.40"
+   }
+  ],
+  "total_fara_tva": "581.80"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP450941",
+  "nr_aviz": "AE535173",
+  "data": "2025-10-27",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 45,
+    "pret": "16.40"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 4,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "799.20"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID722829",
+  "nr_aviz": "AE925712",
+  "data": "2025-10-21",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 160,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "2407.20"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP744497",
+  "nr_aviz": "AE740668",
+  "data": "2025-11-09",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 35,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "952.00"
+ }
+]

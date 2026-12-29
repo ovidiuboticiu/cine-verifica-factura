@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+raport/build/report.*
+raport/build/build.log

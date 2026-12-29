@@ -1,0 +1,84 @@
+[
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV711140",
+  "nr_aviz": "AE668370",
+  "data": "2026-01-17",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 9,
+    "pret": "6.90"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 16,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "364.50"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP332151",
+  "nr_aviz": "AE444374",
+  "data": "2026-01-21",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 4,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "42.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR275989",
+  "nr_aviz": "AE725321",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 18,
+    "pret": "10.60"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 4,
+    "pret": "33.90"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 8,
+    "pret": "19.80"
+   }
+  ],
+  "total_fara_tva": "484.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV464891",
+  "nr_aviz": "AE403631",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 14,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "148.40"
+ }
+]

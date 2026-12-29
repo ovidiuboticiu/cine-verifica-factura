@@ -1,0 +1,124 @@
+[
+ {
+  "furnizor": "Materiale Corvin SRL",
+  "cui": "RO90000534",
+  "nr_factura": "FV8483",
+  "nr_aviz": "AV939",
+  "data": "2026-06-30",
+  "randuri": [
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 30,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "639.00"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV40344",
+  "nr_aviz": "AV3325",
+  "data": "2026-09-09",
+  "randuri": [
+   {
+    "cod": "GL-INC-20",
+    "cant": 30,
+    "pret": "26.03",
+    "denumire": "Glet de încărcare pe bază de ipsos 20 kg"
+   },
+   {
+    "cod": "AD-C1-25",
+    "cant": 40,
+    "pret": "25.90",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg"
+   },
+   {
+    "cod": "CB-3x25",
+    "cant": 50,
+    "pret": "8.90",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp"
+   }
+  ],
+  "total_fara_tva": "2261.90"
+ },
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV8747",
+  "nr_aviz": "AV311",
+  "data": "2026-08-23",
+  "randuri": [
+   {
+    "cod": "PR-UW-50",
+    "denumire": "Profil metalic UW 50 x 3000 mm",
+    "cant": 12,
+    "pret": "14.60"
+   },
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 15,
+    "pret": "142.00"
+   },
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 5,
+    "pret": "31.20"
+   }
+  ],
+  "total_fara_tva": "2461.20"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV7970",
+  "nr_aviz": "AV846",
+  "data": "2026-07-22",
+  "randuri": [
+   {
+    "cod": "CB-3x15",
+    "denumire": "Cablu electric CYY-F 3 x 1,5 mmp",
+    "cant": 50,
+    "pret": "5.70"
+   },
+   {
+    "cod": "AD-C1-25",
+    "denumire": "Adeziv gresie și faianță C1T interior 25 kg",
+    "cant": 20,
+    "pret": "24.90"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 60,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "2061.00"
+ },
+ {
+  "furnizor": "Total Finisaje SA",
+  "cui": "RO90000423",
+  "nr_factura": "FV1042",
+  "nr_aviz": "AV299",
+  "data": "2026-08-06",
+  "randuri": [
+   {
+    "cod": "SI-SAN-280",
+    "denumire": "Silicon sanitar alb 280 ml",
+    "cant": 15,
+    "pret": "17.80"
+   },
+   {
+    "cod": "GC-12-RU",
+    "denumire": "Placă gips-carton rezistentă la umiditate 12,5 x 1200 x 2600 mm",
+    "cant": 12,
+    "pret": "44.70"
+   }
+  ],
+  "total_fara_tva": "803.40"
+ }
+]

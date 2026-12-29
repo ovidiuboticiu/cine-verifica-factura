@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID664896",
+  "nr_aviz": "AE853026",
+  "data": "2026-01-24",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 24,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "813.60"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "CTV979034",
+  "nr_aviz": "AE874221",
+  "data": "2026-02-14",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 6,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "82.20"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID589902",
+  "nr_aviz": "AE220842",
+  "data": "2026-01-21",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 16,
+    "pret": "52.70"
+   },
+   {
+    "cod": "TE-PX-16",
+    "denumire": "Țeavă PEX cu barieră de oxigen 16 mm",
+    "cant": 160,
+    "pret": "3.40"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 25,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "1514.70"
+ }
+]

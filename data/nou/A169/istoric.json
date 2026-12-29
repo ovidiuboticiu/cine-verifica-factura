@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV802000",
+  "nr_aviz": "AE336465",
+  "data": "2025-12-17",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 9,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "123.30"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR269911",
+  "nr_aviz": "AE532035",
+  "data": "2026-01-22",
+  "randuri": [
+   {
+    "cod": "PL-STJ-25",
+    "denumire": "Plintă stejar, bară 2,5 m",
+    "cant": 18,
+    "pret": "21.50"
+   }
+  ],
+  "total_fara_tva": "387.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "MTR223806",
+  "nr_aviz": "AE133896",
+  "data": "2026-01-21",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 4,
+    "pret": "13.70"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 8,
+    "pret": "19.80"
+   },
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 24,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "378.80"
+ }
+]

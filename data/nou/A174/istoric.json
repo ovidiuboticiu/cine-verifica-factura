@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID330264",
+  "nr_aviz": "AE100666",
+  "data": "2025-10-19",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 24,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "110.40"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR334907",
+  "nr_aviz": "AE922940",
+  "data": "2025-10-23",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 16,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "262.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP605372",
+  "nr_aviz": "AE777905",
+  "data": "2025-11-07",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 25,
+    "pret": "52.70"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 18,
+    "pret": "28.30"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 24,
+    "pret": "72.40"
+   }
+  ],
+  "total_fara_tva": "3564.50"
+ }
+]

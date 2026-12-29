@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "DAP290458",
+  "nr_aviz": "AE953065",
+  "data": "2026-01-27",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 8,
+    "pret": "27.20"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   },
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "2714.80"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV552846",
+  "nr_aviz": "AE189853",
+  "data": "2025-12-20",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 8,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "36.80"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV635805",
+  "nr_aviz": "AE808977",
+  "data": "2025-12-30",
+  "randuri": [
+   {
+    "cod": "BC-10-60",
+    "denumire": "Bloc BCA 600 x 200 x 100 mm",
+    "cant": 14,
+    "pret": "6.90"
+   }
+  ],
+  "total_fara_tva": "96.60"
+ }
+]

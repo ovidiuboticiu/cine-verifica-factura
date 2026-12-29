@@ -1,0 +1,13 @@
+De la: aprovizionare@casarenova.example
+Către: Prundu Materiale SRL
+Data: 16.02.2026
+Subiect: Materiale lucrare
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. CO-ALU-25 | Colțar aluminiu perforat 2,5 m | 4 buc | 5,80 lei/buc fără TVA
+2. SA-AUT-25 | Șapă autonivelantă 3-15 mm 25 kg | 14 sac | 50,07 lei/sac fără TVA
+3. BE-CAL-12 | Bec LED 12 W lumină caldă | 4 buc | 11,20 lei/buc fără TVA
+
+O zi bună,
+Vlad, Casa Renova SRL

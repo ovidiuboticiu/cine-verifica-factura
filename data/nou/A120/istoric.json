@@ -1,0 +1,94 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID780710",
+  "nr_aviz": "AE536576",
+  "data": "2025-12-31",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 14,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "229.60"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR265205",
+  "nr_aviz": "AE862703",
+  "data": "2025-12-28",
+  "randuri": [
+   {
+    "cod": "MO-ZID-30",
+    "denumire": "Mortar de zidărie M5 30 kg",
+    "cant": 14,
+    "pret": "16.40"
+   }
+  ],
+  "total_fara_tva": "229.60"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV826566",
+  "nr_aviz": "AE925544",
+  "data": "2026-01-05",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 18,
+    "pret": "52.70"
+   },
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 8,
+    "pret": "19.80"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 14,
+    "pret": "35.40"
+   }
+  ],
+  "total_fara_tva": "1602.60"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID418999",
+  "nr_aviz": "AE745639",
+  "data": "2026-02-21",
+  "randuri": [
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "834.00"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV630796",
+  "nr_aviz": "AE230496",
+  "data": "2025-12-28",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 14,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "442.40"
+ }
+]

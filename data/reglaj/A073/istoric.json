@@ -1,0 +1,100 @@
+[
+ {
+  "furnizor": "Depozit Meșterul SRL",
+  "cui": "RO90000201",
+  "nr_factura": "FV7346",
+  "nr_aviz": "AV977",
+  "data": "2026-07-23",
+  "randuri": [
+   {
+    "cod": "GC-12-ST",
+    "denumire": "Placă gips-carton standard 12,5 x 1200 x 2600 mm",
+    "cant": 10,
+    "pret": "31.20"
+   },
+   {
+    "cod": "AD-C2-25",
+    "denumire": "Adeziv flexibil gresie și faianță C2TE 25 kg",
+    "cant": 10,
+    "pret": "46.50"
+   }
+  ],
+  "total_fara_tva": "777.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV6320",
+  "nr_aviz": "AV901",
+  "data": "2026-06-22",
+  "randuri": [
+   {
+    "cod": "AM-PER-10",
+    "denumire": "Amorsă de perete concentrată 10 L",
+    "cant": 15,
+    "pret": "68.30"
+   },
+   {
+    "cod": "VL-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 20,
+    "pret": "142.00"
+   }
+  ],
+  "total_fara_tva": "3864.50"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV9255",
+  "nr_aviz": "AV567",
+  "data": "2026-07-15",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 12,
+    "pret": "119.50"
+   }
+  ],
+  "total_fara_tva": "1434.00"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7430",
+  "nr_aviz": "AV429",
+  "data": "2026-07-13",
+  "randuri": [
+   {
+    "cod": "AM-QZ-10",
+    "denumire": "Amorsă cu nisip de cuarț 10 L",
+    "cant": 5,
+    "pret": "119.50"
+   },
+   {
+    "cod": "VT-MIN-05",
+    "denumire": "Vată minerală bazaltică 5 cm",
+    "cant": 40,
+    "pret": "21.30"
+   }
+  ],
+  "total_fara_tva": "1449.50"
+ },
+ {
+  "furnizor": "Bricomat Vest SRL",
+  "cui": "RO90000312",
+  "nr_factura": "FV7798",
+  "nr_aviz": "AV139",
+  "data": "2026-06-28",
+  "randuri": [
+   {
+    "cod": "CB-3x25",
+    "denumire": "Cablu electric CYY-F 3 x 2,5 mmp",
+    "cant": 50,
+    "pret": "8.90"
+   }
+  ],
+  "total_fara_tva": "445.00"
+ }
+]

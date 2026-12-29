@@ -1,0 +1,90 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "CTV374133",
+  "nr_aviz": "AE485059",
+  "data": "2025-12-13",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 8,
+    "pret": "52.70"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 14,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "635.80"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "ZID306163",
+  "nr_aviz": "AE928129",
+  "data": "2025-11-22",
+  "randuri": [
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 24,
+    "pret": "5.80"
+   },
+   {
+    "cod": "TD-ALB-25",
+    "denumire": "Tencuială decorativă albă 1,5 mm găleată 25 kg",
+    "cant": 24,
+    "pret": "139.00"
+   }
+  ],
+  "total_fara_tva": "3475.20"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP579174",
+  "nr_aviz": "AE753983",
+  "data": "2026-01-08",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 16,
+    "pret": "28.30"
+   }
+  ],
+  "total_fara_tva": "452.80"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV288503",
+  "nr_aviz": "AE479041",
+  "data": "2025-12-25",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 18,
+    "pret": "33.90"
+   },
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 18,
+    "pret": "10.60"
+   },
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 80,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "1209.00"
+ }
+]

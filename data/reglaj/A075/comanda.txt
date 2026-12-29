@@ -1,0 +1,15 @@
+De la: achizitii@casarenova.example
+Către: Materiale Corvin SRL
+Data: 15.11.2026
+Subiect: Comandă materiale
+
+Bună ziua,
+Vă rugăm să ne livrați:
+
+1. VT-MIN-05 | Vată minerală bazaltică 5 cm | 60 mp | 20,24 lei/mp fără TVA
+2. AM-QZ-10 | Amorsă cu nisip de cuarț 10 L | 5 buc | 113,53 lei/buc fără TVA
+3. VL-ALB-15 | Vopsea lavabilă interior albă 15 L | 10 buc | 142,00 lei/buc fără TVA
+4. GL-INC-20 | Glet de încărcare pe bază de ipsos 20 kg | 10 sac | 26,03 lei/sac fără TVA
+
+Mulțumim,
+Casa Renova SRL

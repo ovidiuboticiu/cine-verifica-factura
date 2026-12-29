@@ -1,0 +1,68 @@
+[
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "DAP957257",
+  "nr_aviz": "AE474366",
+  "data": "2025-11-29",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 6,
+    "pret": "33.90"
+   },
+   {
+    "cod": "CO-ALU-25",
+    "denumire": "Colțar aluminiu perforat 2,5 m",
+    "cant": 18,
+    "pret": "5.80"
+   }
+  ],
+  "total_fara_tva": "307.80"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID485725",
+  "nr_aviz": "AE482900",
+  "data": "2026-01-23",
+  "randuri": [
+   {
+    "cod": "TE-PX-20",
+    "denumire": "Țeavă PEX cu barieră de oxigen 20 mm",
+    "cant": 160,
+    "pret": "5.10"
+   }
+  ],
+  "total_fara_tva": "816.00"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP810171",
+  "nr_aviz": "AE997760",
+  "data": "2025-12-09",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 4,
+    "pret": "13.70"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 6,
+    "pret": "35.40"
+   },
+   {
+    "cod": "FO-PAR-5",
+    "denumire": "Folie parchet 5 mm, pachet 5 mp",
+    "cant": 16,
+    "pret": "38.00"
+   }
+  ],
+  "total_fara_tva": "875.20"
+ }
+]

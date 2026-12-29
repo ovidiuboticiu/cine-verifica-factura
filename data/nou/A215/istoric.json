@@ -1,0 +1,106 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV536211",
+  "nr_aviz": "AE684839",
+  "data": "2025-12-30",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 25,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "790.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "ZID442036",
+  "nr_aviz": "AE461101",
+  "data": "2025-11-05",
+  "randuri": [
+   {
+    "cod": "CI-32-40",
+    "denumire": "Ciment 32,5R sac 40 kg",
+    "cant": 18,
+    "pret": "27.20"
+   }
+  ],
+  "total_fara_tva": "489.60"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "CTV296832",
+  "nr_aviz": "AE604339",
+  "data": "2025-12-18",
+  "randuri": [
+   {
+    "cod": "PV-BEJ-3",
+    "denumire": "Covor PVC bej 3 mm",
+    "cant": 36,
+    "pret": "46.80"
+   },
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 45,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "3673.80"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "ZID913808",
+  "nr_aviz": "AE865568",
+  "data": "2025-11-26",
+  "randuri": [
+   {
+    "cod": "MO-TEN-30",
+    "denumire": "Mortar de tencuială mecanizată 30 kg",
+    "cant": 16,
+    "pret": "19.80"
+   },
+   {
+    "cod": "OS-12-25",
+    "denumire": "Placă OSB3 12 x 1250 x 2500 mm",
+    "cant": 18,
+    "pret": "72.40"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 16,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "2972.00"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "MTR998182",
+  "nr_aviz": "AE134468",
+  "data": "2025-12-05",
+  "randuri": [
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 18,
+    "pret": "104.60"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 18,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "2451.60"
+ }
+]

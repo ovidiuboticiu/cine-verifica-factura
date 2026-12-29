@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Depo Ardelean Plus SRL
+Data: 25.03.2026
+Subiect: Comandă fermă
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. TU-PV-110 | Tub scurgere PVC 110 mm x 2 m | 8 buc | 28,30 lei/buc fără TVA
+2. BE-CAL-12 | Bec LED 12 W lumină caldă | 24 buc | 11,65 lei/buc fără TVA
+3. HI-FLX-20 | Mortar hidroizolant flexibil 20 kg | 14 sac | 128,00 lei/sac fără TVA
+4. EM-ALB-75 | Email alchidic alb 0,75 L | 18 buc | 33,90 lei/buc fără TVA
+
+O zi bună,
+Ioana, Casa Renova SRL

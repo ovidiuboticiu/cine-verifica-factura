@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "MTR809205",
+  "nr_aviz": "AE490473",
+  "data": "2026-02-25",
+  "randuri": [
+   {
+    "cod": "LV-ALB-15",
+    "denumire": "Vopsea lavabilă interior albă 15 L",
+    "cant": 14,
+    "pret": "136.00"
+   }
+  ],
+  "total_fara_tva": "1904.00"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "MTR597460",
+  "nr_aviz": "AE694050",
+  "data": "2025-12-29",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 6,
+    "pret": "151.00"
+   },
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 4,
+    "pret": "28.30"
+   },
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 16,
+    "pret": "33.90"
+   }
+  ],
+  "total_fara_tva": "1561.60"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "DAP218394",
+  "nr_aviz": "AE686992",
+  "data": "2026-01-03",
+  "randuri": [
+   {
+    "cod": "OC-PRT-1",
+    "denumire": "Ochelari de protecție",
+    "cant": 24,
+    "pret": "14.00"
+   },
+   {
+    "cod": "BC-24-60",
+    "denumire": "Bloc BCA 600 x 200 x 240 mm",
+    "cant": 8,
+    "pret": "15.30"
+   }
+  ],
+  "total_fara_tva": "458.40"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "ZID980435",
+  "nr_aviz": "AE527899",
+  "data": "2025-12-28",
+  "randuri": [
+   {
+    "cod": "BS-8-160",
+    "denumire": "Burghiu SDS 8 mm",
+    "cant": 8,
+    "pret": "9.50"
+   },
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 6,
+    "pret": "13.70"
+   },
+   {
+    "cod": "HI-RIG-20",
+    "denumire": "Mortar hidroizolant rigid 20 kg",
+    "cant": 24,
+    "pret": "84.50"
+   }
+  ],
+  "total_fara_tva": "2186.20"
+ }
+]

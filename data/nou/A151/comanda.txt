@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Constructal Vestic SRL
+Data: 25.03.2026
+Subiect: Comandă fermă
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. SA-USC-30 | Șapă uscată de ciment 30 kg | 45 sac | 18,90 lei/sac fără TVA
+2. OS-12-25 | Placă OSB3 12 x 1250 x 2500 mm | 8 buc | 68,78 lei/buc fără TVA
+3. TU-PV-110 | Tub scurgere PVC 110 mm x 2 m | 4 buc | 29,43 lei/buc fără TVA
+4. BC-10-60 | Bloc BCA 600 x 200 x 100 mm | 4 buc | 7,18 lei/buc fără TVA
+
+O zi bună,
+Sorina, Casa Renova SRL

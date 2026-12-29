@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Zidarul Isteț SRL
+Data: 27.01.2026
+Subiect: Materiale lucrare
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. CO-PVC-25 | Colțar PVC cu plasă 2,5 m | 16 buc | 4,60 lei/buc fără TVA
+2. TD-ALB-25 | Tencuială decorativă albă 1,5 mm găleată 25 kg | 8 buc | 139,00 lei/buc fără TVA
+3. TU-PV-110 | Tub scurgere PVC 110 mm x 2 m | 16 buc | 26,89 lei/buc fără TVA
+4. EM-ALB-75 | Email alchidic alb 0,75 L | 16 buc | 35,26 lei/buc fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

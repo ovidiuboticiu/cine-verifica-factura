@@ -1,0 +1,66 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "CTV345725",
+  "nr_aviz": "AE871237",
+  "data": "2026-02-23",
+  "randuri": [
+   {
+    "cod": "SA-AUT-25",
+    "denumire": "Șapă autonivelantă 3-15 mm 25 kg",
+    "cant": 35,
+    "pret": "52.70"
+   }
+  ],
+  "total_fara_tva": "1844.50"
+ },
+ {
+  "furnizor": "Ferometal Cernița SRL",
+  "cui": "RO90001089",
+  "nr_factura": "DAP860948",
+  "nr_aviz": "AE619791",
+  "data": "2026-02-08",
+  "randuri": [
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 35,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "1106.00"
+ },
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "ZID162680",
+  "nr_aviz": "AE220370",
+  "data": "2026-01-16",
+  "randuri": [
+   {
+    "cod": "CO-PVC-25",
+    "denumire": "Colțar PVC cu plasă 2,5 m",
+    "cant": 8,
+    "pret": "4.60"
+   }
+  ],
+  "total_fara_tva": "36.80"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR169110",
+  "nr_aviz": "AE921637",
+  "data": "2026-01-14",
+  "randuri": [
+   {
+    "cod": "TU-PV-50",
+    "denumire": "Tub scurgere PVC 50 mm x 2 m",
+    "cant": 16,
+    "pret": "13.70"
+   }
+  ],
+  "total_fara_tva": "219.20"
+ }
+]

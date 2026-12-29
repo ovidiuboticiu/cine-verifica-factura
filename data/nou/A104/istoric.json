@@ -1,0 +1,62 @@
+[
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "DAP249318",
+  "nr_aviz": "AE230277",
+  "data": "2025-11-27",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 18,
+    "pret": "33.90"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 14,
+    "pret": "11.20"
+   },
+   {
+    "cod": "HI-FLX-20",
+    "denumire": "Mortar hidroizolant flexibil 20 kg",
+    "cant": 45,
+    "pret": "128.00"
+   }
+  ],
+  "total_fara_tva": "6527.00"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "DAP416721",
+  "nr_aviz": "AE433666",
+  "data": "2025-12-30",
+  "randuri": [
+   {
+    "cod": "PV-GRI-3",
+    "denumire": "Covor PVC gri 3 mm",
+    "cant": 36,
+    "pret": "44.20"
+   }
+  ],
+  "total_fara_tva": "1591.20"
+ },
+ {
+  "furnizor": "Zidarul Isteț SRL",
+  "cui": "RO90000867",
+  "nr_factura": "MTR271975",
+  "nr_aviz": "AE778364",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "TD-GRI-25",
+    "denumire": "Tencuială decorativă gri 1,5 mm găleată 25 kg",
+    "cant": 14,
+    "pret": "151.00"
+   }
+  ],
+  "total_fara_tva": "2114.00"
+ }
+]

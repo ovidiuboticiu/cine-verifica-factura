@@ -1,0 +1,14 @@
+De la: aprovizionare@casarenova.example
+Către: Bazar de Șantier SRL
+Data: 06.03.2026
+Subiect: Comandă fermă
+
+Bună ziua, vă trimitem comanda la prețurile agreate:
+
+1. TU-PV-110 | Tub scurgere PVC 110 mm x 2 m | 18 buc | 28,30 lei/buc fără TVA
+2. CI-32-40 | Ciment 32,5R sac 40 kg | 45 sac | 28,29 lei/sac fără TVA
+3. TD-ALB-25 | Tencuială decorativă albă 1,5 mm găleată 25 kg | 16 buc | 132,05 lei/buc fără TVA
+4. TE-PX-20 | Țeavă PEX cu barieră de oxigen 20 mm | 80 ml | 4,85 lei/ml fără TVA
+
+O zi bună,
+Andrei, Casa Renova SRL

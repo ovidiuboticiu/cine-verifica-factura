@@ -1,0 +1,96 @@
+[
+ {
+  "furnizor": "Constructal Vestic SRL",
+  "cui": "RO90000756",
+  "nr_factura": "MTR213849",
+  "nr_aviz": "AE513098",
+  "data": "2025-12-15",
+  "randuri": [
+   {
+    "cod": "EM-ALB-75",
+    "denumire": "Email alchidic alb 0,75 L",
+    "cant": 24,
+    "pret": "33.90"
+   },
+   {
+    "cod": "SA-USC-30",
+    "denumire": "Șapă uscată de ciment 30 kg",
+    "cant": 14,
+    "pret": "18.90"
+   }
+  ],
+  "total_fara_tva": "1078.20"
+ },
+ {
+  "furnizor": "Bazar de Șantier SRL",
+  "cui": "RO90001190",
+  "nr_factura": "ZID758390",
+  "nr_aviz": "AE346936",
+  "data": "2025-11-07",
+  "randuri": [
+   {
+    "cod": "BE-REC-12",
+    "denumire": "Bec LED 12 W lumină rece",
+    "cant": 16,
+    "pret": "10.60"
+   }
+  ],
+  "total_fara_tva": "169.60"
+ },
+ {
+  "furnizor": "Depo Ardelean Plus SRL",
+  "cui": "RO90000978",
+  "nr_factura": "MTR144836",
+  "nr_aviz": "AE404379",
+  "data": "2025-12-28",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 14,
+    "pret": "28.30"
+   },
+   {
+    "cod": "OS-18-25",
+    "denumire": "Placă OSB3 18 x 1250 x 2500 mm",
+    "cant": 6,
+    "pret": "104.60"
+   },
+   {
+    "cod": "BE-CAL-12",
+    "denumire": "Bec LED 12 W lumină caldă",
+    "cant": 8,
+    "pret": "11.20"
+   }
+  ],
+  "total_fara_tva": "1113.40"
+ },
+ {
+  "furnizor": "Prundu Materiale SRL",
+  "cui": "RO90000645",
+  "nr_factura": "CTV714323",
+  "nr_aviz": "AE286208",
+  "data": "2025-11-15",
+  "randuri": [
+   {
+    "cod": "TU-PV-110",
+    "denumire": "Tub scurgere PVC 110 mm x 2 m",
+    "cant": 14,
+    "pret": "28.30"
+   },
+   {
+    "cod": "EM-GRI-75",
+    "denumire": "Email alchidic gri 0,75 L",
+    "cant": 14,
+    "pret": "35.40"
+   },
+   {
+    "cod": "CI-42-40",
+    "denumire": "Ciment Portland 42,5R sac 40 kg",
+    "cant": 24,
+    "pret": "31.60"
+   }
+  ],
+  "total_fara_tva": "1650.20"
+ }
+]
