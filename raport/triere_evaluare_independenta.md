@@ -34,7 +34,7 @@
 
 ## Constatări minore
 
-Se corectează toate în text: ce acoperă amprenta, denumirea programului de reper, „numai modelele” devine „fără cele trei filtre finale”, 7,6 minute fără reluări, metoda 10 a lui Newcombe, „coduri” interpretat drept coturi, regula pentru cantitate, precizările la sursele [2]–[6] și [9], alinierea Rezumatului cu Abstractul, cele 43 de facturi oprite pe lângă cele 46 trimise la om.
+Se corectează în text: ce acoperă amprenta, denumirea programului de reper, „numai modelele” devine „fără cele trei filtre finale”, 7,6 minute fără reluări, metoda 10 a lui Newcombe, „coduri” interpretat drept coturi, regula pentru cantitate, precizările la sursele [2]–[6] și [9], alinierea Rezumatului cu Abstractul, cele 43 de facturi oprite pe lângă cele 46 trimise la om.
 
 **Predicțiile** au fost scrise în timpul rulării, dar depuse în Git abia după rezultat. În raport devin „așteptări relatate”.
 
@@ -50,3 +50,7 @@ O cifră din tabelele principale care nu se reproduce, un răspuns corect greși
 ## Starea corecturilor
 
 Făcute la 29 decembrie 2026, într-o singură rundă, în `raport_cine_verifica_factura.md`. Defectele programului și calculul de sensibilitate sunt în secțiunea 6.10 (`scripts/exploratoriu/sensibilitate_reguli.py`), iar lipsa auditului și a pilotului pentru regulile finale, în 5.1, 7.6 și 8.
+
+**Completare, 29 decembrie 2026, seara.** La o recitire s-a văzut că nu toate constatările minore ajunseseră în raport, deși această triere spunea „toate”. Au fost adăugate în varianta din repozitoriul public al studiului: cele 43 de facturi oprite de pereche și limita de 7,1% în Rezumat, sensul exact al coloanei „oprite corect”, proporția greșelilor dintre facturile aprobate (4 din 34 și 1 din 31), calculul fără livrările parțiale (4 și 2 din 21) și toleranța de 0,02 lei.
+
+**Rămâne nefăcut:** versiunea exactă a proiectului citat la [2] este dată prin dată (29 noiembrie 2026), nu prin commit. Commitul nu a putut fi citit.

@@ -23,7 +23,7 @@ lang: ro-RO
 | Gemma | 30 | 4 | 86 | **nereușită** |
 | Qwen și Gemma împreună | 30 | 1 | 89 | **reușită** |
 
-Greșelile rămase nu țin de socoteli, ci de ce s-a stabilit în discuție. De exemplu, clientul refuza un preț nou, furnizorul ceda, iar modelul nota prețul nou, cum scria pe factură. O parte din vină este a programului: o regulă a lui a luat un refuz drept acord și nu a văzut când clientul a renunțat la un produs. Cu regula reparată după rezultate, ar fi trecut și Gemma singură, iar Qwen tot nu.
+La pereche, 43 de facturi au fost oprite și 46 lăsate omului; rata greșelilor ei ar putea fi totuși de până la 7,1% (limita intervalului de 95%). Greșelile rămase nu țin de socoteli, ci de ce s-a stabilit în discuție. De exemplu, clientul refuza un preț nou, furnizorul ceda, iar modelul nota prețul nou, cum scria pe factură. O parte din vină este a programului: o regulă a lui a luat un refuz drept acord și nu a văzut când clientul a renunțat la un produs. Cu regula reparată după rezultate, ar fi trecut și Gemma singură, iar Qwen tot nu.
 
 **Concluzie.** Într-o situație asemănătoare, nu lăsa un singur model mic să aprobe plăți. Un program și două modele diferite merită încercate ca ajutor, cu decizia de plată păstrată la om. Rezultatul perechii se sprijină pe puține facturi inventate și pe regulile de aici, care nu au avut un audit separat înainte de probă. Modelele au văzut factura înaintea discuției, iar efectul acestei ordini nu a fost testat.
 
@@ -52,7 +52,7 @@ Greșelile rămase nu țin de socoteli, ci de ce s-a stabilit în discuție. De 
 
 Wrong approvals were 5.3% for each model (95% confidence interval 2.1–12.8%) and 1.3% for the pair (0.2–7.1%). These errors were not about sums but about what had been agreed in the chat. Part of the fault lies with the program: one rule read a refusal as consent and missed when a customer dropped a product. With that rule repaired after the results, Gemma alone would also have passed; Qwen would not.
 
-**Conclusion.** In a similar setup, do not let one small model approve payments. A program and two different models are worth trying as an aid, with the payment decision left to a person. The pair's result rests on few, invented invoices and on rules not audited separately before the test. The models saw the invoice before the chat; the effect of this order was not tested.
+**Conclusion.** In a similar setup, do not let one small model approve payments. A program and two different models are worth trying as an aid, with the payment decision left to a person. The pair stopped 43 invoices and left 46 to a person. Its result rests on few, invented invoices and on rules not audited separately before the test. The models saw the invoice before the chat; the effect of this order was not tested.
 
 **Keywords:** invoice checking; local language models; AI agents; false approvals; two-model agreement; Romanian.
 
@@ -109,7 +109,7 @@ Un sistem **aprobă** o factură numai dacă sunt îndeplinite toate condițiile
 3. programul fără AI nu vede nicio nepotrivire;
 4. fiecare produs facturat apare clar în cererea clientului sau este un înlocuitor acceptat (**verificarea produsului**).
 
-Dacă toate modelele din sistem văd nepotriviri, factura este **oprită**. În rest, merge **la om**.
+Dacă toate modelele din sistem văd nepotriviri, factura este **oprită**. În rest, merge **la om**. Modelului i se spune că diferențele de cel mult 0,02 lei sunt rotunjiri, dar regula de contradicție cere prețul exact; nu s-a găsit niciun caz în care această deosebire să schimbe hotărârea.
 
 ### 4.2 Material
 
@@ -294,7 +294,9 @@ Clasificarea este automată și compară hotărârea cu răspunsul corect. Claud
 | **Gemma și programul** | **30** | **4** | 45 | 2 | 12 | 27 |
 | **Ambele și programul** | **30** | **1** | 42 | 1 | 13 | 33 |
 
-Prima, a patra și a cincea coloană însumează cele 44 de facturi bune; celelalte, cele 76 cu nepotriviri.
+Prima, a patra și a cincea coloană însumează cele 44 de facturi bune; celelalte, cele 76 cu nepotriviri. „Oprite corect” înseamnă că factura avea o problemă, nu că problema a fost descrisă corect sau complet.
+
+Pentru cine plătește contează și câte dintre facturile aprobate erau greșite: 4 din 34 (11,8%) la fiecare model și una din 31 (3,2%) la pereche. Aceste proporții depind de cât de multe facturi greșite au fost puse în probă, deci nu se pot muta la o firmă.
 
 ### 6.2 Concluzia principală: Qwen și programul
 
@@ -401,7 +403,7 @@ Programul îi arată modelului rândurile facturii în primul mesaj. Modelul cit
 | Factura spune altceva: notat ca în discuție | 19 din 25 | 23 din 25 |
 | Factura spune altceva: notat ca pe factură | 6 din 25 | 2 din 25 |
 
-Tabelul cuprinde cele 413 poziții aflate și în comandă, și pe factură, fiecare cu preț și cantitate. Lipsesc transporturile și cele 13 produse facturate fără să fie convenite, între care BCA-ul de la A183. Două dintre cele 25 de diferențe sunt la comenzi în tabel. Două dintre cele 6 cazuri ale lui Qwen sunt livrări parțiale, unde și cantitatea comandată, și cea livrată sunt adevărate.
+Tabelul cuprinde cele 413 poziții aflate și în comandă, și pe factură, fiecare cu preț și cantitate. Lipsesc transporturile și cele 13 produse facturate fără să fie convenite, între care BCA-ul de la A183. Două dintre cele 25 de diferențe sunt la comenzi în tabel. Două dintre cele 6 cazuri ale lui Qwen sunt livrări parțiale, unde și cantitatea comandată, și cea livrată sunt adevărate. Fără cele patru livrări parțiale din tabel, valoarea de pe factură apare de 4 ori din 21 la Qwen și de 2 ori din 21 la Gemma.
 
 Două discuții se încheie cu aceleași replici: clientul scrie „Oferta era alta. Dacă nu o țineți, nu mai luăm deloc.”, iar furnizorul răspunde că păstrează oferta. La A160, pe factură era prețul vechi, iar Qwen a notat că „firma a refuzat și s-a păstrat oferta veche”. La A109, pe factură era prețul nou, iar Qwen a notat că firma „a acceptat oferta” nouă. La A118 și A127, cu aceeași replică a clientului și cu factura greșită, s-a întâmplat la fel ca la A109.
 
