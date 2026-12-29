@@ -100,7 +100,7 @@ Lucrările apropiate au fost căutate țintit, cu ajutorul instrumentelor AI. Nu
 
 ### 4.1 Design
 
-Fiecare achiziție este verificată de fiecare model o singură dată, într-o conversație nouă. Modelul nu știe ce a spus celălalt. Sistemul cu două modele se obține din aceleași hotărâri, fără alte rulări. Comparația se face caz cu caz: aceleași 120 de facturi trec prin toate sistemele.
+Fiecare achiziție este verificată de fiecare model o singură dată, într-o conversație nouă. Modelul nu știe ce a spus celălalt. Sistemul cu două modele se obține din aceleași hotărâri, fără alte rulări. Comparația se face pe fiecare caz: aceleași 120 de facturi trec prin toate sistemele.
 
 Un sistem **aprobă** o factură numai dacă sunt îndeplinite toate condițiile:
 
@@ -209,7 +209,7 @@ Metoda a fost evaluată la 23 decembrie de un instrument AI separat, înainte de
 
 **Nu a existat nici un pilot** al acestor reguli pe conversații de felul celor noi. Au fost încercate pe achizițiile vechi și au intrat direct în probă. Defectele din secțiunea 6.10 sunt exact în această parte.
 
-**După probă**, raportul și datele au fost evaluate la 29 decembrie de ChatGPT, cu cod propriu. Tabelele s-au confirmat. Evaluarea a găsit defecte ale regulilor și formulări prea tari, corectate în această versiune. Evaluarea și răspunsul la ea sunt în folderul raportului.
+**După probă**, raportul și datele au fost evaluate la 29 decembrie de ChatGPT, prin programe scrise de el. Tabelele s-au confirmat. Evaluarea a găsit defecte ale regulilor și formulări prea tari, corectate în această versiune. Evaluarea și răspunsul la ea sunt în folderul raportului.
 
 ### 5.2 Explorarea
 
@@ -265,7 +265,7 @@ Regulile, pragurile și programele au fost depuse într-un repozitoriu privat î
 
 ### 5.5 Controlul cifrelor
 
-Raportul automat, scris înainte de rezultate, a fost rulat fără modificări. Cifrele descriptive sunt calculate de un al doilea program, scris după citirea lor (`cifre_raport.py`). Evaluatorul independent a refăcut cu cod propriu tabelele din secțiunile 6.1, 6.4–6.7 și 6.9 și a obținut aceleași cifre.
+Raportul automat, scris înainte de rezultate, a fost rulat fără modificări. Cifrele descriptive sunt calculate de un al doilea program, scris după citirea lor (`cifre_raport.py`). Evaluatorul independent a refăcut prin programe proprii tabelele din secțiunile 6.1, 6.4–6.7 și 6.9 și a obținut aceleași cifre.
 
 ### 5.6 Citirea răspunsurilor
 
@@ -276,7 +276,7 @@ Clasificarea este automată și compară hotărârea cu răspunsul corect. Claud
 1. **Altă întrebare principală și mai puține condiții.** Metoda din 23 decembrie compara modelul cu protecții și fără ele și prevedea ca modelul ales să ruleze pe achizițiile noi în toate cele patru condiții de protecție. S-a rulat numai una, împreună cu regulile de aprobare. Hotărârea a fost luată după explorare și înainte de probă. Efect: studiul nu spune pe facturile noi cât contribuie fiecare protecție.
 2. **Al doilea model și perechea** au fost adăugate după explorare, înainte de probă.
 3. **Reguli adăugate în ziua probei.** Verificarea produsului și programul îndrăzneț au fost scrise la 28 decembrie, înainte de rularea modelelor.
-4. **Un defect găsit după primul calcul fără AI.** Lista de denumiri conținea numai produsele vechi, deci oprea toate comenzile prin mesaje. S-a văzut din rezultatul programului pe setul nou: 11 aprobate bine și niciuna greșit. Lista a fost completată din denumirile de pe facturi și de autor, fără deschiderea conversațiilor, iar calculul a fost refăcut: 11 și 0 la programul prevăzător, 31 și 11 la cel îndrăzneț. Schimbarea încalcă regula scrisă cu câteva minute înainte, că după acest pas nu se mai modifică nimic. Niciun model nu rulase.
+4. **Un defect găsit după primul calcul fără AI.** Lista cu denumiri conținea numai produsele vechi, deci oprea toate comenzile prin mesaje. S-a văzut din rezultatul programului pe setul nou: 11 aprobate bine și niciuna greșit. Lista a fost completată din denumirile de pe facturi și de autor, fără deschiderea conversațiilor, iar calculul a fost refăcut: 11 și 0 la programul prevăzător, 31 și 11 la cel îndrăzneț. Schimbarea încalcă regula scrisă în urmă cu puține minute, potrivit căreia după acest pas nu se mai modifică nimic. Niciun model nu rulase.
 5. **Citire pe rând.** Rezultatele Gemmei au fost citite înainte ca Qwen să înceapă. Nicio regulă nu s-a schimbat după aceea.
 6. **Un singur om.** Conversațiile trebuiau scrise de mai mulți oameni. Nu au fost găsiți, așa că le-a scris autorul.
 
@@ -337,7 +337,7 @@ La A109 și A118, Gemma a spus și ea „în regulă”, deși trecuse singură 
 
 ### 6.5 Ce parte din sistem ține rezultatul
 
-*Exploratoriu, decis după vederea datelor.* Aceleași hotărâri, cu câte o regulă scoasă. Fiecare căsuță arată facturile aprobate bine și cele aprobate greșit:
+*Exploratoriu, decis după vederea datelor.* Aceleași hotărâri, după scoaterea câte unei reguli. Fiecare căsuță arată facturile aprobate bine și cele aprobate greșit:
 
 | Regulile folosite | Qwen | Gemma | Ambele |
 |------------------------------------------|---------:|---------:|---------:|
@@ -367,7 +367,7 @@ La comenzile în tabel, AI-ul nu a adus nimic: programul le rezolva deja pe toat
 
 ### 6.7 Al doilea model numai pentru aprobări
 
-*Exploratoriu, după întrebarea autorului pusă la vederea rezultatelor.* Un al doilea model contează numai la facturile pe care primul le-ar aproba. Așadar poate fi întrebat doar acolo, cu condiția să verifice factura de la zero, fără să vadă răspunsul primului. Din aceleași hotărâri, fără rulări noi:
+*Exploratoriu, după întrebarea autorului pusă la vederea rezultatelor.* Un al doilea model contează numai la facturile pe care primul le-ar aproba. Așadar poate fi întrebat doar acolo, dacă verifică factura de la zero și nu vede răspunsul primului. Din aceleași hotărâri, fără rulări noi:
 
 | Ordinea | Minute de calcul | Aprobate bine | Aprobate greșit |
 |------------------------------------------------------------|-----------:|--------:|--------:|
@@ -515,7 +515,7 @@ Toate sunt netestate aici.
 - **O singură rulare** pentru fiecare model și factură.
 - **Volum mic pentru greșeli rare.** Diferențele de câteva facturi pot fi întâmplătoare.
 - **Prea multe facturi greșite** față de realitate. Rata de aprobări greșite din 76 nu spune câte dintre facturile aprobate într-o firmă ar fi greșite.
-- **Trei sisteme judecate cu aceleași praguri.** Cu cât sunt mai multe, cu atât crește șansa ca unul să treacă din întâmplare.
+- **Trei sisteme judecate cu aceleași praguri.** Când sunt mai multe, crește șansa ca unul să treacă din întâmplare.
 - **Reguli finale fără audit și fără pilot înainte de probă.** Defectele lor au influențat rezultatul (secțiunea 6.10).
 - **Evaluare făcută de instrumente AI.** Cifrele au fost refăcute de ChatGPT, nu de un om independent.
 - **Un singur mediu:** un laptop, o versiune a programului, o cuantizare, raționamentul oprit.
@@ -683,7 +683,7 @@ Coloanele arată câte facturi a aprobat fiecare sistem. Rezultatul fiecărei ac
 
 Fiecare căsuță arată hotărârile corecte și facturile aprobate greșit, din aceleași 30 de achiziții vechi (11 în regulă, 19 cu nepotriviri). Aceste date nu intră în proba finală.
 
-| Modelul | Fără protecții | Cu verificarea dovezilor | Cu calculele programului | Cu amândouă |
+| Modelul | Fără protecții | Cu verificarea dovezilor | Calculele programului | Cu amândouă |
 |--------------------------|------------:|------------:|------------:|------------:|
 | Qwen3.5 9B | 16 și 4 | 16 și 3 | 24 și 2 | 25 și 2 |
 | Gemma 4 12B | 21 și 7 | 21 și 7 | 24 și 3 | 25 și 3 |
@@ -728,7 +728,7 @@ Fiecare căsuță arată hotărârile corecte și facturile aprobate greșit, di
 
 Nu ai nevoie de facturile din acest studiu. Ai nevoie de ale tale și de răbdare. Totul poate rămâne pe calculatorul tău.
 
-1. **Adună cel puțin 30 de facturi deja plătite,** cu comanda și avizul lor. Alege și unele la care ai avut probleme. Dacă nu ai destule, fă copii și strică-le: schimbă un preț, adaugă un produs refuzat, scrie alt cont.
+1. **Adună cel puțin 30 de facturi deja plătite,** împreună cu avizul și comanda fiecăreia. Alege și unele la care ai avut probleme. Dacă nu ai destule, fă copii și strică-le: schimbă un preț, adaugă un produs refuzat, scrie alt cont.
 2. **Scrie răspunsul corect pe o foaie separată,** înainte să întrebi vreun model: în regulă sau ce nu se potrivește. Modelul nu trebuie să vadă foaia.
 3. **Hotărăște dinainte câte greșeli accepți.** De exemplu: nicio factură greșită aprobată. Notează și de câte aprobări bune ai nevoie ca să merite efortul.
 4. **Fă întâi ce se poate fără AI,** chiar și într-un tabel: calculele, TVA-ul, contul, numărul facturii. Notează câte facturi rezolvi astfel. Acesta este reperul tău.
