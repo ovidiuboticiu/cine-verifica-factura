@@ -7,7 +7,7 @@ authors:
     given-names: "Ovidiu"
     affiliation: "Cercetător independent, România"
 version: "1.0"
-date-released: 2026-12-29
+date-released: 2026-12-30
 repository-code: "https://github.com/ovidiuboticiu/cine-verifica-factura"
 abstract: "Qwen3.5 9B and Gemma 4 12B, each helped by a rule-based program on a CPU-only laptop, checked 120 fictional Romanian purchases (44 correct, 76 wrong invoices). Each approved 30 correct and 4 wrong invoices and failed the pre-set limit of 2; together they approved 30 and 1 and passed. A defect of the program, found after the results, explains part of the errors: with it repaired, Gemma alone would also have passed. Independent research assisted by AI; without human peer review."
 keywords:
