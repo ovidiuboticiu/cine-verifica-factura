@@ -1,5 +1,7 @@
 # Cine verifică factura?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25805047.svg)](https://doi.org/10.5281/zenodo.25805047)
+
 **Summary (English, AI-assisted translation; the Romanian text is authoritative).** *Can a small AI model on a laptop take over part of invoice checking and approve very few wrong invoices?* Qwen3.5 9B and Gemma 4 12B (LM Studio, CPU only, reasoning off) checked 120 fictional purchases in Romanian, each with an order (usually a chat), a delivery note and an invoice: 44 correct, 76 wrong. A program did the sums; an invoice was approved only if the program's rules also agreed. To pass, a system had to approve at most 2 wrong invoices and at least 20 correct ones. Rules were written before the runs in a private repository; there was no public preregistration. A separate AI tool audited the method and most of the code, but **not the final rules**, and there was no human peer review.
 
 - **Main system, Qwen and the program: failed.** 30 correct and 4 wrong approved (5.3%; 95% CI 2.1–12.8%).
@@ -80,3 +82,7 @@ Cercetare independentă, asistată de AI: întrebarea, designul, deciziile, rula
 ## Licențe
 
 Textele și datele: CC BY 4.0. Codul: MIT. Detalii în [LICENSES.md](LICENSES.md).
+
+## Citare
+
+Boticiu, O. (2026). *Cine verifică factura? Două modele AI mici, pe un laptop, verifică 120 de facturi: ce aprobă bine și ce scapă* (v1.0-raport-final) [Raport tehnic]. Zenodo. https://doi.org/10.5281/zenodo.25805047
